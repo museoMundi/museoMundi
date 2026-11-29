@@ -1,0 +1,64 @@
+/* Museo Mundi · piezas del sitio que no estaban en el sistema (cabecera fija, menú, obra con cartela). Solo tokens. */
+
+/* El wordmark es solo tipografía: sin punto delante. */
+.mm-wordmark::before { content: none; }
+.mm-wordmark { font-size: 24px; letter-spacing: -0.015em; }
+.mm-wordmark i { font-weight: 360; }
+
+/* ───────── Cabecera fija ───────── */
+.mm-header {
+  position: fixed; inset: 0 0 auto; z-index: 50; color: var(--paper);
+  transition: background-color var(--duration-base) var(--ease-museum), color var(--duration-base) var(--ease-museum), border-color var(--duration-base);
+  border-bottom: 1px solid transparent;
+}
+.mm-header::before { /* velo suave para leer sobre la imagen */
+  content: ""; position: absolute; inset: 0 0 -40px; z-index: -1; pointer-events: none;
+  background: linear-gradient(180deg, color-mix(in srgb, #0b0a08 55%, transparent), transparent);
+  transition: opacity var(--duration-base) var(--ease-museum);
+}
+.mm-header[data-solid] { background: color-mix(in srgb, var(--bg) 92%, transparent); color: var(--ink); border-bottom-color: var(--border); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+.mm-header[data-solid]::before { opacity: 0; }
+.mm-header__bar { display: flex; align-items: center; gap: var(--space-6); min-height: 72px; }
+.mm-header .mm-nav__links { display: flex; }
+.mm-header .mm-nav__links a { font: 500 15px/1 var(--font-sans); color: inherit; text-decoration: none; padding-block: var(--space-2); border-bottom: 1px solid transparent; transition: border-color var(--duration-fast); }
+.mm-header .mm-nav__links a:hover { border-bottom-color: currentColor; }
+.mm-header .mm-lang { border-color: currentColor; }
+.mm-header .mm-lang a { padding: 8px 10px; min-width: 22px; text-align: center; color: inherit; text-decoration: none; }
+.mm-header .mm-lang a[aria-current="true"] { background: var(--paper); color: #13110e; }
+.mm-header[data-solid] .mm-lang a[aria-current="true"] { background: var(--ink); color: var(--bg); }
+.mm-header__menu { display: none; color: inherit; text-decoration: none; font-family: var(--font-mono); font-size: 13px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; }
+.mm-header__menu:hover { text-decoration: underline; }
+@media (max-width: 900px) {
+  .mm-header .mm-nav__links { display: none; }
+  .mm-header .mm-lang { margin-left: auto; }
+  .mm-header__menu { display: inline-flex; }
+}
+@media (min-width: 901px) { .mm-menu { display: none !important; } }
+
+/* Menú móvil: una portada de índice, no un cajón. */
+.mm-menu { position: fixed; inset: 72px 0 0; background: var(--bg); color: var(--ink); overflow-y: auto; border-top: 1px solid var(--border); }
+.mm-menu[hidden] { display: none; }
+.mm-menu__list { list-style: none; margin: 0; padding-block: var(--space-7); display: grid; gap: 0; }
+.mm-menu__list li { display: flex; align-items: baseline; gap: var(--space-4); border-bottom: 1px solid var(--border); padding-block: var(--space-4); }
+.mm-menu__list .mm-numeral { color: var(--accent-ink); min-width: 3ch; }
+.mm-menu__list a { font: 380 clamp(2.5rem, 9vw, 4rem)/1 var(--font-display); letter-spacing: -.02em; color: inherit; text-decoration: none; }
+html.mm-menu-open { overflow: hidden; }
+
+.mm-skip { position: absolute; left: var(--page-margin); top: -100px; z-index: 60; background: var(--ink); color: var(--bg); padding: var(--space-3) var(--space-4); font: 600 15px/1 var(--font-sans); }
+.mm-skip:focus { top: var(--space-3); }
+.mm-header :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.mm-header:not([data-solid]) :focus-visible { outline-color: var(--paper); }
+
+/* ───────── Obra con cartela ───────── */
+.mm-artwork-fig { margin: 0; display: grid; gap: var(--space-3); }
+.mm-artwork-fig .mm-media > img { transition: transform var(--duration-epoch) var(--ease-museum), opacity var(--duration-slow) var(--ease-museum); }
+.mm-cartela--fig { border-top-color: var(--border-strong); max-width: 40ch; }
+.mm-cartela__source { margin: var(--space-1) 0 0; }
+.mm-cartela__source a, .mm-credit a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.mm-cartela__source a:hover { color: var(--accent-ink); }
+.mm-ticket__brand::before { content: none; }
+
+/* Créditos: una línea de cartela en itálica, en minúscula, no un rótulo mono en mayúsculas. */
+.mm-credit { font: italic 400 13px/1.45 var(--font-display); letter-spacing: 0; text-transform: none; }
+.mm-credit--below { padding-top: var(--space-2); }
+.mm-credit, .mm-lab__hint, .lp-open2__list p, .mv-piece__line { text-wrap: pretty; }

@@ -1,0 +1,2091 @@
+{
+  "la-tour-magdalena": {
+    "slug": "la-tour-magdalena",
+    "title": {
+      "es": "La Magdalena penitente",
+      "en": "The Penitent Magdalen"
+    },
+    "artist": {
+      "es": "Georges de La Tour",
+      "en": "Georges de La Tour"
+    },
+    "date": {
+      "es": "c. 1640",
+      "en": "c. 1640"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/436839",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 0.7368,
+    "focus": "60% 40%",
+    "sizes": [
+      {
+        "src": "/works/la-tour-magdalena-640.webp",
+        "width": 640,
+        "height": 869
+      },
+      {
+        "src": "/works/la-tour-magdalena-1280.webp",
+        "width": 1280,
+        "height": 1737
+      },
+      {
+        "src": "/works/la-tour-magdalena-2000.webp",
+        "width": 2000,
+        "height": 2715
+      },
+      {
+        "src": "/works/la-tour-magdalena-2800.webp",
+        "width": 2800,
+        "height": 3800
+      }
+    ],
+    "raw": {
+      "artist": "Georges de La Tour",
+      "date": "ca. 1640",
+      "medium": "Oil on canvas",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/436839",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 0.7368,
+      "sizes": [
+        {
+          "src": "/works/la-tour-magdalena-640.webp",
+          "width": 640,
+          "height": 869
+        },
+        {
+          "src": "/works/la-tour-magdalena-1280.webp",
+          "width": 1280,
+          "height": 1737
+        },
+        {
+          "src": "/works/la-tour-magdalena-2000.webp",
+          "width": 2000,
+          "height": 2715
+        },
+        {
+          "src": "/works/la-tour-magdalena-2800.webp",
+          "width": 2800,
+          "height": 3800
+        }
+      ]
+    }
+  },
+  "caravaggio-musicos": {
+    "slug": "caravaggio-musicos",
+    "title": {
+      "es": "Los músicos",
+      "en": "The Musicians"
+    },
+    "artist": {
+      "es": "Caravaggio",
+      "en": "Caravaggio"
+    },
+    "date": {
+      "es": "1597",
+      "en": "1597"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/435844",
+    "license": "CC0",
+    "color": "#281808",
+    "ratio": 1.2882,
+    "focus": "40% 35%",
+    "sizes": [
+      {
+        "src": "/works/caravaggio-musicos-640.webp",
+        "width": 640,
+        "height": 497
+      },
+      {
+        "src": "/works/caravaggio-musicos-1280.webp",
+        "width": 1280,
+        "height": 993
+      },
+      {
+        "src": "/works/caravaggio-musicos-2000.webp",
+        "width": 2000,
+        "height": 1553
+      },
+      {
+        "src": "/works/caravaggio-musicos-2800.webp",
+        "width": 2800,
+        "height": 2174
+      }
+    ],
+    "raw": {
+      "artist": "Caravaggio (Michelangelo Merisi)",
+      "date": "1597",
+      "medium": "Oil on canvas",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/435844",
+      "license": "CC0",
+      "color": "#281808",
+      "ratio": 1.2882,
+      "sizes": [
+        {
+          "src": "/works/caravaggio-musicos-640.webp",
+          "width": 640,
+          "height": 497
+        },
+        {
+          "src": "/works/caravaggio-musicos-1280.webp",
+          "width": 1280,
+          "height": 993
+        },
+        {
+          "src": "/works/caravaggio-musicos-2000.webp",
+          "width": 2000,
+          "height": 1553
+        },
+        {
+          "src": "/works/caravaggio-musicos-2800.webp",
+          "width": 2800,
+          "height": 2174
+        }
+      ]
+    }
+  },
+  "rembrandt-aristoteles": {
+    "slug": "rembrandt-aristoteles",
+    "title": {
+      "es": "Aristóteles con un busto de Homero",
+      "en": "Aristotle with a Bust of Homer"
+    },
+    "artist": {
+      "es": "Rembrandt",
+      "en": "Rembrandt"
+    },
+    "date": {
+      "es": "1653",
+      "en": "1653"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/437394",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 0.948,
+    "focus": "45% 35%",
+    "sizes": [
+      {
+        "src": "/works/rembrandt-aristoteles-640.webp",
+        "width": 640,
+        "height": 675
+      },
+      {
+        "src": "/works/rembrandt-aristoteles-1280.webp",
+        "width": 1280,
+        "height": 1350
+      },
+      {
+        "src": "/works/rembrandt-aristoteles-2000.webp",
+        "width": 2000,
+        "height": 2110
+      },
+      {
+        "src": "/works/rembrandt-aristoteles-2800.webp",
+        "width": 2800,
+        "height": 2954
+      }
+    ],
+    "raw": {
+      "artist": "Rembrandt (Rembrandt van Rijn)",
+      "date": "1653",
+      "medium": "Oil on canvas",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/437394",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 0.948,
+      "sizes": [
+        {
+          "src": "/works/rembrandt-aristoteles-640.webp",
+          "width": 640,
+          "height": 675
+        },
+        {
+          "src": "/works/rembrandt-aristoteles-1280.webp",
+          "width": 1280,
+          "height": 1350
+        },
+        {
+          "src": "/works/rembrandt-aristoteles-2000.webp",
+          "width": 2000,
+          "height": 2110
+        },
+        {
+          "src": "/works/rembrandt-aristoteles-2800.webp",
+          "width": 2800,
+          "height": 2954
+        }
+      ]
+    }
+  },
+  "bruegel-segadores": {
+    "slug": "bruegel-segadores",
+    "title": {
+      "es": "Los segadores",
+      "en": "The Harvesters"
+    },
+    "artist": {
+      "es": "Pieter Bruegel el Viejo",
+      "en": "Pieter Bruegel the Elder"
+    },
+    "date": {
+      "es": "1565",
+      "en": "1565"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/435809",
+    "license": "CC0",
+    "color": "#c8b8a8",
+    "ratio": 1.3567,
+    "focus": "50% 55%",
+    "sizes": [
+      {
+        "src": "/works/bruegel-segadores-640.webp",
+        "width": 640,
+        "height": 472
+      },
+      {
+        "src": "/works/bruegel-segadores-1280.webp",
+        "width": 1280,
+        "height": 943
+      },
+      {
+        "src": "/works/bruegel-segadores-2000.webp",
+        "width": 2000,
+        "height": 1474
+      },
+      {
+        "src": "/works/bruegel-segadores-2800.webp",
+        "width": 2800,
+        "height": 2064
+      }
+    ],
+    "raw": {
+      "artist": "Pieter Bruegel the Elder",
+      "date": "1565",
+      "medium": "Oil on oak",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/435809",
+      "license": "CC0",
+      "color": "#c8b8a8",
+      "ratio": 1.3567,
+      "sizes": [
+        {
+          "src": "/works/bruegel-segadores-640.webp",
+          "width": 640,
+          "height": 472
+        },
+        {
+          "src": "/works/bruegel-segadores-1280.webp",
+          "width": 1280,
+          "height": 943
+        },
+        {
+          "src": "/works/bruegel-segadores-2000.webp",
+          "width": 2000,
+          "height": 1474
+        },
+        {
+          "src": "/works/bruegel-segadores-2800.webp",
+          "width": 2800,
+          "height": 2064
+        }
+      ]
+    }
+  },
+  "carnevale-nacimiento": {
+    "slug": "carnevale-nacimiento",
+    "title": {
+      "es": "El nacimiento de la Virgen",
+      "en": "The Birth of the Virgin"
+    },
+    "artist": {
+      "es": "Fra Carnevale",
+      "en": "Fra Carnevale"
+    },
+    "date": {
+      "es": "1467",
+      "en": "1467"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/435848",
+    "license": "CC0",
+    "color": "#b8b8b8",
+    "ratio": 0.6709,
+    "focus": "50% 30%",
+    "sizes": [
+      {
+        "src": "/works/carnevale-nacimiento-640.webp",
+        "width": 640,
+        "height": 954
+      },
+      {
+        "src": "/works/carnevale-nacimiento-1280.webp",
+        "width": 1280,
+        "height": 1908
+      },
+      {
+        "src": "/works/carnevale-nacimiento-2000.webp",
+        "width": 2000,
+        "height": 2981
+      }
+    ],
+    "raw": {
+      "artist": "Fra Carnevale (Bartolomeo di Giovanni Corradini)",
+      "date": "1467",
+      "medium": "Tempera and oil on wood",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/435848",
+      "license": "CC0",
+      "color": "#b8b8b8",
+      "ratio": 0.6709,
+      "sizes": [
+        {
+          "src": "/works/carnevale-nacimiento-640.webp",
+          "width": 640,
+          "height": 954
+        },
+        {
+          "src": "/works/carnevale-nacimiento-1280.webp",
+          "width": 1280,
+          "height": 1908
+        },
+        {
+          "src": "/works/carnevale-nacimiento-2000.webp",
+          "width": 2000,
+          "height": 2981
+        }
+      ]
+    }
+  },
+  "kouros": {
+    "slug": "kouros",
+    "title": {
+      "es": "Kurós de mármol",
+      "en": "Marble statue of a kouros"
+    },
+    "artist": {
+      "es": "Escultor ático",
+      "en": "Attic sculptor"
+    },
+    "date": {
+      "es": "c. 590–580 a. C.",
+      "en": "c. 590–580 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/253370",
+    "license": "CC0",
+    "color": "#787878",
+    "ratio": 0.6715,
+    "focus": "50% 20%",
+    "sizes": [
+      {
+        "src": "/works/kouros-640.webp",
+        "width": 640,
+        "height": 953
+      },
+      {
+        "src": "/works/kouros-1280.webp",
+        "width": 1280,
+        "height": 1906
+      },
+      {
+        "src": "/works/kouros-2000.webp",
+        "width": 2000,
+        "height": 2978
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 590–580 BCE",
+      "medium": "Marble, Naxian",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/253370",
+      "license": "CC0",
+      "color": "#787878",
+      "ratio": 0.6715,
+      "sizes": [
+        {
+          "src": "/works/kouros-640.webp",
+          "width": 640,
+          "height": 953
+        },
+        {
+          "src": "/works/kouros-1280.webp",
+          "width": 1280,
+          "height": 1906
+        },
+        {
+          "src": "/works/kouros-2000.webp",
+          "width": 2000,
+          "height": 2978
+        }
+      ]
+    }
+  },
+  "figura-cicladica": {
+    "slug": "figura-cicladica",
+    "title": {
+      "es": "Figura femenina de mármol",
+      "en": "Marble female figure"
+    },
+    "artist": {
+      "es": "Maestro Bastis, Cícladas",
+      "en": "Bastis Master, Cyclades"
+    },
+    "date": {
+      "es": "2600–2400 a. C.",
+      "en": "2600–2400 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/255275",
+    "license": "CC0",
+    "color": "#686868",
+    "ratio": 0.667,
+    "focus": "50% 35%",
+    "sizes": [
+      {
+        "src": "/works/figura-cicladica-640.webp",
+        "width": 640,
+        "height": 960
+      },
+      {
+        "src": "/works/figura-cicladica-1280.webp",
+        "width": 1280,
+        "height": 1919
+      },
+      {
+        "src": "/works/figura-cicladica-1334.webp",
+        "width": 1334,
+        "height": 2000
+      }
+    ],
+    "raw": {
+      "artist": "Bastis Master",
+      "date": "2600–2400 BCE",
+      "medium": "Marble",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/255275",
+      "license": "CC0",
+      "color": "#686868",
+      "ratio": 0.667,
+      "sizes": [
+        {
+          "src": "/works/figura-cicladica-640.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/works/figura-cicladica-1280.webp",
+          "width": 1280,
+          "height": 1919
+        },
+        {
+          "src": "/works/figura-cicladica-1334.webp",
+          "width": 1334,
+          "height": 2000
+        }
+      ]
+    }
+  },
+  "seurat-grande-jatte": {
+    "slug": "seurat-grande-jatte",
+    "title": {
+      "es": "Tarde de domingo en la isla de La Grande Jatte",
+      "en": "A Sunday on La Grande Jatte — 1884"
+    },
+    "artist": {
+      "es": "Georges Seurat",
+      "en": "Georges Seurat"
+    },
+    "date": {
+      "es": "1884–86",
+      "en": "1884–86"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/27992",
+    "license": "CC0",
+    "color": "#485848",
+    "ratio": 1.492,
+    "focus": "68% 55%",
+    "sizes": [
+      {
+        "src": "/works/seurat-grande-jatte-640.webp",
+        "width": 640,
+        "height": 429
+      },
+      {
+        "src": "/works/seurat-grande-jatte-1280.webp",
+        "width": 1280,
+        "height": 858
+      },
+      {
+        "src": "/works/seurat-grande-jatte-1686.webp",
+        "width": 1686,
+        "height": 1130
+      }
+    ],
+    "raw": {
+      "artist": "Georges Seurat",
+      "date": "1884–86, border added 1888–89",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/27992",
+      "license": "CC0",
+      "color": "#485848",
+      "ratio": 1.492,
+      "sizes": [
+        {
+          "src": "/works/seurat-grande-jatte-640.webp",
+          "width": 640,
+          "height": 429
+        },
+        {
+          "src": "/works/seurat-grande-jatte-1280.webp",
+          "width": 1280,
+          "height": 858
+        },
+        {
+          "src": "/works/seurat-grande-jatte-1686.webp",
+          "width": 1686,
+          "height": 1130
+        }
+      ]
+    }
+  },
+  "monet-almiares": {
+    "slug": "monet-almiares",
+    "title": {
+      "es": "Almiares (final del verano)",
+      "en": "Stacks of Wheat (End of Summer)"
+    },
+    "artist": {
+      "es": "Claude Monet",
+      "en": "Claude Monet"
+    },
+    "date": {
+      "es": "1890–91",
+      "en": "1890–91"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/64818",
+    "license": "CC0",
+    "color": "#a8a8a8",
+    "ratio": 1.6928,
+    "focus": "50% 60%",
+    "sizes": [
+      {
+        "src": "/works/monet-almiares-640.webp",
+        "width": 640,
+        "height": 378
+      },
+      {
+        "src": "/works/monet-almiares-1280.webp",
+        "width": 1280,
+        "height": 756
+      },
+      {
+        "src": "/works/monet-almiares-1686.webp",
+        "width": 1686,
+        "height": 996
+      }
+    ],
+    "raw": {
+      "artist": "Claude Monet",
+      "date": "1890–91",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/64818",
+      "license": "CC0",
+      "color": "#a8a8a8",
+      "ratio": 1.6928,
+      "sizes": [
+        {
+          "src": "/works/monet-almiares-640.webp",
+          "width": 640,
+          "height": 378
+        },
+        {
+          "src": "/works/monet-almiares-1280.webp",
+          "width": 1280,
+          "height": 756
+        },
+        {
+          "src": "/works/monet-almiares-1686.webp",
+          "width": 1686,
+          "height": 996
+        }
+      ]
+    }
+  },
+  "van-gogh-autorretrato": {
+    "slug": "van-gogh-autorretrato",
+    "title": {
+      "es": "Autorretrato",
+      "en": "Self-Portrait"
+    },
+    "artist": {
+      "es": "Vincent van Gogh",
+      "en": "Vincent van Gogh"
+    },
+    "date": {
+      "es": "1887",
+      "en": "1887"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/80607",
+    "license": "CC0",
+    "color": "#383838",
+    "ratio": 0.7846,
+    "focus": "50% 35%",
+    "sizes": [
+      {
+        "src": "/works/van-gogh-autorretrato-640.webp",
+        "width": 640,
+        "height": 816
+      },
+      {
+        "src": "/works/van-gogh-autorretrato-1280.webp",
+        "width": 1280,
+        "height": 1632
+      },
+      {
+        "src": "/works/van-gogh-autorretrato-1686.webp",
+        "width": 1686,
+        "height": 2149
+      }
+    ],
+    "raw": {
+      "artist": "Vincent van Gogh",
+      "date": "1887",
+      "medium": "Oil on artist's board, mounted on cradled panel",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/80607",
+      "license": "CC0",
+      "color": "#383838",
+      "ratio": 0.7846,
+      "sizes": [
+        {
+          "src": "/works/van-gogh-autorretrato-640.webp",
+          "width": 640,
+          "height": 816
+        },
+        {
+          "src": "/works/van-gogh-autorretrato-1280.webp",
+          "width": 1280,
+          "height": 1632
+        },
+        {
+          "src": "/works/van-gogh-autorretrato-1686.webp",
+          "width": 1686,
+          "height": 2149
+        }
+      ]
+    }
+  },
+  "cueva-manos": {
+    "slug": "cueva-manos",
+    "title": {
+      "es": "Cueva de las Manos, Santa Cruz (Argentina)",
+      "en": "Cueva de las Manos, Santa Cruz (Argentina)"
+    },
+    "artist": {
+      "es": "Cazadores-recolectores de la Patagonia",
+      "en": "Patagonian hunter-gatherers"
+    },
+    "date": {
+      "es": "hace 13 000 – 9000 años",
+      "en": "13,000–9,000 years ago"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Maclemo",
+    "url": "https://commons.wikimedia.org/wiki/File:Cuevamanos1.JPG",
+    "license": "Dominio público",
+    "color": "#c8c8c8",
+    "ratio": 1.3333,
+    "focus": "38% 55%",
+    "sizes": [
+      {
+        "src": "/works/cueva-manos-640.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/works/cueva-manos-1280.webp",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "/works/cueva-manos-2000.webp",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "/works/cueva-manos-2800.webp",
+        "width": 2800,
+        "height": 2100
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Cuevamanos1.JPG",
+      "license": "Dominio público",
+      "photographer": "Maclemo",
+      "color": "#c8c8c8",
+      "ratio": 1.3333,
+      "sizes": [
+        {
+          "src": "/works/cueva-manos-640.webp",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "src": "/works/cueva-manos-1280.webp",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/works/cueva-manos-2000.webp",
+          "width": 2000,
+          "height": 1500
+        },
+        {
+          "src": "/works/cueva-manos-2800.webp",
+          "width": 2800,
+          "height": 2100
+        }
+      ]
+    }
+  },
+  "cueva-manos-pared": {
+    "slug": "cueva-manos-pared",
+    "title": {
+      "es": "Cueva de las Manos, Santa Cruz (Argentina)",
+      "en": "Cueva de las Manos, Santa Cruz (Argentina)"
+    },
+    "artist": {
+      "es": "Cazadores-recolectores de la Patagonia",
+      "en": "Patagonian hunter-gatherers"
+    },
+    "date": {
+      "es": "hace 13 000 – 9000 años",
+      "en": "13,000–9,000 years ago"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Mariano",
+    "url": "https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg",
+    "license": "Dominio público",
+    "color": "#b89898",
+    "ratio": 1.3333,
+    "focus": "35% 45%",
+    "sizes": [
+      {
+        "src": "/works/cueva-manos-pared-640.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/works/cueva-manos-pared-1280.webp",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "/works/cueva-manos-pared-1600.webp",
+        "width": 1600,
+        "height": 1200
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:SantaCruz-CuevaManos-P2210651b.jpg",
+      "license": "Dominio público",
+      "photographer": "Mariano",
+      "color": "#b89898",
+      "ratio": 1.3333,
+      "sizes": [
+        {
+          "src": "/works/cueva-manos-pared-640.webp",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "src": "/works/cueva-manos-pared-1280.webp",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/works/cueva-manos-pared-1600.webp",
+          "width": 1600,
+          "height": 1200
+        }
+      ]
+    }
+  },
+  "kandinsky-improvisacion-30": {
+    "slug": "kandinsky-improvisacion-30",
+    "title": {
+      "es": "Improvisación n.º 30 (Cañones)",
+      "en": "Improvisation No. 30 (Cannons)"
+    },
+    "artist": {
+      "es": "Vasili Kandinsky",
+      "en": "Vasily Kandinsky"
+    },
+    "date": {
+      "es": "1913",
+      "en": "1913"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/8991",
+    "license": "CC0",
+    "color": "#a89888",
+    "ratio": 0.9959,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/kandinsky-improvisacion-30-640.webp",
+        "width": 640,
+        "height": 643
+      },
+      {
+        "src": "/works/kandinsky-improvisacion-30-1280.webp",
+        "width": 1280,
+        "height": 1285
+      },
+      {
+        "src": "/works/kandinsky-improvisacion-30-1686.webp",
+        "width": 1686,
+        "height": 1693
+      }
+    ],
+    "raw": {
+      "artist": "Vasily Kandinsky",
+      "date": "1913",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/8991",
+      "license": "CC0",
+      "color": "#a89888",
+      "ratio": 0.9959,
+      "sizes": [
+        {
+          "src": "/works/kandinsky-improvisacion-30-640.webp",
+          "width": 640,
+          "height": 643
+        },
+        {
+          "src": "/works/kandinsky-improvisacion-30-1280.webp",
+          "width": 1280,
+          "height": 1285
+        },
+        {
+          "src": "/works/kandinsky-improvisacion-30-1686.webp",
+          "width": 1686,
+          "height": 1693
+        }
+      ]
+    }
+  },
+  "mondrian-rombo": {
+    "slug": "mondrian-rombo",
+    "title": {
+      "es": "Composición en rombo con amarillo, negro, azul, rojo y gris",
+      "en": "Lozenge Composition with Yellow, Black, Blue, Red, and Gray"
+    },
+    "artist": {
+      "es": "Piet Mondrian",
+      "en": "Piet Mondrian"
+    },
+    "date": {
+      "es": "1921",
+      "en": "1921"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/109819",
+    "license": "CC0",
+    "color": "#e8e8e8",
+    "ratio": 1,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/mondrian-rombo-640.webp",
+        "width": 640,
+        "height": 640
+      },
+      {
+        "src": "/works/mondrian-rombo-1280.webp",
+        "width": 1280,
+        "height": 1280
+      },
+      {
+        "src": "/works/mondrian-rombo-1686.webp",
+        "width": 1686,
+        "height": 1686
+      }
+    ],
+    "raw": {
+      "artist": "Piet Mondrian",
+      "date": "1921",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/109819",
+      "license": "CC0",
+      "color": "#e8e8e8",
+      "ratio": 1,
+      "sizes": [
+        {
+          "src": "/works/mondrian-rombo-640.webp",
+          "width": 640,
+          "height": 640
+        },
+        {
+          "src": "/works/mondrian-rombo-1280.webp",
+          "width": 1280,
+          "height": 1280
+        },
+        {
+          "src": "/works/mondrian-rombo-1686.webp",
+          "width": 1686,
+          "height": 1686
+        }
+      ]
+    }
+  },
+  "van-gogh-trigal": {
+    "slug": "van-gogh-trigal",
+    "title": {
+      "es": "Trigal con cipreses",
+      "en": "Wheat Field with Cypresses"
+    },
+    "artist": {
+      "es": "Vincent van Gogh",
+      "en": "Vincent van Gogh"
+    },
+    "date": {
+      "es": "1889",
+      "en": "1889"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/436535",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 1.2563,
+    "focus": "50% 40%",
+    "sizes": [
+      {
+        "src": "/works/van-gogh-trigal-640.webp",
+        "width": 640,
+        "height": 509
+      },
+      {
+        "src": "/works/van-gogh-trigal-1280.webp",
+        "width": 1280,
+        "height": 1019
+      },
+      {
+        "src": "/works/van-gogh-trigal-2000.webp",
+        "width": 2000,
+        "height": 1592
+      }
+    ],
+    "raw": {
+      "artist": "Vincent van Gogh",
+      "date": "1889",
+      "medium": "Oil on canvas",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/436535",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 1.2563,
+      "sizes": [
+        {
+          "src": "/works/van-gogh-trigal-640.webp",
+          "width": 640,
+          "height": 509
+        },
+        {
+          "src": "/works/van-gogh-trigal-1280.webp",
+          "width": 1280,
+          "height": 1019
+        },
+        {
+          "src": "/works/van-gogh-trigal-2000.webp",
+          "width": 2000,
+          "height": 1592
+        }
+      ]
+    }
+  },
+  "hatshepsut": {
+    "slug": "hatshepsut",
+    "title": {
+      "es": "Estatua sedente de Hatshepsut",
+      "en": "Seated Statue of Hatshepsut"
+    },
+    "artist": {
+      "es": "Antiguo Egipto, Dinastía XVIII",
+      "en": "Ancient Egypt, Dynasty 18"
+    },
+    "date": {
+      "es": "c. 1473–1458 a. C.",
+      "en": "c. 1473–1458 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/544450",
+    "license": "CC0",
+    "color": "#a8a8a8",
+    "ratio": 0.75,
+    "focus": "50% 25%",
+    "sizes": [
+      {
+        "src": "/works/hatshepsut-640.webp",
+        "width": 640,
+        "height": 853
+      },
+      {
+        "src": "/works/hatshepsut-1280.webp",
+        "width": 1280,
+        "height": 1707
+      },
+      {
+        "src": "/works/hatshepsut-2000.webp",
+        "width": 2000,
+        "height": 2667
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 1473–1458 BCE",
+      "medium": "Indurated limestone, paint",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/544450",
+      "license": "CC0",
+      "color": "#a8a8a8",
+      "ratio": 0.75,
+      "sizes": [
+        {
+          "src": "/works/hatshepsut-640.webp",
+          "width": 640,
+          "height": 853
+        },
+        {
+          "src": "/works/hatshepsut-1280.webp",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "src": "/works/hatshepsut-2000.webp",
+          "width": 2000,
+          "height": 2667
+        }
+      ]
+    }
+  },
+  "boscoreale": {
+    "slug": "boscoreale",
+    "title": {
+      "es": "Pintura mural de la villa de Boscoreale",
+      "en": "Wall painting from the villa at Boscoreale"
+    },
+    "artist": {
+      "es": "Roma, período republicano",
+      "en": "Roman, Late Republican"
+    },
+    "date": {
+      "es": "c. 50–40 a. C.",
+      "en": "c. 50–40 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/247006",
+    "license": "CC0",
+    "color": "#e8e8e8",
+    "ratio": 0.7542,
+    "focus": "50% 40%",
+    "sizes": [
+      {
+        "src": "/works/boscoreale-640.webp",
+        "width": 640,
+        "height": 849
+      },
+      {
+        "src": "/works/boscoreale-1280.webp",
+        "width": 1280,
+        "height": 1697
+      },
+      {
+        "src": "/works/boscoreale-2000.webp",
+        "width": 2000,
+        "height": 2652
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 50–40 BCE",
+      "medium": "Fresco",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/247006",
+      "license": "CC0",
+      "color": "#e8e8e8",
+      "ratio": 0.7542,
+      "sizes": [
+        {
+          "src": "/works/boscoreale-640.webp",
+          "width": 640,
+          "height": 849
+        },
+        {
+          "src": "/works/boscoreale-1280.webp",
+          "width": 1280,
+          "height": 1697
+        },
+        {
+          "src": "/works/boscoreale-2000.webp",
+          "width": 2000,
+          "height": 2652
+        }
+      ]
+    }
+  },
+  "icono-hodegetria": {
+    "slug": "icono-hodegetria",
+    "title": {
+      "es": "Icono de la Virgen y el Niño (Hodegetria)",
+      "en": "Icon of the Virgin and Child, Hodegetria"
+    },
+    "artist": {
+      "es": "Bizantino o de los cruzados",
+      "en": "Byzantine or Crusader"
+    },
+    "date": {
+      "es": "s. XIII",
+      "en": "13th c."
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/831188",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 0.7438,
+    "focus": "50% 30%",
+    "sizes": [
+      {
+        "src": "/works/icono-hodegetria-640.webp",
+        "width": 640,
+        "height": 861
+      },
+      {
+        "src": "/works/icono-hodegetria-1280.webp",
+        "width": 1280,
+        "height": 1721
+      },
+      {
+        "src": "/works/icono-hodegetria-2000.webp",
+        "width": 2000,
+        "height": 2689
+      }
+    ],
+    "raw": {
+      "artist": "Byzantine or Crusader",
+      "date": "13th century",
+      "medium": "Tempera on wood",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/831188",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 0.7438,
+      "sizes": [
+        {
+          "src": "/works/icono-hodegetria-640.webp",
+          "width": 640,
+          "height": 861
+        },
+        {
+          "src": "/works/icono-hodegetria-1280.webp",
+          "width": 1280,
+          "height": 1721
+        },
+        {
+          "src": "/works/icono-hodegetria-2000.webp",
+          "width": 2000,
+          "height": 2689
+        }
+      ]
+    }
+  },
+  "pedret": {
+    "slug": "pedret",
+    "title": {
+      "es": "La Virgen y el Niño en majestad y la Adoración de los Magos",
+      "en": "The Virgin and Child in Majesty and the Adoration of the Magi"
+    },
+    "artist": {
+      "es": "Maestro de Pedret",
+      "en": "Master of Pedret"
+    },
+    "date": {
+      "es": "c. 1100",
+      "en": "c. 1100"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/472381",
+    "license": "CC0",
+    "color": "#a88878",
+    "ratio": 0.9966,
+    "focus": "50% 30%",
+    "sizes": [
+      {
+        "src": "/works/pedret-640.webp",
+        "width": 640,
+        "height": 642
+      },
+      {
+        "src": "/works/pedret-1280.webp",
+        "width": 1280,
+        "height": 1284
+      },
+      {
+        "src": "/works/pedret-2000.webp",
+        "width": 2000,
+        "height": 2007
+      }
+    ],
+    "raw": {
+      "artist": "Master of Pedret",
+      "date": "ca. 1100",
+      "medium": "Fresco transferred to canvas",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/472381",
+      "license": "CC0",
+      "color": "#a88878",
+      "ratio": 0.9966,
+      "sizes": [
+        {
+          "src": "/works/pedret-640.webp",
+          "width": 640,
+          "height": 642
+        },
+        {
+          "src": "/works/pedret-1280.webp",
+          "width": 1280,
+          "height": 1284
+        },
+        {
+          "src": "/works/pedret-2000.webp",
+          "width": 2000,
+          "height": 2007
+        }
+      ]
+    }
+  },
+  "duccio-madonna": {
+    "slug": "duccio-madonna",
+    "title": {
+      "es": "Virgen con el Niño",
+      "en": "Madonna and Child"
+    },
+    "artist": {
+      "es": "Duccio di Buoninsegna",
+      "en": "Duccio di Buoninsegna"
+    },
+    "date": {
+      "es": "c. 1290–1300",
+      "en": "c. 1290–1300"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/438754",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 0.7614,
+    "focus": "50% 35%",
+    "sizes": [
+      {
+        "src": "/works/duccio-madonna-640.webp",
+        "width": 640,
+        "height": 841
+      },
+      {
+        "src": "/works/duccio-madonna-1280.webp",
+        "width": 1280,
+        "height": 1681
+      },
+      {
+        "src": "/works/duccio-madonna-2000.webp",
+        "width": 2000,
+        "height": 2627
+      }
+    ],
+    "raw": {
+      "artist": "Duccio di Buoninsegna",
+      "date": "ca. 1290–1300",
+      "medium": "Tempera and gold on wood",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/438754",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 0.7614,
+      "sizes": [
+        {
+          "src": "/works/duccio-madonna-640.webp",
+          "width": 640,
+          "height": 841
+        },
+        {
+          "src": "/works/duccio-madonna-1280.webp",
+          "width": 1280,
+          "height": 1681
+        },
+        {
+          "src": "/works/duccio-madonna-2000.webp",
+          "width": 2000,
+          "height": 2627
+        }
+      ]
+    }
+  },
+  "bronzino-joven": {
+    "slug": "bronzino-joven",
+    "title": {
+      "es": "Retrato de un joven",
+      "en": "Portrait of a Young Man"
+    },
+    "artist": {
+      "es": "Bronzino",
+      "en": "Bronzino"
+    },
+    "date": {
+      "es": "década de 1530",
+      "en": "1530s"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/435802",
+    "license": "CC0",
+    "color": "#181818",
+    "ratio": 0.7853,
+    "focus": "50% 30%",
+    "sizes": [
+      {
+        "src": "/works/bronzino-joven-640.webp",
+        "width": 640,
+        "height": 815
+      },
+      {
+        "src": "/works/bronzino-joven-1280.webp",
+        "width": 1280,
+        "height": 1630
+      },
+      {
+        "src": "/works/bronzino-joven-2000.webp",
+        "width": 2000,
+        "height": 2547
+      }
+    ],
+    "raw": {
+      "artist": "Bronzino (Agnolo di Cosimo di Mariano)",
+      "date": "1530s",
+      "medium": "Oil on wood",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/435802",
+      "license": "CC0",
+      "color": "#181818",
+      "ratio": 0.7853,
+      "sizes": [
+        {
+          "src": "/works/bronzino-joven-640.webp",
+          "width": 640,
+          "height": 815
+        },
+        {
+          "src": "/works/bronzino-joven-1280.webp",
+          "width": 1280,
+          "height": 1630
+        },
+        {
+          "src": "/works/bronzino-joven-2000.webp",
+          "width": 2000,
+          "height": 2547
+        }
+      ]
+    }
+  },
+  "fragonard-carta": {
+    "slug": "fragonard-carta",
+    "title": {
+      "es": "La carta de amor",
+      "en": "The Love Letter"
+    },
+    "artist": {
+      "es": "Jean-Honoré Fragonard",
+      "en": "Jean-Honoré Fragonard"
+    },
+    "date": {
+      "es": "principios de la década de 1770",
+      "en": "early 1770s"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/436322",
+    "license": "CC0",
+    "color": "#683818",
+    "ratio": 0.8082,
+    "focus": "50% 35%",
+    "sizes": [
+      {
+        "src": "/works/fragonard-carta-640.webp",
+        "width": 640,
+        "height": 792
+      },
+      {
+        "src": "/works/fragonard-carta-1280.webp",
+        "width": 1280,
+        "height": 1584
+      },
+      {
+        "src": "/works/fragonard-carta-2000.webp",
+        "width": 2000,
+        "height": 2475
+      }
+    ],
+    "raw": {
+      "artist": "Jean Honoré Fragonard",
+      "date": "early 1770s",
+      "medium": "Oil on canvas",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/436322",
+      "license": "CC0",
+      "color": "#683818",
+      "ratio": 0.8082,
+      "sizes": [
+        {
+          "src": "/works/fragonard-carta-640.webp",
+          "width": 640,
+          "height": 792
+        },
+        {
+          "src": "/works/fragonard-carta-1280.webp",
+          "width": 1280,
+          "height": 1584
+        },
+        {
+          "src": "/works/fragonard-carta-2000.webp",
+          "width": 2000,
+          "height": 2475
+        }
+      ]
+    }
+  },
+  "david-socrates": {
+    "slug": "david-socrates",
+    "title": {
+      "es": "La muerte de Sócrates",
+      "en": "The Death of Socrates"
+    },
+    "artist": {
+      "es": "Jacques-Louis David",
+      "en": "Jacques-Louis David"
+    },
+    "date": {
+      "es": "1787",
+      "en": "1787"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/436105",
+    "license": "CC0",
+    "color": "#181818",
+    "ratio": 1.5021,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/david-socrates-640.webp",
+        "width": 640,
+        "height": 426
+      },
+      {
+        "src": "/works/david-socrates-1280.webp",
+        "width": 1280,
+        "height": 852
+      },
+      {
+        "src": "/works/david-socrates-2000.webp",
+        "width": 2000,
+        "height": 1332
+      }
+    ],
+    "raw": {
+      "artist": "Jacques Louis David",
+      "date": "1787",
+      "medium": "Oil on canvas",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/436105",
+      "license": "CC0",
+      "color": "#181818",
+      "ratio": 1.5021,
+      "sizes": [
+        {
+          "src": "/works/david-socrates-640.webp",
+          "width": 640,
+          "height": 426
+        },
+        {
+          "src": "/works/david-socrates-1280.webp",
+          "width": 1280,
+          "height": 852
+        },
+        {
+          "src": "/works/david-socrates-2000.webp",
+          "width": 2000,
+          "height": 1332
+        }
+      ]
+    }
+  },
+  "turner-barcas": {
+    "slug": "turner-barcas",
+    "title": {
+      "es": "Barcas de pesca con vendedores regateando por el pescado",
+      "en": "Fishing Boats with Hucksters Bargaining for Fish"
+    },
+    "artist": {
+      "es": "J. M. W. Turner",
+      "en": "J. M. W. Turner"
+    },
+    "date": {
+      "es": "1837–38",
+      "en": "1837–38"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/4796",
+    "license": "CC0",
+    "color": "#585848",
+    "ratio": 1.2949,
+    "focus": "45% 50%",
+    "sizes": [
+      {
+        "src": "/works/turner-barcas-640.webp",
+        "width": 640,
+        "height": 494
+      },
+      {
+        "src": "/works/turner-barcas-1280.webp",
+        "width": 1280,
+        "height": 988
+      },
+      {
+        "src": "/works/turner-barcas-1686.webp",
+        "width": 1686,
+        "height": 1302
+      }
+    ],
+    "raw": {
+      "artist": "Joseph Mallord William Turner",
+      "date": "1837–38",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/4796",
+      "license": "CC0",
+      "color": "#585848",
+      "ratio": 1.2949,
+      "sizes": [
+        {
+          "src": "/works/turner-barcas-640.webp",
+          "width": 640,
+          "height": 494
+        },
+        {
+          "src": "/works/turner-barcas-1280.webp",
+          "width": 1280,
+          "height": 988
+        },
+        {
+          "src": "/works/turner-barcas-1686.webp",
+          "width": 1686,
+          "height": 1302
+        }
+      ]
+    }
+  },
+  "courbet-loro": {
+    "slug": "courbet-loro",
+    "title": {
+      "es": "Mujer con un loro",
+      "en": "Woman with a Parrot"
+    },
+    "artist": {
+      "es": "Gustave Courbet",
+      "en": "Gustave Courbet"
+    },
+    "date": {
+      "es": "1866",
+      "en": "1866"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/436002",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 1.4864,
+    "focus": "45% 45%",
+    "sizes": [
+      {
+        "src": "/works/courbet-loro-640.webp",
+        "width": 640,
+        "height": 430
+      },
+      {
+        "src": "/works/courbet-loro-1280.webp",
+        "width": 1280,
+        "height": 861
+      },
+      {
+        "src": "/works/courbet-loro-2000.webp",
+        "width": 2000,
+        "height": 1346
+      }
+    ],
+    "raw": {
+      "artist": "Gustave Courbet",
+      "date": "1866",
+      "medium": "Oil on canvas",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/436002",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 1.4864,
+      "sizes": [
+        {
+          "src": "/works/courbet-loro-640.webp",
+          "width": 640,
+          "height": 430
+        },
+        {
+          "src": "/works/courbet-loro-1280.webp",
+          "width": 1280,
+          "height": 861
+        },
+        {
+          "src": "/works/courbet-loro-2000.webp",
+          "width": 2000,
+          "height": 1346
+        }
+      ]
+    }
+  },
+  "hokusai-ola": {
+    "slug": "hokusai-ola",
+    "title": {
+      "es": "La gran ola de Kanagawa",
+      "en": "The Great Wave off Kanagawa"
+    },
+    "artist": {
+      "es": "Katsushika Hokusai",
+      "en": "Katsushika Hokusai"
+    },
+    "date": {
+      "es": "c. 1830–32",
+      "en": "c. 1830–32"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/45434",
+    "license": "CC0",
+    "color": "#f8f8e8",
+    "ratio": 1.4877,
+    "focus": "40% 50%",
+    "sizes": [
+      {
+        "src": "/works/hokusai-ola-640.webp",
+        "width": 640,
+        "height": 430
+      },
+      {
+        "src": "/works/hokusai-ola-1280.webp",
+        "width": 1280,
+        "height": 861
+      },
+      {
+        "src": "/works/hokusai-ola-2000.webp",
+        "width": 2000,
+        "height": 1344
+      }
+    ],
+    "raw": {
+      "artist": "Katsushika Hokusai",
+      "date": "ca. 1830–32",
+      "medium": "Woodblock print; ink and color on paper",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/45434",
+      "license": "CC0",
+      "color": "#f8f8e8",
+      "ratio": 1.4877,
+      "sizes": [
+        {
+          "src": "/works/hokusai-ola-640.webp",
+          "width": 640,
+          "height": 430
+        },
+        {
+          "src": "/works/hokusai-ola-1280.webp",
+          "width": 1280,
+          "height": 861
+        },
+        {
+          "src": "/works/hokusai-ola-2000.webp",
+          "width": 2000,
+          "height": 1344
+        }
+      ]
+    }
+  },
+  "moreau-edipo": {
+    "slug": "moreau-edipo",
+    "title": {
+      "es": "Edipo y la Esfinge",
+      "en": "Oedipus and the Sphinx"
+    },
+    "artist": {
+      "es": "Gustave Moreau",
+      "en": "Gustave Moreau"
+    },
+    "date": {
+      "es": "1864",
+      "en": "1864"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/437153",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 0.518,
+    "focus": "50% 35%",
+    "sizes": [
+      {
+        "src": "/works/moreau-edipo-640.webp",
+        "width": 640,
+        "height": 1236
+      },
+      {
+        "src": "/works/moreau-edipo-1280.webp",
+        "width": 1280,
+        "height": 2471
+      },
+      {
+        "src": "/works/moreau-edipo-2000.webp",
+        "width": 2000,
+        "height": 3861
+      }
+    ],
+    "raw": {
+      "artist": "Gustave Moreau",
+      "date": "1864",
+      "medium": "Oil on canvas",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/437153",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 0.518,
+      "sizes": [
+        {
+          "src": "/works/moreau-edipo-640.webp",
+          "width": 640,
+          "height": 1236
+        },
+        {
+          "src": "/works/moreau-edipo-1280.webp",
+          "width": 1280,
+          "height": 2471
+        },
+        {
+          "src": "/works/moreau-edipo-2000.webp",
+          "width": 2000,
+          "height": 3861
+        }
+      ]
+    }
+  },
+  "mucha-zodiaco": {
+    "slug": "mucha-zodiaco",
+    "title": {
+      "es": "Zodiaco (La Plume)",
+      "en": "Zodiac (La Plume)"
+    },
+    "artist": {
+      "es": "Alfons Mucha",
+      "en": "Alphonse Mucha"
+    },
+    "date": {
+      "es": "1896–97",
+      "en": "1896–97"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/111986",
+    "license": "CC0",
+    "color": "#d8b888",
+    "ratio": 0.745,
+    "focus": "50% 30%",
+    "sizes": [
+      {
+        "src": "/works/mucha-zodiaco-640.webp",
+        "width": 640,
+        "height": 859
+      },
+      {
+        "src": "/works/mucha-zodiaco-1280.webp",
+        "width": 1280,
+        "height": 1718
+      },
+      {
+        "src": "/works/mucha-zodiaco-1686.webp",
+        "width": 1686,
+        "height": 2263
+      }
+    ],
+    "raw": {
+      "artist": "Alphonse Marie Mucha",
+      "date": "1896–97",
+      "medium": "Color lithograph from multiple stones on tan wove paper",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/111986",
+      "license": "CC0",
+      "color": "#d8b888",
+      "ratio": 0.745,
+      "sizes": [
+        {
+          "src": "/works/mucha-zodiaco-640.webp",
+          "width": 640,
+          "height": 859
+        },
+        {
+          "src": "/works/mucha-zodiaco-1280.webp",
+          "width": 1280,
+          "height": 1718
+        },
+        {
+          "src": "/works/mucha-zodiaco-1686.webp",
+          "width": 1686,
+          "height": 2263
+        }
+      ]
+    }
+  },
+  "marc-molino": {
+    "slug": "marc-molino",
+    "title": {
+      "es": "El molino embrujado",
+      "en": "The Bewitched Mill"
+    },
+    "artist": {
+      "es": "Franz Marc",
+      "en": "Franz Marc"
+    },
+    "date": {
+      "es": "1913",
+      "en": "1913"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/9021",
+    "license": "CC0",
+    "color": "#d8d8d8",
+    "ratio": 0.6907,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/marc-molino-640.webp",
+        "width": 640,
+        "height": 927
+      },
+      {
+        "src": "/works/marc-molino-1280.webp",
+        "width": 1280,
+        "height": 1853
+      },
+      {
+        "src": "/works/marc-molino-1686.webp",
+        "width": 1686,
+        "height": 2441
+      }
+    ],
+    "raw": {
+      "artist": "Franz Marc",
+      "date": "1913",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/9021",
+      "license": "CC0",
+      "color": "#d8d8d8",
+      "ratio": 0.6907,
+      "sizes": [
+        {
+          "src": "/works/marc-molino-640.webp",
+          "width": 640,
+          "height": 927
+        },
+        {
+          "src": "/works/marc-molino-1280.webp",
+          "width": 1280,
+          "height": 1853
+        },
+        {
+          "src": "/works/marc-molino-1686.webp",
+          "width": 1686,
+          "height": 2441
+        }
+      ]
+    }
+  },
+  "velazquez-pareja": {
+    "slug": "velazquez-pareja",
+    "title": {
+      "es": "Juan de Pareja",
+      "en": "Juan de Pareja"
+    },
+    "artist": {
+      "es": "Diego Velázquez",
+      "en": "Diego Velázquez"
+    },
+    "date": {
+      "es": "1650",
+      "en": "1650"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/437869",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 0.8637,
+    "focus": "50% 30%",
+    "sizes": [
+      {
+        "src": "/works/velazquez-pareja-640.webp",
+        "width": 640,
+        "height": 742
+      },
+      {
+        "src": "/works/velazquez-pareja-1280.webp",
+        "width": 1280,
+        "height": 1482
+      },
+      {
+        "src": "/works/velazquez-pareja-2000.webp",
+        "width": 2000,
+        "height": 2316
+      },
+      {
+        "src": "/works/velazquez-pareja-2800.webp",
+        "width": 2800,
+        "height": 3242
+      }
+    ],
+    "raw": {
+      "artist": "Velázquez (Diego Rodríguez de Silva y Velázquez)",
+      "date": "1650",
+      "medium": "Oil on canvas",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/437869",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 0.8637,
+      "sizes": [
+        {
+          "src": "/works/velazquez-pareja-640.webp",
+          "width": 640,
+          "height": 742
+        },
+        {
+          "src": "/works/velazquez-pareja-1280.webp",
+          "width": 1280,
+          "height": 1482
+        },
+        {
+          "src": "/works/velazquez-pareja-2000.webp",
+          "width": 2000,
+          "height": 2316
+        },
+        {
+          "src": "/works/velazquez-pareja-2800.webp",
+          "width": 2800,
+          "height": 3242
+        }
+      ]
+    }
+  },
+  "vermeer-jarra": {
+    "slug": "vermeer-jarra",
+    "title": {
+      "es": "Joven con una jarra de agua",
+      "en": "Young Woman with a Water Pitcher"
+    },
+    "artist": {
+      "es": "Johannes Vermeer",
+      "en": "Johannes Vermeer"
+    },
+    "date": {
+      "es": "c. 1662",
+      "en": "c. 1662"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/437881",
+    "license": "CC0",
+    "color": "#483828",
+    "ratio": 0.889,
+    "focus": "45% 40%",
+    "sizes": [
+      {
+        "src": "/works/vermeer-jarra-640.webp",
+        "width": 640,
+        "height": 720
+      },
+      {
+        "src": "/works/vermeer-jarra-1280.webp",
+        "width": 1280,
+        "height": 1440
+      },
+      {
+        "src": "/works/vermeer-jarra-2000.webp",
+        "width": 2000,
+        "height": 2250
+      },
+      {
+        "src": "/works/vermeer-jarra-2800.webp",
+        "width": 2800,
+        "height": 3149
+      }
+    ],
+    "raw": {
+      "artist": "Johannes Vermeer",
+      "date": "ca. 1662",
+      "medium": "Oil on canvas",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/437881",
+      "license": "CC0",
+      "color": "#483828",
+      "ratio": 0.889,
+      "sizes": [
+        {
+          "src": "/works/vermeer-jarra-640.webp",
+          "width": 640,
+          "height": 720
+        },
+        {
+          "src": "/works/vermeer-jarra-1280.webp",
+          "width": 1280,
+          "height": 1440
+        },
+        {
+          "src": "/works/vermeer-jarra-2000.webp",
+          "width": 2000,
+          "height": 2250
+        },
+        {
+          "src": "/works/vermeer-jarra-2800.webp",
+          "width": 2800,
+          "height": 3149
+        }
+      ]
+    }
+  }
+}

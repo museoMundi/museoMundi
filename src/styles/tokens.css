@@ -1,0 +1,213 @@
+/* Museo Mundi · tokens. Fuente: museo-mundi-system-design/css/tokens.css (sin @font-face: las fuentes las carga next/font). */
+:root, [data-theme="light"] {
+  --bg: #f3eee4;
+  --surface: #e9e2d5;
+  --surface-raised: #faf7f1;
+  --ink: #1b1814;
+  --ink-muted: #5b544a;
+  --border: #d5ccbb;
+  --border-strong: #7d7568;
+  --accent: #9a3a1b;
+  --accent-edge: #9a3a1b;
+  --on-accent: #faf7f1;
+  --accent-ink: #9a3a1b;
+  --highlight: #c08a2c;
+  --highlight-2: #8d877d;
+  --stone: #8d877d;
+  --media: #d8cfbf;
+  --focus: #9a3a1b;
+  --scrim: #13110ecc;
+  --paper: #f6f1e7;
+  --shadow-object: 0 1px 2px #1b18140f, 0 18px 40px -18px #1b181440;
+  --shadow-none: none;
+}
+[data-theme="dark"] {
+  --bg: #13110e;
+  --surface: #1c1915;
+  --surface-raised: #25211c;
+  --ink: #efe8dc;
+  --ink-muted: #aaa194;
+  --border: #3a342c;
+  --border-strong: #857b6d;
+  --accent: #e07a4b;
+  --accent-edge: #e07a4b;
+  --on-accent: #13110e;
+  --accent-ink: #ee8f63;
+  --highlight: #c99a45;
+  --highlight-2: #6f695f;
+  --stone: #6f695f;
+  --media: #2b2620;
+  --focus: #ee8f63;
+  --shadow-object: 0 1px 2px #00000066, 0 18px 40px -18px #000000b3;
+}
+[data-theme="renacimiento"] {
+  --bg: #eee5d2;
+  --surface: #e3d6bc;
+  --surface-raised: #f7f0e0;
+  --ink: #2a2017;
+  --ink-muted: #5d4f3e;
+  --border: #d0c0a0;
+  --border-strong: #85735a;
+  --accent: #203f8d;
+  --accent-edge: #203f8d;
+  --on-accent: #f7f0e0;
+  --accent-ink: #203f8d;
+  --highlight: #b08a3e;
+  --highlight-2: #7a8f6e;
+  --stone: #8a7e6a;
+  --media: #d3c3a2;
+  --focus: #203f8d;
+  --scrim: #2a2017cc;
+  --paper: #f7f0e0;
+}
+[data-theme="barroco"] {
+  --bg: #0e0b09;
+  --surface: #18120f;
+  --surface-raised: #221a15;
+  --ink: #f1e4cb;
+  --ink-muted: #b5a386;
+  --border: #3a2d23;
+  --border-strong: #8c7860;
+  --accent: #9c1c33;
+  --accent-edge: #e6a648;
+  --on-accent: #f6e9d4;
+  --accent-ink: #e6a648;
+  --highlight: #e8a33d;
+  --highlight-2: #5a1420;
+  --stone: #5e5143;
+  --media: #1f1813;
+  --focus: #e6a648;
+  --scrim: #0e0b09d9;
+  --paper: #f6e9d4;
+  --shadow-object: 0 1px 2px #00000066, 0 18px 40px -18px #000000b3;
+}
+[data-theme="impresionismo"] {
+  --bg: #f6f4ef;
+  --surface: #eae8ef;
+  --surface-raised: #fdfcf9;
+  --ink: #1e2340;
+  --ink-muted: #525877;
+  --border: #d4d3df;
+  --border-strong: #7c7f99;
+  --accent: #574a9c;
+  --accent-edge: #574a9c;
+  --on-accent: #fdfcf9;
+  --accent-ink: #574a9c;
+  --highlight: #8fb2d8;
+  --highlight-2: #c9b6dc;
+  --stone: #9a98a8;
+  --media: #dcdbe4;
+  --focus: #574a9c;
+  --scrim: #1e2340cc;
+  --paper: #fdfcf9;
+}
+[data-theme="postimpresionismo"] {
+  --bg: #f6edd2;
+  --surface: #ecdfb6;
+  --surface-raised: #fbf5e2;
+  --ink: #0e1b2c;
+  --ink-muted: #3e4a5c;
+  --border: #d9c58c;
+  --border-strong: #7a6f4a;
+  --accent: #f2b705;
+  --accent-edge: #0e1b2c;
+  --on-accent: #0e1b2c;
+  --accent-ink: #12365e;
+  --highlight: #12365e;
+  --highlight-2: #d9461e;
+  --stone: #8b8366;
+  --media: #e2d1a0;
+  --focus: #12365e;
+  --scrim: #0e1b2ccc;
+  --paper: #fbf5e2;
+}
+[data-theme="bauhaus"] {
+  --bg: #f6f4ee;
+  --surface: #e9e6de;
+  --surface-raised: #ffffff;
+  --ink: #111111;
+  --ink-muted: #474747;
+  --border: #c9c5bb;
+  --border-strong: #111111;
+  --accent: #d0281b;
+  --accent-edge: #d0281b;
+  --on-accent: #ffffff;
+  --accent-ink: #b3221a;
+  --highlight: #f2c00f;
+  --highlight-2: #1c4fa0;
+  --stone: #8a8a8a;
+  --media: #dcd8cf;
+  --focus: #111111;
+  --scrim: #111111cc;
+  --paper: #ffffff;
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 144px;
+  --space-11: 208px;
+  --radius-0: 0px;
+  --radius-1: 2px;
+  --radius-round: 999px;
+  --fs-display-xxl: clamp(3.5rem, 1.6rem + 8.4cqi, 10rem);
+  --fs-display-xl: clamp(2.75rem, 1.5rem + 5.6cqi, 7rem);
+  --fs-display-l: clamp(2.25rem, 1.5rem + 3.3cqi, 4.5rem);
+  --fs-heading: clamp(1.75rem, 1.5rem + 1.1cqi, 2.5rem);
+  --fs-quote: clamp(1.75rem, 1.4rem + 1.5cqi, 2.75rem);
+  --fs-lead: clamp(1.1875rem, 1.12rem + 0.3cqi, 1.375rem);
+  --fs-body: clamp(1.0625rem, 1.03rem + 0.15cqi, 1.125rem);
+  --grid-cols-desktop: 12;
+  --grid-cols-mobile: 4;
+  --grid-gutter: clamp(1rem, 0.6rem + 1.1cqi, 1.5rem);
+  --page-margin: clamp(1.25rem, -0.4rem + 7cqi, 6rem);
+  --page-max: 1680px;
+  --measure: 62ch;
+  --measure-narrow: 38ch;
+  --duration-instant: 1ms;
+  --duration-fast: 180ms;
+  --duration-base: 420ms;
+  --duration-slow: 900ms;
+  --duration-epoch: 1400ms;
+  --ease-museum: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-curtain: cubic-bezier(0.65, 0, 0.35, 1);
+  --font-display: var(--ff-newsreader), "Newsreader", "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--ff-hanken), "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--ff-plex-mono), "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --font-renacimiento: var(--ff-cormorant), "Cormorant Garamond", Garamond, Georgia, serif;
+  --font-barroco: var(--ff-fell), "IM Fell English", "Iowan Old Style", Georgia, serif;
+  --font-impresionismo: var(--ff-bodoni), "Bodoni Moda", Didot, Georgia, serif;
+  --font-postimpresionismo: var(--ff-fraunces), "Fraunces", Georgia, serif;
+  --font-bauhaus: var(--ff-jost), "Jost", Futura, "Century Gothic", sans-serif;
+}
+
+/* Modo oscuro automático en las páginas sin tema de época (portada, listas, nosotros). */
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) {
+    --bg: #13110e;
+    --surface: #1c1915;
+    --surface-raised: #25211c;
+    --ink: #efe8dc;
+    --ink-muted: #aaa194;
+    --border: #3a342c;
+    --border-strong: #857b6d;
+    --accent: #e07a4b;
+    --accent-edge: #e07a4b;
+    --on-accent: #13110e;
+    --accent-ink: #ee8f63;
+    --highlight: #c99a45;
+    --highlight-2: #6f695f;
+    --stone: #6f695f;
+    --media: #2b2620;
+    --focus: #ee8f63;
+    --shadow-object: 0 1px 2px #00000066, 0 18px 40px -18px #000000b3;
+    --scrim: #0b0a08cc;
+    --paper: #f6f1e7;
+  }
+}

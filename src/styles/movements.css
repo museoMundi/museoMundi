@@ -1,0 +1,135 @@
+/* Museo Mundi · índice de movimientos (/movimientos).
+   El índice se recorre como un museo: cada época abre con un umbral (una obra suya a lo ancho),
+   las salas en preparación cuelgan a un lado y otro del pasillo, y las cinco salas abiertas
+   son bandas iluminadas con la piel de su época. */
+
+.mv { padding-top: 72px; }
+
+/* ───────── Introducción y plano de salas abiertas ───────── */
+.mv-intro { padding-block: var(--space-9) var(--space-9); display: grid; gap: var(--space-6) var(--grid-gutter); }
+.mv-intro__title { max-width: 13ch; }
+.mv-intro__lead { max-width: 46ch; }
+.mv-plan { display: grid; gap: var(--space-4); margin-top: var(--space-6); }
+.mv-plan__title { margin: 0; font: italic 400 22px/1.2 var(--font-display); color: var(--ink-muted); }
+.mv-plan ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--grid-gutter); }
+.mv-plan li { background: var(--bg); color: var(--ink); }
+.mv-plan a { display: grid; gap: var(--space-4); padding: var(--space-4) var(--space-4) var(--space-5); color: inherit; text-decoration: none; height: 100%; }
+.mv-plan__art .mm-media { box-shadow: var(--shadow-object); }
+.mv-plan__art .mm-media > img { transition: scale var(--duration-slow) var(--ease-museum); }
+.mv-plan a:hover .mv-plan__art .mm-media > img { scale: 1.04; }
+.mv-plan__name { font-size: clamp(1.25rem, 0.9rem + 0.9cqi, 1.8rem); line-height: 1.05; }
+.mv-plan a:focus-visible { outline: 2px solid var(--focus); outline-offset: -4px; }
+@container (min-width: 1024px) {
+  .mv-intro { grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: end; }
+  .mv-intro__title { grid-column: 1 / span 8; }
+  .mv-intro__lead { grid-column: 9 / -1; }
+  .mv-plan { grid-column: 1 / -1; }
+}
+@container (max-width: 767px) {
+  .mv-plan ol { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 42%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: var(--space-3); }
+  .mv-plan li { scroll-snap-align: start; }
+}
+
+/* ───────── Barra de épocas: marca dónde estás ───────── */
+.mv-eras { position: sticky; top: 72px; z-index: 20; background: color-mix(in srgb, var(--bg) 94%, transparent); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-block: 1px solid var(--border); }
+.mv-eras ol { list-style: none; margin: 0 auto; display: flex; gap: var(--space-6); overflow-x: auto; scrollbar-width: none; padding-block: var(--space-3); }
+.mv-eras ol::-webkit-scrollbar { display: none; }
+.mv-eras a {
+  white-space: nowrap; color: var(--ink-muted); text-decoration: none; font: italic 400 19px/1.2 var(--font-display);
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; padding-bottom: 2px;
+  transition: color var(--duration-base) var(--ease-museum), background-size var(--duration-slow) var(--ease-museum);
+}
+.mv-eras a:hover { color: var(--ink); }
+.mv-eras a[aria-current="true"] { color: var(--accent-ink); background-size: 100% 1px; }
+@container (max-width: 767px) { .mv-eras ol { mask-image: linear-gradient(90deg, #000 85%, transparent); -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); } }
+
+/* ───────── Umbral de época ───────── */
+.mv-era { scroll-margin-top: 120px; }
+.mv-door {
+  position: relative; overflow: hidden; color: var(--paper); background: #1a120d;
+  height: clamp(380px, calc(30svh + var(--count, 1) * 7svh), 88svh);
+  display: grid; align-items: end;
+}
+.mv-door__img { position: absolute; inset: 0; margin: 0; }
+.mv-door__img .mm-media { height: 100%; aspect-ratio: auto; }
+.mv-door__img .mm-media > img { scale: 1.16; translate: 0 calc((var(--p, 0.5) - 0.5) * -14%); }
+.mv-door::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #0d09061a 0%, #0d090633 45%, #0d0906d9 100%); pointer-events: none; }
+.mv-door__text { position: relative; z-index: 1; padding-bottom: var(--space-7); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-3) var(--space-6); }
+.mv-door__name { margin: 0; font: 380 clamp(3.2rem, 1.2rem + 8.5cqi, 11rem)/0.86 var(--font-display); letter-spacing: -0.035em; font-variation-settings: 'opsz' 72; color: var(--paper); }
+.mv-door__meta { margin: 0; font: italic 400 clamp(1.05rem, 0.95rem + 0.4cqi, 1.35rem)/1.3 var(--font-display); color: var(--paper); opacity: 0.85; }
+.mv-door__meta span { margin-inline: 0.4em; opacity: 0.6; }
+
+/* ───────── Pasillo: obras colgadas a un lado y otro ───────── */
+.mv-hall { list-style: none; margin: 0; padding: var(--space-9) 0 var(--space-9); display: grid; gap: var(--space-9); }
+.mv-piece { width: 100%; max-width: var(--page-max); margin-inline: auto; padding-inline: var(--page-margin); display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gutter); align-items: center; }
+.mv-piece__art { grid-column: 2 / span 4; grid-row: 1; }
+.mv-piece__text { grid-column: 7 / span 5; grid-row: 1; display: grid; gap: var(--space-2); }
+.mv-piece[data-side="r"] .mv-piece__art { grid-column: 8 / span 4; }
+.mv-piece[data-side="r"] .mv-piece__text { grid-column: 2 / span 5; }
+/* Variedad de tamaños, como en una pared real: cada tercera obra cuelga más pequeña. */
+.mv-hall > .mv-piece:nth-child(3n) .mv-piece__art { grid-column: 3 / span 3; }
+.mv-hall > .mv-piece:nth-child(3n)[data-side="r"] .mv-piece__art { grid-column: 8 / span 3; }
+.mv-piece__art .mm-media { box-shadow: var(--shadow-object); max-height: 74svh; }
+.mv-piece__dates { margin: 0; font: italic 400 18px/1.3 var(--font-display); color: var(--ink-muted); font-variant-numeric: lining-nums; }
+.mv-piece__name { margin: 0; font: 400 clamp(2.2rem, 1.4rem + 2.6cqi, 4.2rem)/1 var(--font-display); letter-spacing: -0.02em; font-variation-settings: 'opsz' 60; text-wrap: balance; }
+.mv-piece__line { margin: var(--space-2) 0 0; color: var(--ink-muted); font-size: 18px; line-height: 1.5; max-width: 36ch; text-wrap: pretty; }
+.mv-piece__soon { margin: var(--space-3) 0 0; font: 500 15px/1.3 var(--font-sans); color: var(--ink-muted); }
+/* Sin obra libre de derechos: una cartela en la pared donde iría el cuadro. */
+.mv-piece__void {
+  margin: 0; aspect-ratio: 4 / 5; display: grid; place-items: center; padding: var(--space-6); text-align: center;
+  background: var(--surface); box-shadow: inset 0 0 0 1px var(--border);
+  font: italic 400 19px/1.35 var(--font-display); color: var(--ink-muted); text-wrap: balance;
+}
+
+/* ───────── Sala abierta: una banda iluminada con la piel de su época ───────── */
+.mv-room { background: var(--bg); color: var(--ink); }
+.mv-room__in { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--grid-gutter); align-items: center; padding-block: var(--space-10); color: inherit; text-decoration: none; }
+.mv-room__text { grid-column: 1 / span 5; display: grid; gap: var(--space-3); justify-items: start; }
+.mv-room__art { grid-column: 7 / -1; translate: 0 calc((0.5 - var(--p, 0.5)) * 90px); }
+.mv-room[data-theme="barroco"] .mv-room__text, .mv-room[data-theme="postimpresionismo"] .mv-room__text { grid-column: 8 / -1; grid-row: 1; }
+.mv-room[data-theme="barroco"] .mv-room__art, .mv-room[data-theme="postimpresionismo"] .mv-room__art { grid-column: 1 / span 6; grid-row: 1; }
+.mv-room__dates { margin: 0; font: italic 400 20px/1.3 var(--font-display); color: var(--ink-muted); }
+.mv-room__name { font-size: clamp(3rem, 1.6rem + 5.2cqi, 7.5rem); line-height: 0.92; margin: 0; }
+.mv-room__line { margin: var(--space-2) 0 0; font-size: var(--fs-lead); line-height: 1.45; color: var(--ink-muted); max-width: 30ch; text-wrap: pretty; }
+.mv-room__lab { margin: 0; font: 500 16px/1.4 var(--font-sans); color: var(--ink); }
+.mv-room__lab em { font: italic 400 1.25em/1 var(--font-epoch); color: var(--accent-ink); }
+.mv-room__cta { margin-top: var(--space-5); }
+.mv-room__in { position: relative; }
+.mv-room__cta::after { content: ""; position: absolute; inset: 0; }
+.mv-room__art .mm-credit a { position: relative; z-index: 1; }
+.mv-room__in:hover .mv-room__cta { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.mv-room__in:has(.mv-room__cta:focus-visible) { outline: 2px solid var(--focus); outline-offset: -6px; }
+.mv-room__art .mm-media { box-shadow: var(--shadow-object); }
+.mv-room__art .mm-media > img { transition: scale 1600ms var(--ease-museum); }
+.mv-room__in:hover .mv-room__art .mm-media > img { scale: 1.035; }
+.mv-room__art .mm-credit--below { color: var(--ink-muted); }
+/* El marco de cada época, como en la ruta de la portada. */
+.mv-room[data-theme="renacimiento"] .mv-room__art .mm-media { border-radius: 50% 50% 0 0 / 30% 30% 0 0; width: 78%; margin-inline: auto; }
+.mv-room[data-theme="barroco"] .mv-room__art .mm-media { border-radius: 50%; width: 80%; margin-inline: auto; }
+.mv-room[data-theme="postimpresionismo"] .mv-room__art .mm-media { outline: 12px solid var(--ink); outline-offset: -12px; }
+.mv-room[data-theme="bauhaus"] .mv-room__art .mm-media { box-shadow: 18px 18px 0 var(--accent); }
+
+/* ───────── Cierre ───────── */
+.mv-close { padding-block: var(--space-10); display: grid; gap: var(--space-6); justify-items: start; border-top: 1px solid var(--border); }
+.mv-close .mm-epoch-title { max-width: 15ch; }
+.mv-close .mm-lead { max-width: 46ch; }
+.mv-close__ctas { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+
+/* ───────── Pantallas medianas y móviles ───────── */
+@container (max-width: 900px) {
+  .mv-hall { gap: var(--space-8); padding-block: var(--space-8); }
+  .mv-piece { grid-template-columns: repeat(6, minmax(0, 1fr)); row-gap: var(--space-4); }
+  .mv-piece .mv-piece__art, .mv-hall > .mv-piece:nth-child(3n) .mv-piece__art { grid-column: 1 / span 4; grid-row: 1; }
+  .mv-piece[data-side="r"] .mv-piece__art, .mv-hall > .mv-piece:nth-child(3n)[data-side="r"] .mv-piece__art { grid-column: 3 / span 4; }
+  .mv-piece .mv-piece__text, .mv-piece[data-side="r"] .mv-piece__text { grid-column: 1 / -1; grid-row: 2; }
+  .mv-room__in { grid-template-columns: 1fr; row-gap: var(--space-7); padding-block: var(--space-9); }
+  .mv-room .mv-room__text, .mv-room[data-theme] .mv-room__text { grid-column: 1; grid-row: 1; }
+  .mv-room .mv-room__art, .mv-room[data-theme] .mv-room__art { grid-column: 1; grid-row: 2; translate: none; }
+  .mv-room[data-theme="bauhaus"] .mv-room__art .mm-media { box-shadow: 10px 10px 0 var(--accent); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mv-door__img .mm-media > img, .mv-room__art { translate: none; }
+  .mv-plan__art .mm-media > img, .mv-room__art .mm-media > img { transition: none; }
+}
+.mv-door__lean { transform-origin: 0 100%; will-change: transform; }

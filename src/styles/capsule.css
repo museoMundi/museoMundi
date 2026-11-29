@@ -1,0 +1,195 @@
+/* Museo Mundi · cápsula de un movimiento (/movimientos/[slug]).
+   Toda la página lleva data-theme con la piel de su época; aquí, el Barroco: casi negro, ámbar de vela, IM Fell. */
+
+html:has(.cap[data-theme="barroco"]) { background: #0e0b09; color-scheme: dark; }
+.cap section { padding-block: var(--space-10); }
+.cap p em { font-style: italic; color: var(--accent-ink); }
+.cap .mm-l { margin-bottom: var(--space-5); }
+
+/* Párrafos de lectura: una medida corta y aire entre ellos. */
+.cap-split__text p, .cap-lab__text p, .cap-next p, .cap-ticket p, .cap-others__item p, .cap-zoom__text p {
+  margin: 0 0 1em; font-size: 19px; line-height: 1.65; max-width: 38ch; color: var(--ink); text-wrap: pretty;
+}
+
+/* ───────── Entrada: los ojos se acostumbran a la oscuridad ───────── */
+.cap-hero { min-height: 100svh; padding-top: 72px; display: grid; align-items: center; }
+.cap-hero__grid { display: grid; gap: var(--space-8) var(--grid-gutter); align-items: center; padding-block: var(--space-8); }
+.cap-hero__text { display: grid; gap: var(--space-4); justify-items: start; }
+.cap-back { display: inline-flex; gap: 0.5em; font: 600 15px/1 var(--font-sans); color: var(--ink-muted); text-decoration: none; padding-block: var(--space-3); margin-bottom: var(--space-5); }
+.cap-back:hover { color: var(--accent-ink); }
+.cap-hero__dates { margin: 0; font: italic 400 20px/1.3 var(--font-display); color: var(--ink-muted); }
+.cap-hero__title { font-size: clamp(4.5rem, 1.5rem + 11cqi, 13rem); line-height: 0.84; margin: 0; }
+.cap-hero__line { margin: var(--space-3) 0 0; font: italic 400 clamp(1.45rem, 1rem + 1.2cqi, 2.3rem)/1.25 var(--font-epoch); max-width: 20ch; color: var(--ink); text-wrap: balance; }
+.cap-hero__meta { margin: var(--space-4) 0 0; font: 500 16px/1.4 var(--font-sans); color: var(--ink-muted); }
+.cap-hero__meta span { margin-inline: 0.5em; opacity: 0.6; }
+.cap-hero__meta em { font: italic 400 1.2em/1 var(--font-epoch); color: var(--accent-ink); }
+.cap-hero__art { position: relative; justify-self: center; width: min(100%, 520px); }
+.cap-hero__art::before {
+  content: ""; position: absolute; inset: -18% -22%; z-index: -1; pointer-events: none;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--highlight) 34%, transparent), transparent);
+  animation: cap-glow 5s ease-in-out infinite alternate;
+}
+@keyframes cap-glow { from { opacity: 0.7; transform: scale(0.97); } to { opacity: 1; transform: scale(1.03); } }
+.cap-hero__art .mm-media { box-shadow: 0 40px 90px -30px #000; }
+.cap-hero__art .mm-media > img { animation: cap-adjust 3200ms var(--ease-museum) both; }
+@keyframes cap-adjust { from { filter: brightness(0.06) contrast(1.4); scale: 1.06; } }
+.cap-hero__text > * { animation: lp-fade 1200ms var(--ease-museum) both; }
+.cap-hero__text > :nth-child(2) { animation-delay: 300ms; }
+.cap-hero__text > :nth-child(3) { animation-delay: 500ms; }
+.cap-hero__text > :nth-child(4) { animation-delay: 900ms; }
+.cap-hero__text > :nth-child(5) { animation-delay: 1100ms; }
+@container (min-width: 1024px) {
+  .cap-hero__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .cap-hero__text { grid-column: 1 / span 6; }
+  .cap-hero__art { grid-column: 7 / -1; }
+}
+
+/* ───────── Texto + obra, en dos columnas ───────── */
+.cap-split { display: grid; gap: var(--space-8) var(--grid-gutter); align-items: center; }
+@container (min-width: 1024px) {
+  .cap-split { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .cap-split > :first-child { grid-column: 1 / span 5; }
+  .cap-split > :last-child { grid-column: 7 / -1; }
+  .cap-split--r > :first-child { grid-column: 8 / -1; grid-row: 1; }
+  .cap-split--r > :last-child { grid-column: 1 / span 6; grid-row: 1; }
+}
+
+/* I · El Renacimiento, con su propia piel, se apaga mientras bajas. */
+.cap-before__frame { margin: 0; padding: var(--space-6); background: var(--bg); color: var(--ink); box-shadow: 0 30px 80px -30px #000; filter: brightness(clamp(0.22, calc(1.45 - var(--p, 0) * 1.35), 1)); }
+.cap-before__frame .mm-credit { color: var(--ink-muted); }
+
+/* ───────── II · Caravaggio: el zoom hacia una cara ───────── */
+.cap section.cap-zoom { position: relative; height: 260svh; padding: 0; }
+.cap-zoom__sticky { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; }
+.cap-zoom__img { position: absolute; inset: 0; }
+.cap-zoom__img .mm-artwork-fig, .cap-zoom__img .mm-media { height: 100%; aspect-ratio: auto; margin: 0; }
+.cap-zoom__img .mm-media > img { scale: calc(1 + var(--p, 0) * 1.5); transform-origin: var(--focus); will-change: scale; }
+.cap-zoom__img::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(90deg, #0e0b09f5 0%, #0e0b09d9 34%, #0e0b0900 70%);
+  opacity: clamp(0, calc(var(--p, 0) * 2.4 - 0.35), 1);
+}
+.cap-zoom__text { position: relative; z-index: 1; align-self: center; opacity: clamp(0, calc(var(--p, 0) * 2.6 - 0.6), 1); translate: 0 calc((1 - min(1, var(--p, 0) * 2)) * 48px); }
+.cap-zoom__text > * { max-width: 34ch; }
+.cap-zoom__text .mm-l { max-width: 14ch; }
+.cap-zoom__text .mm-credit { color: var(--ink-muted); margin-top: var(--space-4); }
+
+/* ───────── III · Laboratorio ───────── */
+.cap-lab { background: var(--surface); }
+.cap-lab__grid { display: grid; gap: var(--space-8) var(--grid-gutter); align-items: center; }
+@container (min-width: 1024px) {
+  .cap-lab__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .cap-lab__text { grid-column: 1 / span 4; }
+  .cap-lab__lab { grid-column: 6 / -1; }
+}
+
+/* ───────── IV · La Tour ───────── */
+.cap-latour__art { translate: 0 calc((0.5 - var(--p, 0.5)) * 80px); }
+.cap-latour__art .mm-media { box-shadow: 0 40px 90px -30px #000; }
+
+/* ───────── V · Rembrandt: la luz recorre el cuadro ───────── */
+@property --lx { syntax: "<percentage>"; inherits: true; initial-value: 50%; }
+@property --ly { syntax: "<percentage>"; inherits: true; initial-value: 40%; }
+.cap section.cap-light { position: relative; height: 300svh; padding: 0; --lx: var(--x0); --ly: var(--y0); transition: --lx 1400ms var(--ease-museum), --ly 1400ms var(--ease-museum); }
+.cap section.cap-light[data-step="1"] { --lx: var(--x1); --ly: var(--y1); }
+.cap section.cap-light[data-step="2"] { --lx: var(--x2); --ly: var(--y2); }
+.cap-light__sticky { position: sticky; top: 0; height: 100svh; display: grid; align-items: center; padding-top: 72px; overflow: hidden; }
+.cap-light__grid { display: grid; gap: var(--space-7) var(--grid-gutter); align-items: center; }
+.cap-light { --art-h: min(calc(100svh - 72px - var(--space-10)), 780px); }
+.cap-light__art { justify-self: center; width: 100%; }
+/* El marco toma la proporción de la obra (y la altura de la pantalla), y el velo de luz lo cubre exacto. */
+.cap-light__frame { position: relative; width: min(100%, calc(var(--art-h) * var(--r, 0.948))); margin-inline: auto; }
+.cap-light__frame .mm-media { width: 100%; }
+.cap-light__veil {
+  position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse 26% 24% at var(--lx) var(--ly), transparent 0%, #08050333 40%, #080503d1 100%);
+}
+.cap-light__intro { margin: 0 0 var(--space-6); font-size: 18px; line-height: 1.6; color: var(--ink-muted); max-width: 38ch; }
+.cap-light__steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4); }
+.cap-light__steps li { padding-top: var(--space-3); border-top: 1px solid var(--border); opacity: 0.32; transition: opacity var(--duration-slow) var(--ease-museum), border-color var(--duration-slow); }
+.cap-light__steps h3 { margin: 0 0 var(--space-1); font: 400 clamp(1.4rem, 1.1rem + 0.8cqi, 1.9rem)/1.15 var(--font-epoch); }
+.cap-light__steps p, .cap-light__intro { text-wrap: pretty; }
+.cap-light__steps p { margin: 0; font-size: 17px; line-height: 1.55; color: var(--ink-muted); max-width: 40ch; }
+.cap-light[data-step="0"] li:nth-child(1), .cap-light[data-step="1"] li:nth-child(2), .cap-light[data-step="2"] li:nth-child(3) { opacity: 1; border-top-color: var(--accent-edge); }
+@container (min-width: 1024px) {
+  .cap-light__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .cap-light__art { grid-column: 1 / span 6; }
+  .cap-light__text { grid-column: 8 / -1; }
+}
+
+/* ───────── VI · Velázquez y Vermeer ───────── */
+.cap-others__grid { display: grid; gap: var(--space-9) var(--grid-gutter); margin-top: var(--space-6); }
+.cap-others__item { margin: 0; display: grid; gap: var(--space-5); }
+.cap-others__item .mm-media { box-shadow: 0 40px 90px -30px #000; }
+@container (min-width: 1024px) {
+  .cap-others__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: start; }
+  .cap-others__item:nth-child(1) { grid-column: 1 / span 5; }
+  .cap-others__item:nth-child(2) { grid-column: 7 / span 5; margin-top: var(--space-10); }
+}
+
+/* ───────── VII · La puerta a la siguiente sala, ya con su luz ───────── */
+.cap-next__grid { display: grid; gap: var(--space-8) var(--grid-gutter); align-items: center; }
+.cap-door { display: grid; gap: var(--space-5); padding: var(--space-6); background: var(--bg); color: var(--ink); text-decoration: none; box-shadow: 0 40px 90px -30px #000; }
+.cap-door .mm-media > img { transition: scale 1400ms var(--ease-museum); }
+.cap-door__text { display: grid; gap: var(--space-2); }
+.cap-door__label { font: italic 400 18px/1.3 var(--font-display); color: var(--ink-muted); }
+.cap-door__name { font-size: clamp(2.4rem, 1.6rem + 2.6cqi, 4.2rem); line-height: 1; }
+.cap-door__line { font-size: 17px; color: var(--ink-muted); }
+.cap-door:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
+@container (min-width: 1024px) {
+  .cap-next__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .cap-next__grid > :first-child { grid-column: 1 / span 5; }
+  .cap-door { grid-column: 7 / span 5; }
+}
+
+/* ───────── VIII · El ticket sellado ───────── */
+.cap-ticket { border-top: 1px solid var(--border); }
+.cap-ticket__grid { display: grid; gap: var(--space-8) var(--grid-gutter); align-items: center; }
+.cap-ticket__wrap { justify-self: center; }
+.cap-ticket__ticket { --w: 440px; rotate: -2deg; }
+.cap-ticket__ticket .mm-ticket__no, .cap-ticket__ticket .mm-ticket__kicker { font-size: max(2.1cqi, 11px); }
+.cap-ticket__ticket .mm-ticket__field dt { font-size: max(1.7cqi, 11px); }
+.cap-ticket__ticket .mm-ticket__field dd { font-size: max(2.6cqi, 13px); }
+.cap-ticket__ticket .mm-ticket__brand { font-size: max(3.4cqi, 15px); }
+.cap-ticket__ticket .mm-ticket__title { font-size: 11.5cqi; }
+.cap-ticket__wrap.is-in .lp-ticket__stamp { opacity: 1; transform: rotate(-12deg) scale(1); transition: opacity 200ms ease 900ms, transform 500ms cubic-bezier(0.2, 1.6, 0.4, 1) 900ms; }
+@container (min-width: 1024px) {
+  .cap-ticket__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .cap-ticket__grid > :first-child { grid-column: 1 / span 5; }
+  .cap-ticket__wrap { grid-column: 7 / -1; }
+}
+
+/* ───────── Pantallas pequeñas y movimiento reducido: sin anclar ───────── */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .cap section.cap-zoom, .cap section.cap-light { height: auto; padding-block: var(--space-9); }
+  .cap-zoom__sticky, .cap-light__sticky { position: static; height: auto; padding-top: 0; overflow: visible; }
+  .cap-zoom__sticky { gap: var(--space-6); }
+  .cap-zoom__img { position: relative; inset: auto; }
+  .cap-zoom__img .mm-media { aspect-ratio: 4 / 3; height: auto; }
+  .cap-zoom__img .mm-media > img { scale: 1; }
+  .cap-zoom__img::after { display: none; }
+  .cap-zoom__text { opacity: 1; translate: none; }
+  .cap-light__frame { width: 100%; }
+  .cap-light__veil { display: none; }
+  .cap-light__steps li { opacity: 1; }
+  .cap-before__frame { filter: none; }
+  .cap-ticket__ticket { --w: min(440px, 100%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cap-hero__art::before, .cap-hero__art .mm-media > img, .cap-hero__text > * { animation: none; }
+  .cap-latour__art { translate: none; }
+  .cap-ticket__wrap .lp-ticket__stamp { opacity: 1; transform: rotate(-12deg); transition: none; }
+}
+
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) { .cap-light__hint { display: none; } }
+
+/* Viñeta de vela: fija, invisible en reposo; ScrollFX sube su opacidad con la velocidad del scroll. */
+.cap-vignette {
+  position: fixed; inset: 0; z-index: 40; pointer-events: none; opacity: 0;
+  background: radial-gradient(ellipse 75% 70% at 50% 50%, transparent 35%, #060403b3 75%, #030201f2 100%);
+  transition: opacity 600ms var(--ease-museum);
+}
+.cap-door .mm-media > img { scale: 1.1; }
+@media (hover: hover) and (pointer: fine) { .cap-door:hover .mm-media > img { scale: 1.15; } }
+@media (prefers-reduced-motion: reduce) { .cap-vignette { display: none; } }
+

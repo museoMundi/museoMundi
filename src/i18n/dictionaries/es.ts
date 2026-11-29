@@ -1,0 +1,156 @@
+// Textos de la portada en español. Voz: cálida, curiosa, clara; frases cortas; tuteo; sin exclamaciones.
+// Una palabra en <em> por titular como máximo (se pinta en itálica y color de acento).
+
+const NBSP = " "; // espacio fino: 40 000
+
+export const es = {
+  meta: {
+    title: "Museo Mundi · Antes de escribir, pintamos",
+    description:
+      "Un museo digital gratuito y de código abierto para recorrer la historia del arte, un movimiento a la vez. Cápsulas de 3 a 5 minutos con laboratorios interactivos.",
+  },
+  nav: {
+    label: "Principal",
+    movements: "Movimientos",
+    artists: "Artistas",
+    journey: "Recorrido",
+    about: "Nosotros",
+    menu: "Menú",
+    close: "Cerrar",
+    language: "Idioma",
+    skip: "Saltar al contenido",
+  },
+  hero: {
+    torch: "Mueve la luz para ver las manos",
+    kicker: "Un museo digital, gratuito y abierto",
+    title: "Antes de escribir, <em>pintamos.</em>",
+    lead: "Un museo gratuito para recorrer la historia del arte un movimiento a la vez, con obras reales y pequeños laboratorios para entenderlas.",
+    primary: "Empezar el recorrido",
+    secondary: "Ver movimientos",
+    photo: "Foto",
+  },
+  manifesto: {
+    kicker: "El porqué",
+    lines: [
+      `Hace más de 40${NBSP}000 años, alguien apoyó la mano en una roca y <em>sopló</em> pigmento a su alrededor.`,
+      "No fue decoración. Fue una firma: <em>aquí estuve.</em>",
+      "Desde entonces, cada época se ha contado a sí misma a través del arte.",
+      "Entender el arte es entendernos. Y debería ser <em>gratis</em>.",
+    ],
+    atmosphere: "Atmósfera · no es una obra",
+  },
+  plate: {
+    kicker: "Lámina I",
+    title: "Un cuadro también es un documento.",
+    body: "Bruegel pintó un día de cosecha en 1565. Sin proponérselo, nos dejó cómo se trabajaba, qué se comía y cómo se descansaba a mediodía. Mirar con calma es leer.",
+  },
+  thread: {
+    kicker: `Un hilo de 40${NBSP}000 años`,
+    title: "La historia no salta. Cada movimiento le responde al anterior.",
+    gap: `37${NBSP}000 años después`,
+    hint: "Desliza para recorrer",
+    items: [
+      { dates: `hace +40${NBSP}000 años`, name: "La cueva", text: "La primera firma: una mano." },
+      { dates: "c. 3000 a. C. – 476", name: "Antigüedad", text: "Llega la escritura. El cuerpo ideal, en piedra." },
+      { dates: "s. XV – XVI", name: "Renacimiento", text: "Vuelve a mirar a Grecia y Roma, con geometría." },
+      { dates: "s. XVII", name: "Barroco", text: "Al equilibrio le responde con drama y sombra." },
+      { dates: "1874", name: "Impresionismo", text: "Deja el taller y la academia para pintar la luz." },
+      { dates: "1919", name: "Bauhaus", text: "Lo reduce todo a forma, color y función." },
+      { dates: "hoy", name: "Tú", text: "El hilo sigue." },
+    ],
+  },
+  how: {
+    kicker: "Cómo funciona",
+    title: "Entender, no <em>memorizar</em>.",
+    steps: [
+      { meta: "3 – 5 min", title: "Una cápsula por movimiento", text: "Lees una historia corta, obra a obra, con el ritmo de quien pasea por una sala. Sin fechas que memorizar." },
+      { meta: "Laboratorio", title: "Lo entiendes tocándolo", text: "Mueves una vela, una línea de fuga, una lupa. La idea del pintor se entiende sola cuando la haces tú." },
+      { meta: "Ticket", title: "Te llevas una entrada", text: "Al terminar, el museo te sella un ticket con la obra y la fecha. Para guardar o compartir." },
+    ],
+    capsule: { minutes: "min", reading: "Lectura" },
+    lab: {
+      title: "La vela",
+      meta: "Barroco",
+      hint: "Mueve la vela. Así pensaba Caravaggio: una sola luz decide qué existe.",
+      label: "Laboratorio: mueve la vela con el puntero o con las flechas del teclado",
+      reach: "Alcance de la luz",
+    },
+    ticket: {
+      label: "Ticket de museo",
+      kicker: "Sala del Barroco",
+      title: "Barroco",
+      line: "La luz nace de la oscuridad.",
+      date: "Fecha",
+      visit: "Visita",
+      admits: "Admite",
+      admitsValue: "1 mirada",
+      stamp: "Visto",
+    },
+  },
+  expo: {
+    kicker: "Empieza aquí",
+    title: "Una ruta para empezar a <em>mirar</em>.",
+    lead: "Cinco movimientos, en orden: cada uno le responde al anterior. Si prefieres ir por tu cuenta, todos están en Movimientos.",
+    all: "Ver todos los movimientos",
+    stop: "Parada",
+    labPrefix: "Laboratorio",
+    covers: [
+      { theme: "renacimiento", dates: "c. 1400 – 1600", lab: "líneas de fuga", name: "Renacimiento", text: "La perspectiva convierte el muro en una ventana." },
+      { theme: "barroco", dates: "c. 1600 – 1750", lab: "la vela", name: "Barroco", text: "La luz nace de la oscuridad, y emociona." },
+      { theme: "impresionismo", dates: "1860 – 1890", lab: "la lupa", name: "Impresionismo", text: "Salir del taller para pintar un instante." },
+      { theme: "postimpresionismo", dates: "1886 – 1905", lab: "complementarios", name: "Post-Impresionismo", text: "El color ya no copia: expresa." },
+      { theme: "bauhaus", dates: "1910 – 1933", lab: "la retícula", name: "Abstracción y Bauhaus", text: "Forma, color y nada más." },
+    ],
+  },
+  movementsPage: {
+    title: "Movimientos · Museo Mundi",
+    description: "Todos los movimientos de la historia del arte, en orden cronológico: de la cueva a la Bauhaus.",
+    heading: "Toda la historia del arte, <em>en orden</em>.",
+    lead: "De la cueva a la Bauhaus. Cada movimiento le responde al anterior: recórrelos en orden o entra directo en una de las salas abiertas.",
+    openRooms: "Salas abiertas",
+    room: "Sala abierta",
+    enter: "Entrar en la sala",
+    comingSoon: "Sala en preparación",
+    lab: "Laboratorio",
+    eras: "Épocas",
+    movements: (n: number) => (n === 1 ? "1 movimiento" : `${n} movimientos`),
+    noImage: "Sus obras aún tienen derechos de autor",
+    closeTitle: "Quedan <em>21 salas</em> por abrir.",
+    closeText: "Cada movimiento nuevo es una cápsula escrita, traducida y revisada en abierto. Puedes ayudar a abrir la próxima.",
+    closeCta: "Contribuir en GitHub",
+    closeBack: "Volver a la portada",
+  },
+  open: {
+    note: "Esta foto de la Cueva de las Manos es de dominio público, como todas las obras del museo.",
+    kicker: "Gratis y abierto",
+    title: "Un museo sin <em>taquilla</em>.",
+    items: [
+      { title: "Dominio público", text: "Todas las obras vienen de colecciones abiertas, como The Met y el Art Institute of Chicago." },
+      { title: "Código abierto", text: "Cualquiera puede leerlo, mejorarlo o traducirlo." },
+      { title: "Sin registro", text: "Tu progreso vive en tu navegador. No pedimos correo." },
+      { title: "Gratis, siempre", text: "Lo sostienen donaciones voluntarias. Pronto: el Muro de Mecenas." },
+    ],
+    support: "Apoyar el museo",
+    github: "Contribuir en GitHub",
+  },
+  close: {
+    kicker: "Fin de la portada",
+    title: "Cada época se contó a sí misma. Ahora te toca <em>mirar</em>.",
+    cta: "Empezar el recorrido",
+  },
+  footer: {
+    support: "Museo Mundi es gratuito porque lo sostienen sus visitantes. Si te sirvió, ayuda a que siga abierto.",
+    donate: "Hacer una donación",
+    patrons: "Muro de Mecenas · pronto",
+    museum: "Museo",
+    community: "Comunidad",
+    translate: "Traducir",
+    base: "Obras en dominio público · The Met, Art Institute of Chicago",
+  },
+  artwork: {
+    publicDomain: "Dominio público",
+    seeAt: "Ver en",
+  },
+};
+
+export type Dictionary = typeof es;

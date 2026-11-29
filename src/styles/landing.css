@@ -1,0 +1,371 @@
+/* Museo Mundi · portada.
+   El movimiento sale de dos fuentes: .is-in (entradas, ver Motion.tsx) y --p (progreso de scroll 0 → 1).
+   Cada var(--p, X) lleva como respaldo el estado de reposo, para que sin JS o con movimiento reducido todo se vea bien. */
+
+/* ───────── Etiquetas de sección: catálogo, no interfaz ───────── */
+.lp-label {
+  display: flex; align-items: center; gap: var(--space-4); margin: 0 0 var(--space-5);
+  font: italic 400 clamp(1.05rem, 0.95rem + 0.4cqi, 1.35rem)/1.2 var(--font-display); font-variation-settings: 'opsz' 24;
+  color: var(--accent-ink);
+}
+.lp-label::before { content: ""; width: 56px; height: 1px; background: currentColor; flex: none; transform-origin: left; }
+.js .lp-label.mm-reveal::before { transform: scaleX(0); transition: transform var(--duration-epoch) var(--ease-museum) 150ms; }
+.js .lp-label.mm-reveal.is-in::before { transform: none; }
+.lp-head { margin-bottom: var(--space-8); }
+
+/* ───────── Palabras partidas ───────── */
+.sw { display: inline-block; overflow: clip; overflow-clip-margin: 0.12em; padding-bottom: 0.1em; margin-bottom: -0.1em; vertical-align: top; }
+.sw__i { display: inline-block; }
+.sw__em { font-style: italic; color: var(--accent-ink); }
+.js [data-split="rise"] .sw__i { transform: translateY(108%); transition: transform 1100ms var(--ease-museum); transition-delay: calc(var(--d, 0ms) + var(--i) * 42ms); }
+.js [data-split="rise"].is-in .sw__i { transform: none; }
+/* Entintado con el scroll: cada palabra aparece cuando le toca. */
+[data-split="ink"] .sw { overflow: visible; }
+[data-split="ink"] .sw__i { opacity: clamp(0.14, calc(var(--p, 1) * (var(--n) + 3) - var(--i)), 1); transition: opacity 160ms linear; }
+
+/* ───────── Hero ───────── */
+.lp-hero { height: 100svh; min-height: 700px; background: #1a120d; --accent-ink: #f0a47c; }
+.lp-hero::after { background: linear-gradient(180deg, #0d0906cc 0%, transparent 26%, transparent 42%, #0d0906f2 100%); z-index: 1; }
+.lp-hero__img { position: absolute; inset: 0; overflow: hidden; }
+.lp-hero__img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #0d0906b3 0%, #0d090640 55%, transparent 80%); }
+.lp-hero__img .mm-artwork-fig, .lp-hero__img .mm-media { height: 100%; aspect-ratio: auto; }
+.lp-hero__img::after { background: linear-gradient(90deg, #0d0906a6 0%, #0d090626 50%, transparent 75%); }
+/* Antorcha: oscuridad con un círculo de luz cálida que sigue al puntero (ver HeroTorch.tsx). */
+.lp-hero__dark, .lp-hero__glow { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.lp-hero__dark {
+  background: radial-gradient(circle var(--tr, 44vmax) at var(--tx, 64%) var(--ty, 42%),
+    transparent 0%, #0c08052e 28%, #0c0805b0 60%, #0a0704e0 100%);
+  animation: lp-fade-in 2600ms var(--ease-museum) both;
+}
+.lp-hero__glow {
+  mix-blend-mode: overlay;
+  background: radial-gradient(circle calc(var(--tr, 44vmax) * 0.72) at var(--tx, 64%) var(--ty, 42%), #ffa05a8c, transparent 70%);
+}
+@keyframes lp-fade-in { from { opacity: 0; } }
+.lp-hero__hint {
+  position: absolute; z-index: 2; top: calc(72px + var(--space-6)); right: var(--page-margin); margin: 0;
+  font: italic 400 17px/1.3 var(--font-display); color: var(--paper); opacity: 0.75;
+  display: flex; align-items: center; gap: var(--space-3);
+  transition: opacity var(--duration-slow) var(--ease-museum); animation: lp-fade 1400ms var(--ease-museum) 1800ms both;
+}
+.lp-hero.is-lit .lp-hero__hint { opacity: 0; }
+@media (hover: none) { .lp-hero__hint { display: none; } }
+.lp-hero__img img {
+  scale: 1.06; translate: 0 calc(var(--p, 0) * 22%);
+  animation: lp-hero-in 2800ms var(--ease-museum) both;
+}
+@keyframes lp-hero-in { from { scale: 1.28; filter: brightness(0.15) saturate(0.6); } }
+.lp-hero__copy { z-index: 2; bottom: var(--space-8); gap: var(--space-6); opacity: calc(1 - var(--p, 0) * 1.8); translate: 0 calc(var(--p, 0) * -90px); }
+.lp-hero__kicker { margin: 0; font: italic 400 clamp(1.1rem, 1rem + 0.4cqi, 1.4rem)/1.2 var(--font-display); color: var(--paper); opacity: 0.9; animation: lp-fade 1200ms var(--ease-museum) 150ms both; }
+.lp-hero__title { color: var(--paper); max-width: 11ch; font-size: clamp(3.6rem, 1.4rem + 9cqi, 11.5rem); line-height: 0.88; }
+.lp-hero__title .sw__em { color: var(--accent-ink); }
+/* El titular del hero se anima al cargar, sin esperar a JS. */
+.js .lp-hero [data-split="rise"] .sw__i { transform: none; animation: lp-word 1300ms var(--ease-museum) both; animation-delay: calc(var(--d, 0ms) + var(--i) * 70ms); }
+@keyframes lp-word { from { transform: translateY(108%) rotate(4deg); } }
+.lp-hero__foot { display: grid; gap: var(--space-6); }
+.lp-hero .mm-lead { color: var(--paper); max-width: 40ch; opacity: 0.92; animation: lp-fade 1200ms var(--ease-museum) 900ms both; }
+.lp-hero__ctas { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+.lp-hero .lp-hero__ctas { animation: lp-fade 1200ms var(--ease-museum) 1050ms both; }
+@keyframes lp-fade { from { opacity: 0; transform: translateY(18px); } }
+.lp-hero__credit { z-index: 2; max-width: 44ch; opacity: 0.75; animation: lp-fade 1200ms var(--ease-museum) 1400ms both; }
+.lp-hero__credit a { color: inherit; }
+@container (min-width: 1024px) {
+  .lp-hero__foot { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: end; }
+  .lp-hero__foot .lp-hero__ctas { justify-content: flex-end; }
+  .lp-hero__copy { bottom: var(--space-9); }
+  .lp-hero__credit { bottom: var(--space-5); }
+}
+@container (max-width: 767px) {
+  .lp-hero__copy { bottom: var(--space-10); }
+}
+
+/* ───────── Manifiesto ───────── */
+.lp-manifesto-sec { padding-bottom: var(--space-9); }
+.lp-manifesto { gap: var(--space-10); }
+.lp-manifesto p.mm-epoch-title { font-size: var(--fs-display-xl); line-height: 1.02; max-width: 17ch; }
+.lp-frag { width: 100%; max-width: 320px; translate: 0 calc((0.5 - var(--p, 0.5)) * var(--speed, 1) * 140px); }
+.lp-shape--arch .mm-media { border-radius: 999px 999px 0 0; }
+.lp-shape--round .mm-media { border-radius: 50%; }
+@container (max-width: 1023px) { .lp-frag { max-width: 62%; } .lp-manifesto__row--r .lp-frag { justify-self: end; } }
+
+/* Imagen que se descubre de abajo arriba, con un leve zoom de vuelta. */
+/* Las obras aparecen como una pincelada: una máscara con borde irregular barre la imagen en diagonal.
+   El efecto va en .mm-media y no en el elemento observado: un elemento oculto entero no "intersecta" para el navegador. */
+.js .mm-mask { clip-path: none; }
+.js .mm-mask .mm-media {
+  -webkit-mask-image: var(--brush); mask-image: var(--brush);
+  -webkit-mask-size: 340% 100%; mask-size: 340% 100%;
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  -webkit-mask-position: 100% 0; mask-position: 100% 0;
+  transition: -webkit-mask-position 1700ms var(--ease-curtain), mask-position 1700ms var(--ease-curtain);
+}
+.js .mm-mask.is-in .mm-media { -webkit-mask-position: 0 0; mask-position: 0 0; }
+:root {
+  /* Pincelada: tinta sólida a la izquierda, borde deshilachado con turbulencia, transparente a la derecha. */
+  --brush: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 340 100' preserveAspectRatio='none'%3E%3Cdefs%3E%3Cfilter id='f' x='-10%25' y='-10%25' width='120%25' height='120%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.06 0.9' numOctaves='3' seed='3'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='26'/%3E%3C/filter%3E%3C/defs%3E%3Cpolygon points='-30,-30 150,-30 190,130 -30,130' filter='url(%23f)'/%3E%3C/svg%3E");
+}
+.js .mm-mask .mm-media > img { scale: 1.18; transition: scale 1800ms var(--ease-museum); }
+.js .mm-mask.is-in .mm-media > img { scale: 1; }
+.js .mm-mask figcaption { opacity: 0; transition: opacity var(--duration-slow) var(--ease-museum) 600ms; }
+.js .mm-mask.is-in figcaption { opacity: 1; }
+
+/* ───────── Cinta de épocas ───────── */
+.lp-marquee { overflow: hidden; padding-block: var(--space-7) var(--space-9); }
+.lp-marquee__row {
+  display: flex; gap: 0.45em; width: max-content; white-space: nowrap;
+  font: 380 clamp(4.5rem, 2rem + 10vw, 13rem)/1 var(--font-display); letter-spacing: -0.035em; font-variation-settings: 'opsz' 72;
+  translate: calc(-4% - var(--p, 0.5) * 38%) 0;
+  color: transparent; -webkit-text-stroke: 1px var(--border-strong);
+}
+.lp-marquee__em { font-style: italic; color: var(--accent-ink); -webkit-text-stroke: 0; }
+
+/* ───────── Lámina: la obra se abre al bajar ───────── */
+.lp-plate { padding-bottom: var(--space-10); }
+.lp-plate__stage { --e: clamp(0, calc((var(--p, 1) - 0.06) * 2.6), 1); }
+.lp-plate__media .mm-media { aspect-ratio: auto; height: 100svh; min-height: 560px; clip-path: inset(calc((1 - var(--e)) * 12%) calc((1 - var(--e)) * 20%)); }
+.lp-plate__media .mm-media > img { scale: calc(1.3 - var(--e) * 0.3); }
+.lp-plate__text { display: grid; gap: var(--space-6) var(--grid-gutter); padding-top: var(--space-8); }
+.lp-plate__text .mm-epoch-title { max-width: 14ch; }
+.lp-plate__text .mm-body { margin: 0; color: var(--ink-muted); }
+.lp-plate__head .lp-label { margin-bottom: var(--space-4); }
+.lp-pd { margin: var(--space-2) 0 0; color: var(--ink); }
+@container (min-width: 1024px) {
+  .lp-plate__text { grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: start; }
+  .lp-plate__head { grid-column: 1 / span 6; }
+  .lp-plate__aside { grid-column: 8 / -1; display: grid; gap: var(--space-6); padding-top: var(--space-5); }
+}
+
+/* ───────── El hilo: scroll horizontal anclado ───────── */
+.lp-thread-sec { position: relative; height: calc(100svh + var(--overflow, 0px)); background: var(--surface); }
+.lp-thread-sec__sticky { position: sticky; top: 0; height: 100svh; min-height: 640px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; padding-top: calc(72px + var(--space-7)); }
+.lp-thread-sec__head { display: grid; gap: 0; }
+.lp-thread-sec__head .mm-epoch-title { max-width: 22ch; font-size: clamp(2rem, 1.3rem + 2.6cqi, 3.75rem); }
+.lp-thread { position: relative; overflow: hidden; padding-inline: var(--page-margin); padding-top: var(--space-7); outline-offset: -4px; }
+.lp-thread__list { display: flex; align-items: flex-start; gap: clamp(2rem, 1rem + 4cqi, 6rem); list-style: none; margin: 0; padding: 0 var(--page-margin) 0 0; width: max-content; translate: calc(var(--p, 0) * -1 * var(--overflow, 0px)) 0; will-change: translate; }
+.lp-tl { position: relative; width: clamp(200px, 15vw, 270px); flex: none; display: grid; gap: var(--space-4); }
+.lp-tl:nth-child(even) { margin-top: var(--space-8); }
+.lp-tl__img .mm-media { box-shadow: var(--shadow-object); }
+.lp-tl__img .mm-media > img { scale: 1.12; translate: calc((var(--p, 0.5) - 0.5) * -40px) 0; }
+.lp-tl__text { display: grid; gap: var(--space-1); }
+.lp-tl__name { margin: 0; font: 400 clamp(1.6rem, 1.3rem + 0.8cqi, 2.2rem)/1.05 var(--font-display); font-variation-settings: 'opsz' 36; letter-spacing: -0.01em; }
+.lp-tl p { margin: 0; color: var(--ink-muted); font-size: 16px; line-height: 1.45; max-width: 26ch; }
+.lp-tl__gap { position: absolute; top: 38%; left: calc(100% + var(--space-3)); white-space: nowrap; writing-mode: vertical-rl; transform: rotate(180deg); color: var(--ink-muted); }
+.lp-tl__you { aspect-ratio: 4 / 5; background: var(--accent); color: var(--on-accent); display: grid; place-items: end start; padding: var(--space-5); }
+.lp-tl__you span { font: italic 400 clamp(2rem, 1.6rem + 1cqi, 2.8rem)/1 var(--font-display); }
+.lp-thread__bar { position: absolute; left: var(--page-margin); right: var(--page-margin); top: var(--space-4); height: 1px; background: var(--border); }
+.lp-thread__bar span { position: absolute; inset: 0; background: var(--ink); transform-origin: left; transform: scaleX(var(--p, 0)); }
+/* En pantallas pequeñas y con movimiento reducido: scroll horizontal nativo, sin anclar. */
+@media (max-width: 900px), (prefers-reduced-motion: reduce) {
+  .lp-thread-sec { height: auto; padding-block: var(--space-9); }
+  .lp-thread-sec__sticky { position: static; height: auto; min-height: 0; padding-top: 0; overflow: visible; }
+  .lp-thread { overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--page-margin); padding-bottom: var(--space-5); }
+  .lp-thread__list { translate: none; }
+  .lp-tl { scroll-snap-align: start; width: 70vw; max-width: 300px; }
+  .lp-tl:nth-child(even) { margin-top: var(--space-7); }
+  .lp-thread__bar { display: none; }
+}
+
+/* ───────── Cómo funciona: sección anclada, tres pasos ───────── */
+.lp-how { position: relative; height: 260svh; }
+.lp-how__sticky { position: sticky; top: 0; height: 100svh; min-height: 680px; display: grid; align-content: center; padding-top: 72px; overflow: hidden; }
+.lp-how__grid { display: grid; gap: var(--space-8) var(--grid-gutter); align-items: center; }
+@container (min-width: 1024px) {
+  .lp-how__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .lp-how__copy { grid-column: 1 / span 5; }
+  .lp-how__stage { grid-column: 7 / -1; }
+}
+.lp-how__copy .mm-epoch-title { margin-bottom: var(--space-7); }
+.lp-how__steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-5); }
+.lp-how__step { display: grid; grid-template-columns: 3.2rem 1fr; gap: var(--space-3); padding-top: var(--space-4); border-top: 1px solid var(--border); opacity: 0.32; transition: opacity var(--duration-slow) var(--ease-museum), border-color var(--duration-slow); }
+.lp-how__step h3 { margin: var(--space-1) 0 var(--space-2); font: 400 var(--fs-heading)/1.05 var(--font-display); font-variation-settings: 'opsz' 36; letter-spacing: -0.01em; }
+.lp-how__step p { margin: 0; color: var(--ink-muted); max-width: 40ch; max-height: 0; overflow: hidden; opacity: 0; transition: max-height var(--duration-slow) var(--ease-museum), opacity var(--duration-slow) var(--ease-museum); }
+.lp-how__num { font: italic 400 34px/1 var(--font-display); color: var(--accent-ink); padding-top: 2px; }
+.lp-how[data-step="0"] .lp-how__step:nth-child(1),
+.lp-how[data-step="1"] .lp-how__step:nth-child(2),
+.lp-how[data-step="2"] .lp-how__step:nth-child(3) { opacity: 1; border-top-color: var(--ink); }
+.lp-how[data-step="0"] .lp-how__step:nth-child(1) p,
+.lp-how[data-step="1"] .lp-how__step:nth-child(2) p,
+.lp-how[data-step="2"] .lp-how__step:nth-child(3) p { max-height: 8em; opacity: 1; }
+.lp-how__bar { position: absolute; left: 0; right: 0; bottom: var(--space-6); height: 1px; }
+.lp-how__bar::before, .lp-how__bar span { content: ""; position: absolute; left: var(--page-margin); right: var(--page-margin); height: 1px; background: var(--border); }
+.lp-how__bar span { background: var(--accent-ink); transform-origin: left; transform: scaleX(var(--p, 0)); }
+
+/* Escenario: un panel por paso; el que toca entra con una cortina diagonal. */
+.lp-how__stage { position: relative; aspect-ratio: 5 / 4.4; }
+.lp-how__panel { position: absolute; inset: 0; display: grid; place-items: center; clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%); transition: clip-path 1300ms var(--ease-curtain); pointer-events: none; }
+.lp-how[data-step="0"] .lp-how__panel--capsule,
+.lp-how[data-step="1"] .lp-how__panel--lab,
+.lp-how[data-step="2"] .lp-how__panel--ticket { clip-path: polygon(-30% 0, 100% 0, 100% 100%, 0 100%); pointer-events: auto; }
+
+/* I · cápsula: tres obras en abanico */
+.lp-capsule { position: relative; width: 78%; aspect-ratio: 1; }
+.lp-capsule__card { position: absolute; width: 52%; top: 12%; left: 24%; transition: transform 1400ms var(--ease-museum); }
+.lp-capsule__card .mm-media { box-shadow: var(--shadow-object); outline: 8px solid var(--surface-raised); }
+.lp-capsule__card--0 { transform: rotate(-2deg); z-index: 1; }
+.lp-capsule__card--1 { transform: rotate(1deg); z-index: 2; }
+.lp-capsule__card--2 { transform: rotate(3deg); z-index: 3; }
+.lp-how[data-step="0"] .lp-capsule__card--0 { transform: translate(-46%, 6%) rotate(-11deg); }
+.lp-how[data-step="0"] .lp-capsule__card--1 { transform: translate(0, -4%) rotate(-1deg); }
+.lp-how[data-step="0"] .lp-capsule__card--2 { transform: translate(46%, 8%) rotate(9deg); }
+.lp-capsule__clock { position: absolute; z-index: 4; right: -2%; bottom: -4%; width: 132px; aspect-ratio: 1; display: grid; place-items: center; background: var(--bg); border-radius: 50%; box-shadow: var(--shadow-object); }
+.lp-capsule__clock svg { position: absolute; inset: 8px; width: calc(100% - 16px); height: calc(100% - 16px); rotate: -90deg; }
+.lp-capsule__track { fill: none; stroke: var(--border); stroke-width: 3; }
+.lp-capsule__fill { fill: none; stroke: var(--accent-ink); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 2200ms var(--ease-museum) 400ms; }
+.lp-how[data-step="0"] .lp-capsule__fill { stroke-dashoffset: 0.2; }
+.lp-capsule__clock span { display: grid; justify-items: center; font: 400 15px/1 var(--font-sans); color: var(--ink-muted); }
+.lp-capsule__clock b { font: italic 400 44px/1 var(--font-display); color: var(--ink); }
+.lp-capsule__clock small { font: italic 400 13px/1.4 var(--font-display); }
+
+/* II · laboratorio */
+.lp-how__panel--lab { background: var(--bg); padding: var(--space-5); place-items: stretch; align-content: center; }
+
+/* III · ticket que sube y recibe el sello */
+.lp-ticket { --w: 440px; transform: translateY(40px) rotate(4deg); transition: transform 1400ms var(--ease-museum); }
+.lp-how[data-step="2"] .lp-ticket { transform: translateY(0) rotate(-3deg); }
+.mm-ticket__art .mm-artwork-fig, .mm-ticket__art .mm-media { height: 100%; aspect-ratio: auto; }
+.lp-ticket__stamp { opacity: 0; transform: rotate(-30deg) scale(2.4); transition: opacity 300ms ease 0ms, transform 0ms; }
+.lp-how[data-step="2"] .lp-ticket__stamp { opacity: 1; transform: rotate(-12deg) scale(1); transition: opacity 200ms ease 900ms, transform 500ms cubic-bezier(0.2, 1.6, 0.4, 1) 900ms; }
+
+/* Táctil y movimiento reducido: los tres paneles uno tras otro, sin anclar. */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .lp-how { height: auto; padding-block: var(--space-9); }
+  .lp-how__sticky { position: static; height: auto; min-height: 0; padding-top: 0; overflow: visible; }
+  .lp-how__step { opacity: 1; }
+  .lp-how__step p { max-height: none; opacity: 1; }
+  .lp-how__stage { aspect-ratio: auto; display: grid; gap: var(--space-8); }
+  .lp-how__panel { position: relative; clip-path: none; pointer-events: auto; }
+  .lp-capsule { width: 86%; }
+  .lp-capsule__card--0 { transform: translate(-40%, 6%) rotate(-11deg); }
+  .lp-capsule__card--2 { transform: translate(40%, 8%) rotate(9deg); }
+  .lp-capsule__fill { stroke-dashoffset: 0.2; }
+  .lp-ticket { --w: 320px; transform: rotate(-3deg); }
+  .lp-ticket__stamp { opacity: 1; transform: rotate(-12deg); }
+  .lp-how__bar { display: none; }
+}
+
+/* ───────── Empieza aquí: ruta con hilo ───────── */
+.lp-route-sec__head { display: grid; gap: var(--space-6) var(--grid-gutter); align-items: end; }
+@container (min-width: 1024px) {
+  .lp-route-sec__head { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .lp-route-sec__head > :first-child { grid-column: 1 / span 7; }
+  .lp-route-sec__aside { grid-column: 9 / -1; display: grid; gap: var(--space-4); justify-items: start; }
+}
+.lp-expo-wrap { position: relative; }
+.lp-route { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; overflow: visible; pointer-events: none; }
+.lp-route__path { fill: none; stroke: var(--accent-ink); stroke-width: 1.5; stroke-dasharray: 1; stroke-dashoffset: calc(1 - clamp(0, (var(--p, 1) - 0.12) * 1.7, 1)); }
+.lp-cover { position: relative; z-index: 1; }
+.lp-cover__pin { position: absolute; z-index: 2; top: -7px; left: var(--space-7); width: 14px; height: 14px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--bg); }
+
+/* ───────── Exposición: cada obra colgada en la pared de su época ───────── */
+.lp-cover__frame { padding: var(--space-7) var(--space-7) 0; }
+.lp-cover__frame .mm-media { box-shadow: var(--shadow-object); }
+.lp-cover__frame .mm-media > img { transition: scale var(--duration-epoch) var(--ease-museum); }
+.lp-cover--renacimiento .lp-cover__frame .mm-media { border-radius: 50% 50% 0 0 / 34% 34% 0 0; aspect-ratio: 4 / 5; width: 72%; margin-inline: auto; }
+.lp-cover--barroco .lp-cover__frame .mm-media { border-radius: 50%; aspect-ratio: 4 / 5; width: 80%; margin-inline: auto; }
+.lp-cover--impresionismo .lp-cover__frame { padding: 0; }
+.lp-cover--impresionismo .lp-cover__frame .mm-media { box-shadow: none; }
+.lp-cover__day { font: italic 400 20px/1 var(--font-epoch); font-style: italic; color: var(--accent-ink); }
+.lp-cover__lab { margin-top: var(--space-2); color: var(--accent-ink); }
+.mm-cover:hover .mm-cover__title { text-decoration: none; }
+.lp-cover .mm-cover__title { transition: letter-spacing var(--duration-slow) var(--ease-museum); }
+.lp-cover:hover .mm-cover__title { letter-spacing: calc(var(--epoch-tracking) + 0.01em); }
+
+/* ───────── Gratis y abierto ───────── */
+.lp-open__grid strong { font: 400 30px/1.1 var(--font-display); }
+
+/* ───────── Cierre: collage ───────── */
+.lp-close { padding-block: var(--space-10) var(--space-10); }
+.lp-close__grid { display: grid; gap: var(--space-9) var(--grid-gutter); }
+.lp-close__copy { display: grid; gap: var(--space-7); align-content: center; }
+.lp-close__collage { position: relative; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); padding-top: var(--space-7); }
+.lp-close__a { grid-column: 1 / span 4; grid-row: 1; translate: 0 calc((0.5 - var(--p, 0.5)) * 60px); }
+.lp-close__b { grid-column: 4 / span 3; grid-row: 1; margin-top: 48%; z-index: 1; translate: 0 calc((0.5 - var(--p, 0.5)) * -160px); }
+.lp-close__b .mm-media { box-shadow: var(--shadow-object); outline: 10px solid var(--bg); }
+.lp-close__c { position: absolute; z-index: 2; width: 26%; right: 2%; top: -2%; translate: 0 calc((0.5 - var(--p, 0.5)) * 260px); rotate: calc((var(--p, 0.5) - 0.5) * 24deg); }
+.lp-close__c .mm-media { background: transparent; }
+.lp-close__a figcaption { max-width: 72%; }
+.lp-close__b figcaption { padding-left: var(--space-2); }
+@container (min-width: 1024px) {
+  .lp-close__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .lp-close__copy { grid-column: 1 / span 6; }
+  .lp-close__collage { grid-column: 8 / -1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lp-hero__img img, .lp-hero__kicker, .lp-hero .mm-lead, .lp-hero .lp-hero__ctas, .lp-hero__credit, .js .lp-hero [data-split="rise"] .sw__i { animation: none; }
+  [data-split="ink"] .sw__i { opacity: 1; }
+}
+
+/* ───────── Pie: el nombre del museo, gigante ───────── */
+/* Bloque final del pie: un recuadro centrado, con el mismo margen arriba y abajo, que enmarca una franja larga
+   de una pintura (recortada a lo ancho) con el nombre del museo centrado encima. La imagen se desplaza un poco dentro. */
+.lp-footmark__frame {
+  grid-column: 1 / -1; justify-self: center; width: 100%;
+  /* Mismo aire arriba y abajo: arriba ya suma el espacio entre filas de la grilla (space-7), abajo el relleno del pie (space-6). */
+  margin-block: calc(var(--space-8) - var(--space-7)) calc(var(--space-8) - var(--space-6)); padding: var(--space-4); border: 1px solid var(--border-strong);
+  display: grid; gap: var(--space-3);
+}
+.lp-footmark {
+  position: relative; overflow: hidden; aspect-ratio: 16 / 5; min-height: 220px;
+  display: grid; place-items: center; color: var(--paper); isolation: isolate; container-type: inline-size;
+}
+.lp-footmark__img { position: absolute; inset: 0; margin: 0; z-index: -2; }
+.lp-footmark__img .mm-media { height: 100%; aspect-ratio: auto; }
+.lp-footmark__img .mm-media > img { scale: 1.12; }
+.lp-footmark::after { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(ellipse 70% 80% at 50% 50%, #0d090673 0%, #0d090633 70%, #0d09061a 100%); }
+.lp-footmark__name {
+  margin: 0; padding-inline: var(--space-5); text-align: center;
+  font: 380 clamp(2.6rem, 11cqi, 12rem)/1 var(--font-display); letter-spacing: -0.04em; font-variation-settings: 'opsz' 72;
+  white-space: nowrap; color: var(--paper); text-shadow: 0 2px 30px #0d090680;
+}
+.lp-footmark__name i { font-style: italic; }
+.lp-footmark__credit { margin: 0; text-align: center; font: italic 400 13px/1.4 var(--font-display); color: var(--ink-muted); }
+.js .lp-footmark.mm-reveal { opacity: 1; transform: none; clip-path: inset(0 50% 0 50%); transition: clip-path 1400ms var(--ease-museum); }
+.js .lp-footmark.mm-reveal.is-in { clip-path: inset(0 0 0 0); }
+@container (max-width: 767px) { .lp-footmark { aspect-ratio: 4 / 3; } .lp-footmark__frame { padding: var(--space-3); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .lp-hero__dark { animation: none; background: radial-gradient(circle 46vmax at 64% 42%, transparent 0%, #0c08052e 30%, #0c0805b3 70%); }
+  .lp-hero__hint, .lp-hero__hint::before { animation: none; display: none; }
+  .lp-route__path { stroke-dashoffset: 0; }
+  .js .mm-mask .mm-media { -webkit-mask-image: none; mask-image: none; }
+}
+
+/* Ticket en la portada: a 440px de ancho, los textos del ticket de 1080px quedarían por debajo de lo legible. */
+.lp-ticket .mm-ticket__no, .lp-ticket .mm-ticket__kicker { font-size: max(2.1cqi, 11px); }
+.lp-ticket .mm-ticket__field dt { font-size: max(1.7cqi, 11px); }
+.lp-ticket .mm-ticket__field dd { font-size: max(2.6cqi, 13px); }
+.lp-ticket .mm-ticket__brand { font-size: max(3.4cqi, 15px); }
+
+/* ───────── Gratis y abierto: las promesas junto a una obra que las prueba ───────── */
+.lp-open2 { display: grid; gap: var(--space-8) var(--grid-gutter); align-items: center; }
+.lp-open2__list { list-style: none; margin: var(--space-7) 0 0; padding: 0; display: grid; }
+.lp-open2__list li { display: grid; gap: var(--space-1); padding-block: var(--space-4); border-top: 1px solid var(--border); }
+.lp-open2__list li:last-child { border-bottom: 1px solid var(--border); }
+.lp-open2__list strong { font: 400 clamp(1.5rem, 1.2rem + 0.8cqi, 2rem)/1.1 var(--font-display); }
+.lp-open2__list p { margin: 0; color: var(--ink-muted); max-width: 46ch; }
+.lp-open2 .lp-hero__ctas { margin-top: var(--space-6); }
+.lp-open2__art { translate: 0 calc((0.5 - var(--p, 0.5)) * 60px); }
+@container (min-width: 1024px) {
+  .lp-open2 { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .lp-open2__copy { grid-column: 1 / span 6; }
+  .lp-open2__art { grid-column: 8 / -1; }
+}
+@media (prefers-reduced-motion: reduce) { .lp-open2__art { translate: none; } }
+
+/* Las obras de la ruta, un poco más grandes que su marco, para que puedan desplazarse dentro (data-fx="drift"). */
+.lp-cover__frame .mm-media > img { scale: 1.1; }
+@media (hover: hover) and (pointer: fine) { .lp-cover:hover .lp-cover__frame .mm-media > img { scale: 1.15; } }
+.lp-marquee__row { transform-origin: 50% 100%; will-change: transform; }
+
+/* ───────── Hero con WebGL2: luz rasante sobre el relieve de la roca ───────── */
+.lp-hero__gl {
+  position: absolute; inset: 0; width: 100%; height: 100%; display: block;
+  scale: 1.06; translate: 0 calc(var(--p, 0) * 22%);
+  opacity: 0; transition: opacity 900ms var(--ease-museum);
+}
+.lp-hero.has-gl .lp-hero__gl { opacity: 1; }
+/* La foto sigue cargando (es el contenido principal y el respaldo), pero queda debajo del lienzo. */
+.lp-hero.has-gl .lp-hero__img .mm-media > img { opacity: 0; transition: opacity 900ms var(--ease-museum); }
+/* La oscuridad y el halo ya los calcula el shader. */
+.lp-hero.has-gl .lp-hero__dark, .lp-hero.has-gl .lp-hero__glow { opacity: 0; transition: opacity 900ms var(--ease-museum); }

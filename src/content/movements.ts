@@ -1,0 +1,154 @@
+import type { Locale } from "@/i18n/config";
+
+/**
+ * Catálogo de movimientos, en orden cronológico.
+ * "open" = ya tiene cápsula y piel de época; "soon" = está en el índice pero aún no se puede visitar.
+ * Para abrir un movimiento nuevo: cambia su status, dale un theme (tokens en styles/tokens.css) y su contenido.
+ */
+
+export type Epoch = "renacimiento" | "barroco" | "impresionismo" | "postimpresionismo" | "bauhaus";
+export type EraId = "prehistoria" | "antiguedad" | "medieval" | "moderna" | "xix" | "xx";
+type L = Record<Locale, string>;
+
+export type Movement = {
+  id: string;
+  slug: L;
+  name: L;
+  dates: L;
+  /** Año de inicio aproximado, para ordenar (negativo = antes de Cristo). */
+  start: number;
+  era: EraId;
+  line: L;
+  /** Obra de dominio público (slug de content/works.source.json). */
+  work?: string;
+  status: "open" | "soon";
+  theme?: Epoch;
+  lab?: L;
+};
+
+/** Cada época abre con un "umbral": un detalle ancho de una obra suya (door) y su encuadre (focus). */
+export const eras: { id: EraId; name: L; dates: L; door: string; focus: string }[] = [
+  { id: "prehistoria", name: { es: "Prehistoria", en: "Prehistory" }, dates: { es: "hasta c. 3000 a. C.", en: "until c. 3000 BC" }, door: "cueva-manos", focus: "40% 55%" },
+  { id: "antiguedad", name: { es: "Antigüedad", en: "Antiquity" }, dates: { es: "c. 3000 a. C. – 476", en: "c. 3000 BC – 476" }, door: "boscoreale", focus: "50% 45%" },
+  { id: "medieval", name: { es: "Edad Media", en: "Middle Ages" }, dates: { es: "476 – c. 1400", en: "476 – c. 1400" }, door: "pedret", focus: "50% 35%" },
+  { id: "moderna", name: { es: "Edad Moderna", en: "Early modern" }, dates: { es: "s. XV – XVIII", en: "15th – 18th c." }, door: "bruegel-segadores", focus: "50% 60%" },
+  { id: "xix", name: { es: "Siglo XIX", en: "19th century" }, dates: { es: "c. 1760 – 1910", en: "c. 1760 – 1910" }, door: "turner-barcas", focus: "45% 45%" },
+  { id: "xx", name: { es: "Siglo XX", en: "20th century" }, dates: { es: "1905 – 1945", en: "1905 – 1945" }, door: "marc-molino", focus: "50% 50%" },
+];
+
+const m = (x: Movement) => x;
+
+export const movements: Movement[] = [
+  m({ id: "rupestre", era: "prehistoria", start: -40000, status: "soon", work: "cueva-manos-pared",
+    slug: { es: "arte-rupestre", en: "cave-art" }, name: { es: "Arte rupestre", en: "Cave art" },
+    dates: { es: "hace +40 000 años", en: "40,000+ years ago" },
+    line: { es: "La primera firma: una mano.", en: "The first signature: a hand." } }),
+  m({ id: "egipto", era: "antiguedad", start: -3100, status: "soon", work: "hatshepsut",
+    slug: { es: "antiguo-egipto", en: "ancient-egypt" }, name: { es: "Antiguo Egipto", en: "Ancient Egypt" },
+    dates: { es: "c. 3100 – 30 a. C.", en: "c. 3100 – 30 BC" },
+    line: { es: "Arte para la eternidad: reglas que duran tres mil años.", en: "Art for eternity: rules that last three thousand years." } }),
+  m({ id: "grecia", era: "antiguedad", start: -800, status: "soon", work: "kouros",
+    slug: { es: "grecia-clasica", en: "classical-greece" }, name: { es: "Grecia clásica", en: "Classical Greece" },
+    dates: { es: "c. 800 – 31 a. C.", en: "c. 800 – 31 BC" },
+    line: { es: "El cuerpo humano como medida de todo.", en: "The human body as the measure of all things." } }),
+  m({ id: "roma", era: "antiguedad", start: -500, status: "soon", work: "boscoreale",
+    slug: { es: "roma", en: "ancient-rome" }, name: { es: "Roma", en: "Ancient Rome" },
+    dates: { es: "c. 500 a. C. – 476", en: "c. 500 BC – 476" },
+    line: { es: "Paredes pintadas que parecen ventanas, quince siglos antes de la perspectiva.", en: "Painted walls that look like windows, fifteen centuries before perspective." } }),
+  m({ id: "bizantino", era: "medieval", start: 330, status: "soon", work: "icono-hodegetria",
+    slug: { es: "bizantino", en: "byzantine" }, name: { es: "Arte bizantino", en: "Byzantine art" },
+    dates: { es: "330 – 1453", en: "330 – 1453" },
+    line: { es: "Fondo de oro: en el cielo no hay sombras.", en: "Gold backgrounds: there are no shadows in heaven." } }),
+  m({ id: "romanico", era: "medieval", start: 1000, status: "soon", work: "pedret",
+    slug: { es: "romanico", en: "romanesque" }, name: { es: "Románico", en: "Romanesque" },
+    dates: { es: "c. 1000 – 1200", en: "c. 1000 – 1200" },
+    line: { es: "Iglesias de piedra que enseñan con imágenes.", en: "Stone churches that teach with pictures." } }),
+  m({ id: "gotico", era: "medieval", start: 1140, status: "soon", work: "duccio-madonna",
+    slug: { es: "gotico", en: "gothic" }, name: { es: "Gótico", en: "Gothic" },
+    dates: { es: "c. 1140 – 1400", en: "c. 1140 – 1400" },
+    line: { es: "Los muros se abren y entra la luz.", en: "Walls open up and light comes in." } }),
+  m({ id: "renacimiento", era: "moderna", start: 1400, status: "open", theme: "renacimiento", work: "carnevale-nacimiento",
+    slug: { es: "renacimiento", en: "renaissance" }, name: { es: "Renacimiento", en: "Renaissance" },
+    dates: { es: "c. 1400 – 1600", en: "c. 1400 – 1600" },
+    line: { es: "La perspectiva convierte el muro en una ventana.", en: "Perspective turns the wall into a window." },
+    lab: { es: "líneas de fuga", en: "vanishing lines" } }),
+  m({ id: "manierismo", era: "moderna", start: 1520, status: "soon", work: "bronzino-joven",
+    slug: { es: "manierismo", en: "mannerism" }, name: { es: "Manierismo", en: "Mannerism" },
+    dates: { es: "c. 1520 – 1600", en: "c. 1520 – 1600" },
+    line: { es: "Cuando la perfección se vuelve elegancia extraña.", en: "When perfection turns into strange elegance." } }),
+  m({ id: "barroco", era: "moderna", start: 1600, status: "open", theme: "barroco", work: "la-tour-magdalena",
+    slug: { es: "barroco", en: "baroque" }, name: { es: "Barroco", en: "Baroque" },
+    dates: { es: "c. 1600 – 1750", en: "c. 1600 – 1750" },
+    line: { es: "La luz nace de la oscuridad, y emociona.", en: "Light is born from darkness, and it moves you." },
+    lab: { es: "la vela", en: "the candle" } }),
+  m({ id: "ukiyoe", era: "moderna", start: 1660, status: "soon", work: "hokusai-ola",
+    slug: { es: "ukiyo-e", en: "ukiyo-e" }, name: { es: "Ukiyo-e", en: "Ukiyo-e" },
+    dates: { es: "c. 1660 – 1900", en: "c. 1660 – 1900" },
+    line: { es: "Estampas japonesas del mundo flotante que cambiaron la pintura europea.", en: "Japanese prints of the floating world that changed European painting." } }),
+  m({ id: "rococo", era: "moderna", start: 1720, status: "soon", work: "fragonard-carta",
+    slug: { es: "rococo", en: "rococo" }, name: { es: "Rococó", en: "Rococo" },
+    dates: { es: "c. 1720 – 1780", en: "c. 1720 – 1780" },
+    line: { es: "Ligereza, juego y colores de pastel.", en: "Lightness, play and pastel colours." } }),
+  m({ id: "neoclasicismo", era: "xix", start: 1760, status: "soon", work: "david-socrates",
+    slug: { es: "neoclasicismo", en: "neoclassicism" }, name: { es: "Neoclasicismo", en: "Neoclassicism" },
+    dates: { es: "c. 1760 – 1830", en: "c. 1760 – 1830" },
+    line: { es: "Vuelta a Grecia y Roma: orden, virtud y línea.", en: "Back to Greece and Rome: order, virtue and line." } }),
+  m({ id: "romanticismo", era: "xix", start: 1790, status: "soon", work: "turner-barcas",
+    slug: { es: "romanticismo", en: "romanticism" }, name: { es: "Romanticismo", en: "Romanticism" },
+    dates: { es: "c. 1790 – 1850", en: "c. 1790 – 1850" },
+    line: { es: "Manda la emoción: tormentas, ruinas y lo sublime.", en: "Emotion rules: storms, ruins and the sublime." } }),
+  m({ id: "realismo", era: "xix", start: 1840, status: "soon", work: "courbet-loro",
+    slug: { es: "realismo", en: "realism" }, name: { es: "Realismo", en: "Realism" },
+    dates: { es: "c. 1840 – 1880", en: "c. 1840 – 1880" },
+    line: { es: "Pintar lo que se ve, sin idealizar.", en: "Painting what you see, without idealising it." } }),
+  m({ id: "impresionismo", era: "xix", start: 1860, status: "open", theme: "impresionismo", work: "monet-almiares",
+    slug: { es: "impresionismo", en: "impressionism" }, name: { es: "Impresionismo", en: "Impressionism" },
+    dates: { es: "1860 – 1890", en: "1860 – 1890" },
+    line: { es: "Salir del taller para pintar un instante.", en: "Leaving the studio to paint a moment." },
+    lab: { es: "la lupa", en: "the magnifier" } }),
+  m({ id: "simbolismo", era: "xix", start: 1880, status: "soon", work: "moreau-edipo",
+    slug: { es: "simbolismo", en: "symbolism" }, name: { es: "Simbolismo", en: "Symbolism" },
+    dates: { es: "c. 1880 – 1910", en: "c. 1880 – 1910" },
+    line: { es: "Pintar sueños, mitos y lo que no se ve.", en: "Painting dreams, myths and the unseen." } }),
+  m({ id: "postimpresionismo", era: "xix", start: 1886, status: "open", theme: "postimpresionismo", work: "van-gogh-trigal",
+    slug: { es: "postimpresionismo", en: "post-impressionism" }, name: { es: "Post-Impresionismo", en: "Post-Impressionism" },
+    dates: { es: "1886 – 1905", en: "1886 – 1905" },
+    line: { es: "El color ya no copia: expresa.", en: "Colour no longer copies: it expresses." },
+    lab: { es: "complementarios", en: "complementaries" } }),
+  m({ id: "artnouveau", era: "xix", start: 1890, status: "soon", work: "mucha-zodiaco",
+    slug: { es: "art-nouveau", en: "art-nouveau" }, name: { es: "Art Nouveau y Modernismo", en: "Art Nouveau" },
+    dates: { es: "c. 1890 – 1910", en: "c. 1890 – 1910" },
+    line: { es: "Las curvas de la naturaleza en carteles, joyas y edificios.", en: "Nature’s curves in posters, jewellery and buildings." } }),
+  m({ id: "fauvismo", era: "xx", start: 1905, status: "soon",
+    slug: { es: "fauvismo", en: "fauvism" }, name: { es: "Fauvismo", en: "Fauvism" },
+    dates: { es: "1905 – 1908", en: "1905 – 1908" },
+    line: { es: "El color, salvaje y sin pedir permiso.", en: "Colour gone wild, without asking permission." } }),
+  m({ id: "expresionismo", era: "xx", start: 1905, status: "soon", work: "marc-molino",
+    slug: { es: "expresionismo", en: "expressionism" }, name: { es: "Expresionismo", en: "Expressionism" },
+    dates: { es: "c. 1905 – 1930", en: "c. 1905 – 1930" },
+    line: { es: "Deformar el mundo para sentirlo.", en: "Distorting the world to feel it." } }),
+  m({ id: "cubismo", era: "xx", start: 1907, status: "soon",
+    slug: { es: "cubismo", en: "cubism" }, name: { es: "Cubismo", en: "Cubism" },
+    dates: { es: "1907 – c. 1925", en: "1907 – c. 1925" },
+    line: { es: "Ver un objeto desde todos los lados a la vez.", en: "Seeing an object from every side at once." } }),
+  m({ id: "futurismo", era: "xx", start: 1909, status: "soon",
+    slug: { es: "futurismo", en: "futurism" }, name: { es: "Futurismo", en: "Futurism" },
+    dates: { es: "1909 – 1916", en: "1909 – 1916" },
+    line: { es: "Velocidad, máquinas y ruido.", en: "Speed, machines and noise." } }),
+  m({ id: "bauhaus", era: "xx", start: 1910, status: "open", theme: "bauhaus", work: "kandinsky-improvisacion-30",
+    slug: { es: "abstraccion-bauhaus", en: "abstraction-bauhaus" }, name: { es: "Abstracción y Bauhaus", en: "Abstraction & Bauhaus" },
+    dates: { es: "1910 – 1933", en: "1910 – 1933" },
+    line: { es: "Forma, color y nada más.", en: "Form, colour and nothing else." },
+    lab: { es: "la retícula", en: "the grid" } }),
+  m({ id: "dada", era: "xx", start: 1916, status: "soon",
+    slug: { es: "dada", en: "dada" }, name: { es: "Dadá", en: "Dada" },
+    dates: { es: "1916 – 1924", en: "1916 – 1924" },
+    line: { es: "Contra todo, incluso contra el arte.", en: "Against everything, even art." } }),
+  m({ id: "surrealismo", era: "xx", start: 1924, status: "soon",
+    slug: { es: "surrealismo", en: "surrealism" }, name: { es: "Surrealismo", en: "Surrealism" },
+    dates: { es: "1924 – c. 1945", en: "1924 – c. 1945" },
+    line: { es: "El sueño y el inconsciente, pintados.", en: "Dreams and the unconscious, painted." } }),
+].sort((a, b) => a.start - b.start);
+
+export const movementByTheme = (theme: string) => movements.find((x) => x.theme === theme);
+export const movementBySlug = (lang: Locale, slug: string) => movements.find((x) => x.slug[lang] === slug);

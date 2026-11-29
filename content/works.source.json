@@ -1,0 +1,567 @@
+[
+  {
+    "slug": "la-tour-magdalena",
+    "source": "met",
+    "id": 436839,
+    "title": {
+      "es": "La Magdalena penitente",
+      "en": "The Penitent Magdalen"
+    },
+    "artist": {
+      "es": "Georges de La Tour",
+      "en": "Georges de La Tour"
+    },
+    "date": {
+      "es": "c. 1640",
+      "en": "c. 1640"
+    },
+    "focus": "60% 40%",
+    "large": true
+  },
+  {
+    "slug": "caravaggio-musicos",
+    "source": "met",
+    "id": 435844,
+    "title": {
+      "es": "Los músicos",
+      "en": "The Musicians"
+    },
+    "artist": {
+      "es": "Caravaggio",
+      "en": "Caravaggio"
+    },
+    "date": {
+      "es": "1597",
+      "en": "1597"
+    },
+    "focus": "40% 35%",
+    "large": true
+  },
+  {
+    "slug": "rembrandt-aristoteles",
+    "source": "met",
+    "id": 437394,
+    "title": {
+      "es": "Aristóteles con un busto de Homero",
+      "en": "Aristotle with a Bust of Homer"
+    },
+    "artist": {
+      "es": "Rembrandt",
+      "en": "Rembrandt"
+    },
+    "date": {
+      "es": "1653",
+      "en": "1653"
+    },
+    "focus": "45% 35%",
+    "large": true
+  },
+  {
+    "slug": "bruegel-segadores",
+    "source": "met",
+    "id": 435809,
+    "title": {
+      "es": "Los segadores",
+      "en": "The Harvesters"
+    },
+    "artist": {
+      "es": "Pieter Bruegel el Viejo",
+      "en": "Pieter Bruegel the Elder"
+    },
+    "date": {
+      "es": "1565",
+      "en": "1565"
+    },
+    "focus": "50% 55%",
+    "large": true
+  },
+  {
+    "slug": "carnevale-nacimiento",
+    "source": "met",
+    "id": 435848,
+    "title": {
+      "es": "El nacimiento de la Virgen",
+      "en": "The Birth of the Virgin"
+    },
+    "artist": {
+      "es": "Fra Carnevale",
+      "en": "Fra Carnevale"
+    },
+    "date": {
+      "es": "1467",
+      "en": "1467"
+    },
+    "focus": "50% 30%"
+  },
+  {
+    "slug": "kouros",
+    "source": "met",
+    "id": 253370,
+    "title": {
+      "es": "Kurós de mármol",
+      "en": "Marble statue of a kouros"
+    },
+    "artist": {
+      "es": "Escultor ático",
+      "en": "Attic sculptor"
+    },
+    "date": {
+      "es": "c. 590–580 a. C.",
+      "en": "c. 590–580 BC"
+    },
+    "focus": "50% 20%"
+  },
+  {
+    "slug": "figura-cicladica",
+    "source": "met",
+    "id": 255275,
+    "title": {
+      "es": "Figura femenina de mármol",
+      "en": "Marble female figure"
+    },
+    "artist": {
+      "es": "Maestro Bastis, Cícladas",
+      "en": "Bastis Master, Cyclades"
+    },
+    "date": {
+      "es": "2600–2400 a. C.",
+      "en": "2600–2400 BC"
+    },
+    "focus": "50% 35%"
+  },
+  {
+    "slug": "seurat-grande-jatte",
+    "source": "aic",
+    "id": 27992,
+    "title": {
+      "es": "Tarde de domingo en la isla de La Grande Jatte",
+      "en": "A Sunday on La Grande Jatte — 1884"
+    },
+    "artist": {
+      "es": "Georges Seurat",
+      "en": "Georges Seurat"
+    },
+    "date": {
+      "es": "1884–86",
+      "en": "1884–86"
+    },
+    "focus": "68% 55%"
+  },
+  {
+    "slug": "monet-almiares",
+    "source": "aic",
+    "id": 64818,
+    "title": {
+      "es": "Almiares (final del verano)",
+      "en": "Stacks of Wheat (End of Summer)"
+    },
+    "artist": {
+      "es": "Claude Monet",
+      "en": "Claude Monet"
+    },
+    "date": {
+      "es": "1890–91",
+      "en": "1890–91"
+    },
+    "focus": "50% 60%"
+  },
+  {
+    "slug": "van-gogh-autorretrato",
+    "source": "aic",
+    "id": 80607,
+    "title": {
+      "es": "Autorretrato",
+      "en": "Self-Portrait"
+    },
+    "artist": {
+      "es": "Vincent van Gogh",
+      "en": "Vincent van Gogh"
+    },
+    "date": {
+      "es": "1887",
+      "en": "1887"
+    },
+    "focus": "50% 35%"
+  },
+  {
+    "slug": "cueva-manos",
+    "source": "commons",
+    "id": "Cuevamanos1.JPG",
+    "large": true,
+    "title": {
+      "es": "Cueva de las Manos, Santa Cruz (Argentina)",
+      "en": "Cueva de las Manos, Santa Cruz (Argentina)"
+    },
+    "artist": {
+      "es": "Cazadores-recolectores de la Patagonia",
+      "en": "Patagonian hunter-gatherers"
+    },
+    "date": {
+      "es": "hace 13 000 – 9000 años",
+      "en": "13,000–9,000 years ago"
+    },
+    "focus": "38% 55%"
+  },
+  {
+    "slug": "cueva-manos-pared",
+    "source": "commons",
+    "id": "SantaCruz-CuevaManos-P2210651b.jpg",
+    "title": {
+      "es": "Cueva de las Manos, Santa Cruz (Argentina)",
+      "en": "Cueva de las Manos, Santa Cruz (Argentina)"
+    },
+    "artist": {
+      "es": "Cazadores-recolectores de la Patagonia",
+      "en": "Patagonian hunter-gatherers"
+    },
+    "date": {
+      "es": "hace 13 000 – 9000 años",
+      "en": "13,000–9,000 years ago"
+    },
+    "focus": "35% 45%"
+  },
+  {
+    "slug": "kandinsky-improvisacion-30",
+    "source": "aic",
+    "id": 8991,
+    "title": {
+      "es": "Improvisación n.º 30 (Cañones)",
+      "en": "Improvisation No. 30 (Cannons)"
+    },
+    "artist": {
+      "es": "Vasili Kandinsky",
+      "en": "Vasily Kandinsky"
+    },
+    "date": {
+      "es": "1913",
+      "en": "1913"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "mondrian-rombo",
+    "source": "aic",
+    "id": 109819,
+    "title": {
+      "es": "Composición en rombo con amarillo, negro, azul, rojo y gris",
+      "en": "Lozenge Composition with Yellow, Black, Blue, Red, and Gray"
+    },
+    "artist": {
+      "es": "Piet Mondrian",
+      "en": "Piet Mondrian"
+    },
+    "date": {
+      "es": "1921",
+      "en": "1921"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "van-gogh-trigal",
+    "source": "met",
+    "id": 436535,
+    "title": {
+      "es": "Trigal con cipreses",
+      "en": "Wheat Field with Cypresses"
+    },
+    "artist": {
+      "es": "Vincent van Gogh",
+      "en": "Vincent van Gogh"
+    },
+    "date": {
+      "es": "1889",
+      "en": "1889"
+    },
+    "focus": "50% 40%"
+  },
+  {
+    "slug": "hatshepsut",
+    "source": "met",
+    "id": 544450,
+    "title": {
+      "es": "Estatua sedente de Hatshepsut",
+      "en": "Seated Statue of Hatshepsut"
+    },
+    "artist": {
+      "es": "Antiguo Egipto, Dinastía XVIII",
+      "en": "Ancient Egypt, Dynasty 18"
+    },
+    "date": {
+      "es": "c. 1473–1458 a. C.",
+      "en": "c. 1473–1458 BC"
+    },
+    "focus": "50% 25%"
+  },
+  {
+    "slug": "boscoreale",
+    "source": "met",
+    "id": 247006,
+    "title": {
+      "es": "Pintura mural de la villa de Boscoreale",
+      "en": "Wall painting from the villa at Boscoreale"
+    },
+    "artist": {
+      "es": "Roma, período republicano",
+      "en": "Roman, Late Republican"
+    },
+    "date": {
+      "es": "c. 50–40 a. C.",
+      "en": "c. 50–40 BC"
+    },
+    "focus": "50% 40%"
+  },
+  {
+    "slug": "icono-hodegetria",
+    "source": "met",
+    "id": 831188,
+    "title": {
+      "es": "Icono de la Virgen y el Niño (Hodegetria)",
+      "en": "Icon of the Virgin and Child, Hodegetria"
+    },
+    "artist": {
+      "es": "Bizantino o de los cruzados",
+      "en": "Byzantine or Crusader"
+    },
+    "date": {
+      "es": "s. XIII",
+      "en": "13th c."
+    },
+    "focus": "50% 30%"
+  },
+  {
+    "slug": "pedret",
+    "source": "met",
+    "id": 472381,
+    "title": {
+      "es": "La Virgen y el Niño en majestad y la Adoración de los Magos",
+      "en": "The Virgin and Child in Majesty and the Adoration of the Magi"
+    },
+    "artist": {
+      "es": "Maestro de Pedret",
+      "en": "Master of Pedret"
+    },
+    "date": {
+      "es": "c. 1100",
+      "en": "c. 1100"
+    },
+    "focus": "50% 30%"
+  },
+  {
+    "slug": "duccio-madonna",
+    "source": "met",
+    "id": 438754,
+    "title": {
+      "es": "Virgen con el Niño",
+      "en": "Madonna and Child"
+    },
+    "artist": {
+      "es": "Duccio di Buoninsegna",
+      "en": "Duccio di Buoninsegna"
+    },
+    "date": {
+      "es": "c. 1290–1300",
+      "en": "c. 1290–1300"
+    },
+    "focus": "50% 35%"
+  },
+  {
+    "slug": "bronzino-joven",
+    "source": "met",
+    "id": 435802,
+    "title": {
+      "es": "Retrato de un joven",
+      "en": "Portrait of a Young Man"
+    },
+    "artist": {
+      "es": "Bronzino",
+      "en": "Bronzino"
+    },
+    "date": {
+      "es": "década de 1530",
+      "en": "1530s"
+    },
+    "focus": "50% 30%"
+  },
+  {
+    "slug": "fragonard-carta",
+    "source": "met",
+    "id": 436322,
+    "title": {
+      "es": "La carta de amor",
+      "en": "The Love Letter"
+    },
+    "artist": {
+      "es": "Jean-Honoré Fragonard",
+      "en": "Jean-Honoré Fragonard"
+    },
+    "date": {
+      "es": "principios de la década de 1770",
+      "en": "early 1770s"
+    },
+    "focus": "50% 35%"
+  },
+  {
+    "slug": "david-socrates",
+    "source": "met",
+    "id": 436105,
+    "title": {
+      "es": "La muerte de Sócrates",
+      "en": "The Death of Socrates"
+    },
+    "artist": {
+      "es": "Jacques-Louis David",
+      "en": "Jacques-Louis David"
+    },
+    "date": {
+      "es": "1787",
+      "en": "1787"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "turner-barcas",
+    "source": "aic",
+    "id": 4796,
+    "title": {
+      "es": "Barcas de pesca con vendedores regateando por el pescado",
+      "en": "Fishing Boats with Hucksters Bargaining for Fish"
+    },
+    "artist": {
+      "es": "J. M. W. Turner",
+      "en": "J. M. W. Turner"
+    },
+    "date": {
+      "es": "1837–38",
+      "en": "1837–38"
+    },
+    "focus": "45% 50%"
+  },
+  {
+    "slug": "courbet-loro",
+    "source": "met",
+    "id": 436002,
+    "title": {
+      "es": "Mujer con un loro",
+      "en": "Woman with a Parrot"
+    },
+    "artist": {
+      "es": "Gustave Courbet",
+      "en": "Gustave Courbet"
+    },
+    "date": {
+      "es": "1866",
+      "en": "1866"
+    },
+    "focus": "45% 45%"
+  },
+  {
+    "slug": "hokusai-ola",
+    "source": "met",
+    "id": 45434,
+    "title": {
+      "es": "La gran ola de Kanagawa",
+      "en": "The Great Wave off Kanagawa"
+    },
+    "artist": {
+      "es": "Katsushika Hokusai",
+      "en": "Katsushika Hokusai"
+    },
+    "date": {
+      "es": "c. 1830–32",
+      "en": "c. 1830–32"
+    },
+    "focus": "40% 50%"
+  },
+  {
+    "slug": "moreau-edipo",
+    "source": "met",
+    "id": 437153,
+    "title": {
+      "es": "Edipo y la Esfinge",
+      "en": "Oedipus and the Sphinx"
+    },
+    "artist": {
+      "es": "Gustave Moreau",
+      "en": "Gustave Moreau"
+    },
+    "date": {
+      "es": "1864",
+      "en": "1864"
+    },
+    "focus": "50% 35%"
+  },
+  {
+    "slug": "mucha-zodiaco",
+    "source": "aic",
+    "id": 111986,
+    "title": {
+      "es": "Zodiaco (La Plume)",
+      "en": "Zodiac (La Plume)"
+    },
+    "artist": {
+      "es": "Alfons Mucha",
+      "en": "Alphonse Mucha"
+    },
+    "date": {
+      "es": "1896–97",
+      "en": "1896–97"
+    },
+    "focus": "50% 30%"
+  },
+  {
+    "slug": "marc-molino",
+    "source": "aic",
+    "id": 9021,
+    "title": {
+      "es": "El molino embrujado",
+      "en": "The Bewitched Mill"
+    },
+    "artist": {
+      "es": "Franz Marc",
+      "en": "Franz Marc"
+    },
+    "date": {
+      "es": "1913",
+      "en": "1913"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "velazquez-pareja",
+    "source": "met",
+    "id": 437869,
+    "large": true,
+    "title": {
+      "es": "Juan de Pareja",
+      "en": "Juan de Pareja"
+    },
+    "artist": {
+      "es": "Diego Velázquez",
+      "en": "Diego Velázquez"
+    },
+    "date": {
+      "es": "1650",
+      "en": "1650"
+    },
+    "focus": "50% 30%"
+  },
+  {
+    "slug": "vermeer-jarra",
+    "source": "met",
+    "id": 437881,
+    "large": true,
+    "title": {
+      "es": "Joven con una jarra de agua",
+      "en": "Young Woman with a Water Pitcher"
+    },
+    "artist": {
+      "es": "Johannes Vermeer",
+      "en": "Johannes Vermeer"
+    },
+    "date": {
+      "es": "c. 1662",
+      "en": "c. 1662"
+    },
+    "focus": "45% 40%"
+  }
+]
