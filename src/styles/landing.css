@@ -216,6 +216,13 @@
 .lp-capsule__clock b { font: italic 400 44px/1 var(--font-display); color: var(--ink); }
 .lp-capsule__clock small { font: italic 400 13px/1.4 var(--font-display); }
 
+/* Cada paso entra a su manera (antes, los tres con la misma cortina):
+   I · las obras suben y se abren en abanico; II · el laboratorio se enciende desde la llama; III · el ticket sube y recibe el sello. */
+.lp-how__panel--capsule, .lp-how__panel--ticket { clip-path: none; opacity: 0; translate: 0 28px; transition: opacity 700ms var(--ease-museum), translate 900ms var(--ease-museum); }
+.lp-how[data-step="0"] .lp-how__panel--capsule, .lp-how[data-step="2"] .lp-how__panel--ticket { opacity: 1; translate: 0 0; }
+.lp-how__panel--lab { clip-path: circle(0% at 42% 38%); transition: clip-path 1300ms var(--ease-museum); }
+.lp-how[data-step="1"] .lp-how__panel--lab { clip-path: circle(150% at 42% 38%); }
+
 /* II · laboratorio */
 .lp-how__panel--lab { background: var(--bg); padding: var(--space-5); place-items: stretch; align-content: center; }
 
@@ -233,7 +240,7 @@
   .lp-how__step { opacity: 1; }
   .lp-how__step p { max-height: none; opacity: 1; }
   .lp-how__stage { aspect-ratio: auto; display: grid; gap: var(--space-8); }
-  .lp-how__panel { position: relative; clip-path: none; pointer-events: auto; }
+  .lp-how__panel, .lp-how__panel--capsule, .lp-how__panel--ticket, .lp-how__panel--lab { position: relative; clip-path: none; opacity: 1; translate: none; pointer-events: auto; }
   .lp-capsule { width: 86%; }
   .lp-capsule__card--0 { transform: translate(-40%, 6%) rotate(-11deg); }
   .lp-capsule__card--2 { transform: translate(40%, 8%) rotate(9deg); }

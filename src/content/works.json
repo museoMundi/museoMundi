@@ -2087,5 +2087,894 @@
         }
       ]
     }
+  },
+  "heda-bodegon": {
+    "slug": "heda-bodegon",
+    "title": {
+      "es": "Bodegón con ostras, una tazza de plata y cristalería",
+      "en": "Still Life with Oysters, a Silver Tazza, and Glassware"
+    },
+    "artist": {
+      "es": "Willem Claesz Heda",
+      "en": "Willem Claesz Heda"
+    },
+    "date": {
+      "es": "1635",
+      "en": "1635"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/438376",
+    "license": "CC0",
+    "color": "#181808",
+    "ratio": 1.617,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/heda-bodegon-640.webp",
+        "width": 640,
+        "height": 396
+      },
+      {
+        "src": "/works/heda-bodegon-1280.webp",
+        "width": 1280,
+        "height": 792
+      },
+      {
+        "src": "/works/heda-bodegon-2000.webp",
+        "width": 2000,
+        "height": 1237
+      },
+      {
+        "src": "/works/heda-bodegon-2800.webp",
+        "width": 2800,
+        "height": 1732
+      }
+    ],
+    "raw": {
+      "artist": "Willem Claesz Heda",
+      "date": "1635",
+      "medium": "Oil on wood",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/438376",
+      "license": "CC0",
+      "color": "#181808",
+      "ratio": 1.617,
+      "sizes": [
+        {
+          "src": "/works/heda-bodegon-640.webp",
+          "width": 640,
+          "height": 396
+        },
+        {
+          "src": "/works/heda-bodegon-1280.webp",
+          "width": 1280,
+          "height": 792
+        },
+        {
+          "src": "/works/heda-bodegon-2000.webp",
+          "width": 2000,
+          "height": 1237
+        },
+        {
+          "src": "/works/heda-bodegon-2800.webp",
+          "width": 2800,
+          "height": 1732
+        }
+      ]
+    }
+  },
+  "cezanne-manzanas": {
+    "slug": "cezanne-manzanas",
+    "title": {
+      "es": "La cesta de manzanas",
+      "en": "The Basket of Apples"
+    },
+    "artist": {
+      "es": "Paul Cézanne",
+      "en": "Paul Cézanne"
+    },
+    "date": {
+      "es": "c. 1893",
+      "en": "c. 1893"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/111436",
+    "license": "CC0",
+    "color": "#788878",
+    "ratio": 1.2526,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/cezanne-manzanas-640.webp",
+        "width": 640,
+        "height": 511
+      },
+      {
+        "src": "/works/cezanne-manzanas-1280.webp",
+        "width": 1280,
+        "height": 1022
+      },
+      {
+        "src": "/works/cezanne-manzanas-1686.webp",
+        "width": 1686,
+        "height": 1346
+      }
+    ],
+    "raw": {
+      "artist": "Paul Cezanne",
+      "date": "c. 1893",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/111436",
+      "license": "CC0",
+      "color": "#788878",
+      "ratio": 1.2526,
+      "sizes": [
+        {
+          "src": "/works/cezanne-manzanas-640.webp",
+          "width": 640,
+          "height": 511
+        },
+        {
+          "src": "/works/cezanne-manzanas-1280.webp",
+          "width": 1280,
+          "height": 1022
+        },
+        {
+          "src": "/works/cezanne-manzanas-1686.webp",
+          "width": 1686,
+          "height": 1346
+        }
+      ]
+    }
+  },
+  "gauguin-mahana": {
+    "slug": "gauguin-mahana",
+    "title": {
+      "es": "Mahana no atua (El día del dios)",
+      "en": "Mahana no atua (Day of the God)"
+    },
+    "artist": {
+      "es": "Paul Gauguin",
+      "en": "Paul Gauguin"
+    },
+    "date": {
+      "es": "1894",
+      "en": "1894"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/27943",
+    "license": "CC0",
+    "color": "#986868",
+    "ratio": 1.3402,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/gauguin-mahana-640.webp",
+        "width": 640,
+        "height": 478
+      },
+      {
+        "src": "/works/gauguin-mahana-1280.webp",
+        "width": 1280,
+        "height": 955
+      },
+      {
+        "src": "/works/gauguin-mahana-1686.webp",
+        "width": 1686,
+        "height": 1258
+      }
+    ],
+    "raw": {
+      "artist": "Paul Gauguin",
+      "date": "1894",
+      "medium": "Oil on linen canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/27943",
+      "license": "CC0",
+      "color": "#986868",
+      "ratio": 1.3402,
+      "sizes": [
+        {
+          "src": "/works/gauguin-mahana-640.webp",
+          "width": 640,
+          "height": 478
+        },
+        {
+          "src": "/works/gauguin-mahana-1280.webp",
+          "width": 1280,
+          "height": 955
+        },
+        {
+          "src": "/works/gauguin-mahana-1686.webp",
+          "width": 1686,
+          "height": 1258
+        }
+      ]
+    }
+  },
+  "monet-almiares-otono": {
+    "slug": "monet-almiares-otono",
+    "title": {
+      "es": "Almiares (final del día, otoño)",
+      "en": "Stacks of Wheat (End of Day, Autumn)"
+    },
+    "artist": {
+      "es": "Claude Monet",
+      "en": "Claude Monet"
+    },
+    "date": {
+      "es": "1890–91",
+      "en": "1890–91"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/14624",
+    "license": "CC0",
+    "color": "#b8a898",
+    "ratio": 1.5369,
+    "focus": "50% 55%",
+    "sizes": [
+      {
+        "src": "/works/monet-almiares-otono-640.webp",
+        "width": 640,
+        "height": 416
+      },
+      {
+        "src": "/works/monet-almiares-otono-1280.webp",
+        "width": 1280,
+        "height": 833
+      },
+      {
+        "src": "/works/monet-almiares-otono-1686.webp",
+        "width": 1686,
+        "height": 1097
+      }
+    ],
+    "raw": {
+      "artist": "Claude Monet",
+      "date": "1890–91",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/14624",
+      "license": "CC0",
+      "color": "#b8a898",
+      "ratio": 1.5369,
+      "sizes": [
+        {
+          "src": "/works/monet-almiares-otono-640.webp",
+          "width": 640,
+          "height": 416
+        },
+        {
+          "src": "/works/monet-almiares-otono-1280.webp",
+          "width": 1280,
+          "height": 833
+        },
+        {
+          "src": "/works/monet-almiares-otono-1686.webp",
+          "width": 1686,
+          "height": 1097
+        }
+      ]
+    }
+  },
+  "monet-almiar-nieve": {
+    "slug": "monet-almiar-nieve",
+    "title": {
+      "es": "Almiar (efecto de nieve, día nublado)",
+      "en": "Stack of Wheat (Snow Effect, Overcast Day)"
+    },
+    "artist": {
+      "es": "Claude Monet",
+      "en": "Claude Monet"
+    },
+    "date": {
+      "es": "1890–91",
+      "en": "1890–91"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/16560",
+    "license": "CC0",
+    "color": "#9898a8",
+    "ratio": 1.4252,
+    "focus": "50% 55%",
+    "sizes": [
+      {
+        "src": "/works/monet-almiar-nieve-640.webp",
+        "width": 640,
+        "height": 449
+      },
+      {
+        "src": "/works/monet-almiar-nieve-1280.webp",
+        "width": 1280,
+        "height": 898
+      },
+      {
+        "src": "/works/monet-almiar-nieve-1686.webp",
+        "width": 1686,
+        "height": 1183
+      }
+    ],
+    "raw": {
+      "artist": "Claude Monet",
+      "date": "1890–91",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/16560",
+      "license": "CC0",
+      "color": "#9898a8",
+      "ratio": 1.4252,
+      "sizes": [
+        {
+          "src": "/works/monet-almiar-nieve-640.webp",
+          "width": 640,
+          "height": 449
+        },
+        {
+          "src": "/works/monet-almiar-nieve-1280.webp",
+          "width": 1280,
+          "height": 898
+        },
+        {
+          "src": "/works/monet-almiar-nieve-1686.webp",
+          "width": 1686,
+          "height": 1183
+        }
+      ]
+    }
+  },
+  "monet-almiares-atardecer": {
+    "slug": "monet-almiares-atardecer",
+    "title": {
+      "es": "Almiares (atardecer, efecto de nieve)",
+      "en": "Stacks of Wheat (Sunset, Snow Effect)"
+    },
+    "artist": {
+      "es": "Claude Monet",
+      "en": "Claude Monet"
+    },
+    "date": {
+      "es": "1890–91",
+      "en": "1890–91"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/81545",
+    "license": "CC0",
+    "color": "#888898",
+    "ratio": 1.5482,
+    "focus": "50% 55%",
+    "sizes": [
+      {
+        "src": "/works/monet-almiares-atardecer-640.webp",
+        "width": 640,
+        "height": 413
+      },
+      {
+        "src": "/works/monet-almiares-atardecer-1280.webp",
+        "width": 1280,
+        "height": 827
+      },
+      {
+        "src": "/works/monet-almiares-atardecer-1686.webp",
+        "width": 1686,
+        "height": 1089
+      }
+    ],
+    "raw": {
+      "artist": "Claude Monet",
+      "date": "1890–91",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/81545",
+      "license": "CC0",
+      "color": "#888898",
+      "ratio": 1.5482,
+      "sizes": [
+        {
+          "src": "/works/monet-almiares-atardecer-640.webp",
+          "width": 640,
+          "height": 413
+        },
+        {
+          "src": "/works/monet-almiares-atardecer-1280.webp",
+          "width": 1280,
+          "height": 827
+        },
+        {
+          "src": "/works/monet-almiares-atardecer-1686.webp",
+          "width": 1686,
+          "height": 1089
+        }
+      ]
+    }
+  },
+  "monet-tren": {
+    "slug": "monet-tren",
+    "title": {
+      "es": "Llegada del tren de Normandía, estación Saint-Lazare",
+      "en": "Arrival of the Normandy Train, Gare Saint-Lazare"
+    },
+    "artist": {
+      "es": "Claude Monet",
+      "en": "Claude Monet"
+    },
+    "date": {
+      "es": "1877",
+      "en": "1877"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/16571",
+    "license": "CC0",
+    "color": "#384848",
+    "ratio": 1.3328,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/monet-tren-640.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/works/monet-tren-1280.webp",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "/works/monet-tren-1686.webp",
+        "width": 1686,
+        "height": 1265
+      }
+    ],
+    "raw": {
+      "artist": "Claude Monet",
+      "date": "1877",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/16571",
+      "license": "CC0",
+      "color": "#384848",
+      "ratio": 1.3328,
+      "sizes": [
+        {
+          "src": "/works/monet-tren-640.webp",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "src": "/works/monet-tren-1280.webp",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/works/monet-tren-1686.webp",
+          "width": 1686,
+          "height": 1265
+        }
+      ]
+    }
+  },
+  "caillebotte-lluvia": {
+    "slug": "caillebotte-lluvia",
+    "title": {
+      "es": "Calle de París, día de lluvia",
+      "en": "Paris Street; Rainy Day"
+    },
+    "artist": {
+      "es": "Gustave Caillebotte",
+      "en": "Gustave Caillebotte"
+    },
+    "date": {
+      "es": "1877",
+      "en": "1877"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/20684",
+    "license": "CC0",
+    "color": "#b8b8b8",
+    "ratio": 1.288,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/caillebotte-lluvia-640.webp",
+        "width": 640,
+        "height": 497
+      },
+      {
+        "src": "/works/caillebotte-lluvia-1280.webp",
+        "width": 1280,
+        "height": 994
+      },
+      {
+        "src": "/works/caillebotte-lluvia-1686.webp",
+        "width": 1686,
+        "height": 1309
+      }
+    ],
+    "raw": {
+      "artist": "Gustave Caillebotte",
+      "date": "1877",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/20684",
+      "license": "CC0",
+      "color": "#b8b8b8",
+      "ratio": 1.288,
+      "sizes": [
+        {
+          "src": "/works/caillebotte-lluvia-640.webp",
+          "width": 640,
+          "height": 497
+        },
+        {
+          "src": "/works/caillebotte-lluvia-1280.webp",
+          "width": 1280,
+          "height": 994
+        },
+        {
+          "src": "/works/caillebotte-lluvia-1686.webp",
+          "width": 1686,
+          "height": 1309
+        }
+      ]
+    }
+  },
+  "renoir-remeros": {
+    "slug": "renoir-remeros",
+    "title": {
+      "es": "Almuerzo en el restaurante Fournaise (El almuerzo de los remeros)",
+      "en": "Lunch at the Restaurant Fournaise (The Rowers’ Lunch)"
+    },
+    "artist": {
+      "es": "Pierre-Auguste Renoir",
+      "en": "Pierre-Auguste Renoir"
+    },
+    "date": {
+      "es": "1875",
+      "en": "1875"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/81555",
+    "license": "CC0",
+    "color": "#88a8a8",
+    "ratio": 1.1983,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/renoir-remeros-640.webp",
+        "width": 640,
+        "height": 534
+      },
+      {
+        "src": "/works/renoir-remeros-1280.webp",
+        "width": 1280,
+        "height": 1068
+      },
+      {
+        "src": "/works/renoir-remeros-1686.webp",
+        "width": 1686,
+        "height": 1407
+      }
+    ],
+    "raw": {
+      "artist": "Pierre-Auguste Renoir",
+      "date": "1875",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/81555",
+      "license": "CC0",
+      "color": "#88a8a8",
+      "ratio": 1.1983,
+      "sizes": [
+        {
+          "src": "/works/renoir-remeros-640.webp",
+          "width": 640,
+          "height": 534
+        },
+        {
+          "src": "/works/renoir-remeros-1280.webp",
+          "width": 1280,
+          "height": 1068
+        },
+        {
+          "src": "/works/renoir-remeros-1686.webp",
+          "width": 1686,
+          "height": 1407
+        }
+      ]
+    }
+  },
+  "morisot-tocador": {
+    "slug": "morisot-tocador",
+    "title": {
+      "es": "Mujer en su tocador",
+      "en": "Woman at Her Toilette"
+    },
+    "artist": {
+      "es": "Berthe Morisot",
+      "en": "Berthe Morisot"
+    },
+    "date": {
+      "es": "1875–80",
+      "en": "1875–80"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/11723",
+    "license": "CC0",
+    "color": "#888888",
+    "ratio": 1.336,
+    "focus": "45% 40%",
+    "sizes": [
+      {
+        "src": "/works/morisot-tocador-640.webp",
+        "width": 640,
+        "height": 479
+      },
+      {
+        "src": "/works/morisot-tocador-1280.webp",
+        "width": 1280,
+        "height": 958
+      },
+      {
+        "src": "/works/morisot-tocador-1686.webp",
+        "width": 1686,
+        "height": 1262
+      }
+    ],
+    "raw": {
+      "artist": "Berthe Morisot",
+      "date": "1875–80",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/11723",
+      "license": "CC0",
+      "color": "#888888",
+      "ratio": 1.336,
+      "sizes": [
+        {
+          "src": "/works/morisot-tocador-640.webp",
+          "width": 640,
+          "height": 479
+        },
+        {
+          "src": "/works/morisot-tocador-1280.webp",
+          "width": 1280,
+          "height": 958
+        },
+        {
+          "src": "/works/morisot-tocador-1686.webp",
+          "width": 1686,
+          "height": 1262
+        }
+      ]
+    }
+  },
+  "monet-nenufares": {
+    "slug": "monet-nenufares",
+    "title": {
+      "es": "Nenúfares",
+      "en": "Water Lilies"
+    },
+    "artist": {
+      "es": "Claude Monet",
+      "en": "Claude Monet"
+    },
+    "date": {
+      "es": "1906",
+      "en": "1906"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/16568",
+    "license": "CC0",
+    "color": "#486878",
+    "ratio": 1.0413,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/monet-nenufares-640.webp",
+        "width": 640,
+        "height": 614
+      },
+      {
+        "src": "/works/monet-nenufares-1280.webp",
+        "width": 1280,
+        "height": 1229
+      },
+      {
+        "src": "/works/monet-nenufares-2000.webp",
+        "width": 2000,
+        "height": 1921
+      },
+      {
+        "src": "/works/monet-nenufares-2800.webp",
+        "width": 2800,
+        "height": 2689
+      }
+    ],
+    "raw": {
+      "artist": "Claude Monet",
+      "date": "1906",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/16568",
+      "license": "CC0",
+      "color": "#486878",
+      "ratio": 1.0413,
+      "sizes": [
+        {
+          "src": "/works/monet-nenufares-640.webp",
+          "width": 640,
+          "height": 614
+        },
+        {
+          "src": "/works/monet-nenufares-1280.webp",
+          "width": 1280,
+          "height": 1229
+        },
+        {
+          "src": "/works/monet-nenufares-2000.webp",
+          "width": 2000,
+          "height": 1921
+        },
+        {
+          "src": "/works/monet-nenufares-2800.webp",
+          "width": 2800,
+          "height": 2689
+        }
+      ]
+    }
+  },
+  "monet-impresion": {
+    "slug": "monet-impresion",
+    "title": {
+      "es": "Impresión, sol naciente",
+      "en": "Impression, Sunrise"
+    },
+    "artist": {
+      "es": "Claude Monet",
+      "en": "Claude Monet"
+    },
+    "date": {
+      "es": "1872",
+      "en": "1872"
+    },
+    "museum": "Musée Marmottan Monet (foto: Wikimedia Commons)",
+    "photographer": "Claude Monet",
+    "url": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
+    "license": "Dominio público",
+    "color": "#787868",
+    "ratio": 1.2892,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/monet-impresion-640.webp",
+        "width": 640,
+        "height": 496
+      },
+      {
+        "src": "/works/monet-impresion-1280.webp",
+        "width": 1280,
+        "height": 993
+      },
+      {
+        "src": "/works/monet-impresion-2000.webp",
+        "width": 2000,
+        "height": 1551
+      },
+      {
+        "src": "/works/monet-impresion-2800.webp",
+        "width": 2800,
+        "height": 2172
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg",
+      "license": "Dominio público",
+      "photographer": "Claude Monet",
+      "color": "#787868",
+      "ratio": 1.2892,
+      "sizes": [
+        {
+          "src": "/works/monet-impresion-640.webp",
+          "width": 640,
+          "height": 496
+        },
+        {
+          "src": "/works/monet-impresion-1280.webp",
+          "width": 1280,
+          "height": 993
+        },
+        {
+          "src": "/works/monet-impresion-2000.webp",
+          "width": 2000,
+          "height": 1551
+        },
+        {
+          "src": "/works/monet-impresion-2800.webp",
+          "width": 2800,
+          "height": 2172
+        }
+      ]
+    }
+  },
+  "ciudad-ideal": {
+    "slug": "ciudad-ideal",
+    "title": {
+      "es": "La ciudad ideal",
+      "en": "The Ideal City"
+    },
+    "artist": {
+      "es": "Anónimo, Italia central",
+      "en": "Anonymous, central Italy"
+    },
+    "date": {
+      "es": "c. 1480",
+      "en": "c. 1480"
+    },
+    "museum": "Galleria Nazionale delle Marche, Urbino (foto: Wikimedia Commons)",
+    "photographer": "Julian Lupyan",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Ideal_City_of_Urbino.jpg",
+    "license": "CC0",
+    "color": "#484848",
+    "ratio": 3.6291,
+    "focus": "50% 55%",
+    "sizes": [
+      {
+        "src": "/works/ciudad-ideal-640.webp",
+        "width": 640,
+        "height": 176
+      },
+      {
+        "src": "/works/ciudad-ideal-1280.webp",
+        "width": 1280,
+        "height": 353
+      },
+      {
+        "src": "/works/ciudad-ideal-2000.webp",
+        "width": 2000,
+        "height": 551
+      },
+      {
+        "src": "/works/ciudad-ideal-2800.webp",
+        "width": 2800,
+        "height": 772
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Ideal_City_of_Urbino.jpg",
+      "license": "CC0",
+      "photographer": "Julian Lupyan",
+      "color": "#484848",
+      "ratio": 3.6291,
+      "sizes": [
+        {
+          "src": "/works/ciudad-ideal-640.webp",
+          "width": 640,
+          "height": 176
+        },
+        {
+          "src": "/works/ciudad-ideal-1280.webp",
+          "width": 1280,
+          "height": 353
+        },
+        {
+          "src": "/works/ciudad-ideal-2000.webp",
+          "width": 2000,
+          "height": 551
+        },
+        {
+          "src": "/works/ciudad-ideal-2800.webp",
+          "width": 2800,
+          "height": 772
+        }
+      ]
+    }
   }
 }

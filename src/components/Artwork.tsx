@@ -1,4 +1,4 @@
-import type { CSSProperties } from "react";
+import type { CSSProperties, ReactNode } from "react";
 import type { Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { getWork } from "@/lib/works";
@@ -18,10 +18,12 @@ type Props = {
   focus?: string;
   className?: string;
   mediaClassName?: string;
+  /** Capa sobre la imagen, dentro del mismo marco (un canvas de WebGL que reinterpreta la obra). */
+  overlay?: ReactNode;
 };
 
 /** Una obra real de dominio público: imagen con su color de espera y su cartela. */
-export function Artwork({ slug, lang, sizes, ratio, zoom = 1, caption = "cartela", priority, focus, className, mediaClassName }: Props) {
+export function Artwork({ slug, lang, sizes, ratio, zoom = 1, caption = "cartela", priority, focus, className, mediaClassName, overlay }: Props) {
   const w = getWork(slug);
   const t = getDictionary(lang).artwork;
   const largest = w.sizes[w.sizes.length - 1];
@@ -49,6 +51,7 @@ export function Artwork({ slug, lang, sizes, ratio, zoom = 1, caption = "cartela
           decoding="async"
           style={imgStyle}
         />
+        {overlay}
       </div>
       {caption === "cartela" && (
         <figcaption className="mm-cartela mm-cartela--compact mm-cartela--fig">

@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { CSSProperties } from "react";
 import { href, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
-import { getWork } from "@/lib/works";
+import { getWork, labPainting } from "@/lib/works";
 import { movementByTheme } from "@/content/movements";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
@@ -258,7 +258,7 @@ export function HowItWorks({ lang }: P) {
                   <h3 className="mm-lab__title">{t.lab.title}</h3>
                   <span className="mm-meta">{t.lab.meta}</span>
                 </div>
-                <CandleLab label={t.lab.label} hint={t.lab.hint} reachLabel={t.lab.reach} />
+                <CandleLab label={t.lab.label} hint={t.lab.hint} reachLabel={t.lab.reach} painting={labPainting("heda-bodegon", lang)} />
               </div>
             </div>
 

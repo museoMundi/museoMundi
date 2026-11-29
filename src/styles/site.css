@@ -62,3 +62,32 @@ html.mm-menu-open { overflow: hidden; }
 .mm-credit { font: italic 400 13px/1.45 var(--font-display); letter-spacing: 0; text-transform: none; }
 .mm-credit--below { padding-top: var(--space-2); }
 .mm-credit, .mm-lab__hint, .lp-open2__list p, .mv-piece__line { text-wrap: pretty; }
+
+/* ───────── Laboratorio de la vela: una pintura real bajo una sola llama ───────── */
+.cl-stage { position: relative; aspect-ratio: auto; background: #0b0806; cursor: none; touch-action: none; }
+@media (pointer: coarse) { .cl-stage { cursor: auto; } }
+.cl-stage__img, .cl-stage__gl, .cl-stage__veil { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.cl-stage__img { object-fit: cover; }
+/* Sin WebGL2: la pintura bajo un velo de oscuridad que sigue a la llama. */
+.cl-stage__veil {
+  background: radial-gradient(circle at var(--lx, 42%) var(--ly, 34%), #ffb46b26 0%, transparent calc(var(--lr, 55%) * 0.25), #0b0806d9 calc(var(--lr, 55%) * 0.85), #0b0806f7 100%);
+}
+.cl-stage__gl { opacity: 0; transition: opacity 700ms var(--ease-museum); }
+.cl-stage[data-gl] .cl-stage__gl { opacity: 1; }
+.cl-stage[data-gl] .cl-stage__img, .cl-stage[data-gl] .cl-stage__veil { visibility: hidden; }
+.cl-stage:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.cl-credit { margin: 0; padding: 0 var(--space-5) var(--space-4); color: var(--ink-muted); }
+
+/* ───────── Laboratorio de puntillismo ───────── */
+.pl-stage { position: relative; background: #f3ecd9; }
+.pl-stage__img, .pl-stage__gl { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.pl-stage__img { object-fit: cover; }
+.pl-stage__gl { opacity: 0; transition: opacity 600ms var(--ease-museum); }
+.pl-stage[data-gl="on"] .pl-stage__gl { opacity: 1; }
+.pl-stage[data-gl="on"] .pl-stage__img { visibility: hidden; }
+.pl-controls { flex-wrap: wrap; }
+.pl-modes { display: inline-flex; border: 1px solid var(--border-strong); }
+.pl-modes button { all: unset; cursor: pointer; padding: 10px 12px; min-height: 24px; font: 500 14px/1.2 var(--font-sans); color: var(--ink); transition: background-color var(--duration-fast), color var(--duration-fast); }
+.pl-modes button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.pl-modes button:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.pl-modes button:disabled { cursor: not-allowed; opacity: 0.5; }

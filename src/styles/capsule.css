@@ -2,6 +2,7 @@
    Toda la página lleva data-theme con la piel de su época; aquí, el Barroco: casi negro, ámbar de vela, IM Fell. */
 
 html:has(.cap[data-theme="barroco"]) { background: #0e0b09; color-scheme: dark; }
+html:has(.cap[data-theme="postimpresionismo"]) { background: #f6edd2; }
 .cap section { padding-block: var(--space-10); }
 .cap p em { font-style: italic; color: var(--accent-ink); }
 .cap .mm-l { margin-bottom: var(--space-5); }
@@ -66,7 +67,8 @@ html:has(.cap[data-theme="barroco"]) { background: #0e0b09; color-scheme: dark; 
 .cap-zoom__img .mm-media > img { scale: calc(1 + var(--p, 0) * 1.5); transform-origin: var(--focus); will-change: scale; }
 .cap-zoom__img::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(90deg, #0e0b09f5 0%, #0e0b09d9 34%, #0e0b0900 70%);
+  /* Velo del color de la sala, para leer el texto sobre la obra (oscuro en el Barroco, crema en salas claras). */
+  background: linear-gradient(90deg, color-mix(in srgb, var(--bg) 96%, transparent) 0%, color-mix(in srgb, var(--bg) 86%, transparent) 34%, transparent 70%);
   opacity: clamp(0, calc(var(--p, 0) * 2.4 - 0.35), 1);
 }
 .cap-zoom__text { position: relative; z-index: 1; align-self: center; opacity: clamp(0, calc(var(--p, 0) * 2.6 - 0.6), 1); translate: 0 calc((1 - min(1, var(--p, 0) * 2)) * 48px); }
@@ -193,3 +195,49 @@ html:has(.cap[data-theme="barroco"]) { background: #0e0b09; color-scheme: dark; 
 @media (hover: hover) and (pointer: fine) { .cap-door:hover .mm-media > img { scale: 1.15; } }
 @media (prefers-reduced-motion: reduce) { .cap-vignette { display: none; } }
 
+
+/* Salas claras: sombras más suaves que las del Barroco. */
+.cap:not([data-theme="barroco"]) :is(.cap-hero__art, .cap-latour__art, .cap-others__item, .cap-door) .mm-media,
+.cap:not([data-theme="barroco"]) .cap-door, .cap:not([data-theme="barroco"]) .cap-before__frame { box-shadow: var(--shadow-object); }
+.cap-before__frame--soft { filter: none; opacity: clamp(0.35, calc(1.4 - var(--p, 0) * 1.3), 1); }
+/* Nombres largos («Post-Impresionismo», «Abstracción y Bauhaus»): que quepan en su columna sin pisar la obra. */
+.cap-hero__title--long { font-size: clamp(3.2rem, 0.8rem + 6.4cqi, 8.4rem); line-height: 0.92; hyphens: manual; }
+
+/* El texto del zoom va en una cartela sólida del color de la sala: se lee sobre cualquier zona de la obra. */
+.cap-zoom__text { max-width: none; }
+.cap-zoom__card {
+  max-width: 40ch; padding: var(--space-6) var(--space-6) var(--space-5);
+  background: color-mix(in srgb, var(--bg) 94%, transparent); color: var(--ink);
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  box-shadow: var(--shadow-object);
+}
+.cap-zoom__card .mm-l { font-size: clamp(2rem, 1.4rem + 2.2cqi, 3.6rem); }
+.cap-zoom__card p { color: var(--ink); }
+.cap-zoom__img::after { display: none; }
+
+/* Lienzos de puntos (DotsCanvas): encima de la obra, en su mismo marco y con su misma escala. */
+.dots-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; pointer-events: none; transition: opacity 400ms var(--ease-museum); }
+.mm-media.dots-on > img { opacity: 0; animation: none; }
+.mm-media.dots-on > .dots-canvas { opacity: 1; transition: none; }
+.cap-zoom__img .mm-media > .dots-canvas { scale: calc(1 + var(--p, 0) * 1.5); transform-origin: var(--focus); transition: none; }
+
+/* Entrada del Barroco: el cuadro bajo tu vela (PaintingLight). */
+.relit-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; pointer-events: none; transition: opacity 900ms var(--ease-museum); }
+.mm-media.relit > .relit-canvas { opacity: 1; }
+.mm-media.relit > img { opacity: 0; transition: opacity 900ms var(--ease-museum); }
+
+/* Rayos de Caravaggio: entran desde la izquierda mientras lees «la luz viene de un solo lado». */
+.cap-rays { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; mix-blend-mode: screen; opacity: clamp(0, calc(var(--p, 0) * 3.2 - 0.6), 0.55); }
+.cap-rays polygon { fill: color-mix(in srgb, var(--highlight) 45%, transparent); filter: blur(2px); transform-origin: 0 0; scale: 1 clamp(0, calc(var(--p, 0) * 3 - 0.4), 1); }
+.cap-zoom__text { z-index: 2; }
+
+/* Van Gogh: naranja y azul se acercan hasta tocarse. */
+.cap-pair { margin: var(--space-4) 0 var(--space-5); display: grid; grid-template-columns: auto auto 1fr; align-items: center; gap: 0; }
+.cap-pair__a, .cap-pair__b { width: 56px; height: 56px; border-radius: 50%; transition: translate 1400ms var(--ease-museum) 200ms; }
+.cap-pair__a { background: #e0782a; translate: -14px 0; }
+.cap-pair__b { background: #2457a8; translate: 14px 0; margin-left: -14px; mix-blend-mode: multiply; }
+.js .cap-pair.is-in .cap-pair__a, .js .cap-pair.is-in .cap-pair__b { translate: 0 0; }
+.cap-pair figcaption { margin-left: var(--space-4); font: italic 400 17px/1.4 var(--font-display); color: var(--ink-muted); max-width: 30ch; }
+
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) { .cap-rays { display: none; } }
+@media (prefers-reduced-motion: reduce) { .cap-pair__a, .cap-pair__b { translate: 0 0; transition: none; } }

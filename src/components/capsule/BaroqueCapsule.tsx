@@ -3,12 +3,16 @@ import type { CSSProperties } from "react";
 import { href, type Locale } from "@/i18n/config";
 import { barroco as c } from "@/content/capsules/barroco";
 import { movementByTheme, movements } from "@/content/movements";
-import { getWork } from "@/lib/works";
+import { getWork, labPainting } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
 import { CandleLab } from "@/components/client/CandleLab";
 import { VisitMark } from "@/components/client/VisitMark";
+import { PaintingLight } from "@/components/client/PaintingLight";
+
+/** La vela que La Tour pintó, en coordenadas del cuadro: allí descansa la luz cuando no mueves el cursor. */
+const LA_TOUR_CANDLE: [number, number] = [0.6, 0.3];
 
 const v = (vars: Record<string, string | number>) => vars as CSSProperties;
 const Paras = ({ list, lang }: { list: Record<Locale, string>[]; lang: Locale }) => (
@@ -40,14 +44,21 @@ export function BaroqueCapsule({ lang }: { lang: Locale }) {
               <span aria-hidden="true">←</span> {c.hero.back[lang]}
             </Link>
             <p className="cap-hero__dates">{self.dates[lang]}</p>
-            <h1 className="mm-epoch-title cap-hero__title">{self.name[lang]}</h1>
+            <h1 className={`mm-epoch-title cap-hero__title${self.name[lang].length > 12 ? " cap-hero__title--long" : ""}`}>{self.name[lang]}</h1>
             <p className="cap-hero__line">{c.hero.line[lang]}</p>
             <p className="cap-hero__meta">
               {c.readingMinutes} {c.hero.reading[lang]} <span aria-hidden="true">/</span> {lang === "es" ? "Laboratorio" : "Lab"}: <em>{self.lab?.[lang]}</em>
             </p>
           </div>
           <div className="cap-hero__art">
-            <Artwork slug={c.hero.work} lang={lang} sizes="(min-width: 1024px) 45vw, 90vw" caption="credit" priority />
+            <Artwork
+              slug={c.hero.work}
+              lang={lang}
+              sizes="(min-width: 1024px) 45vw, 90vw"
+              caption="credit"
+              priority
+              overlay={<PaintingLight src={labPainting(c.hero.work, lang).src} rest={LA_TOUR_CANDLE} />}
+            />
           </div>
         </div>
       </header>
@@ -71,15 +82,23 @@ export function BaroqueCapsule({ lang }: { lang: Locale }) {
       {/* ── II · Caravaggio: el cuadro se acerca hasta quedarse con una cara ── */}
       <section className="cap-zoom" aria-labelledby="cap-carav" data-progress="pin" style={v({ "--focus": c.caravaggio.zoomFocus })}>
         <div className="cap-zoom__sticky">
+          {/* Rayos: la luz entra de un solo lado, como por una ventana alta a la izquierda. Se dibujan mientras lees. */}
+          <svg className="cap-rays" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <polygon points="-10,-10 6,-10 70,110 40,110" />
+            <polygon points="10,-10 20,-10 95,110 78,110" />
+            <polygon points="-10,10 -10,30 30,110 14,110" />
+          </svg>
           <div className="cap-zoom__img">
             <Artwork slug={c.caravaggio.work} lang={lang} sizes="100vw" ratio="auto" focus={c.caravaggio.zoomFocus} caption="none" />
           </div>
           <div className="mm-wrap cap-zoom__text">
+            <div className="cap-zoom__card">
             <Split as="h2" id="cap-carav" html={c.caravaggio.title[lang]} className="mm-epoch-title mm-l" />
             <Paras list={c.caravaggio.paragraphs} lang={lang} />
             <p className="mm-credit">
               Caravaggio, <i>{getWork(c.caravaggio.work).title[lang]}</i>, 1597 · The Met
             </p>
+            </div>
           </div>
         </div>
       </section>
@@ -95,7 +114,7 @@ export function BaroqueCapsule({ lang }: { lang: Locale }) {
             <div className="mm-lab__head">
               <h3 className="mm-lab__title">{c.lab.labTitle[lang]}</h3>
             </div>
-            <CandleLab label={c.lab.label[lang]} hint={c.lab.hint[lang]} reachLabel={c.lab.reach[lang]} />
+            <CandleLab label={c.lab.label[lang]} hint={c.lab.hint[lang]} reachLabel={c.lab.reach[lang]} painting={labPainting("heda-bodegon", lang)} />
           </div>
         </div>
       </section>

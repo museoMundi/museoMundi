@@ -145,7 +145,8 @@
       "es": "1884–86",
       "en": "1884–86"
     },
-    "focus": "68% 55%"
+    "focus": "68% 55%",
+    "large": true
   },
   {
     "slug": "monet-almiares",
@@ -563,5 +564,252 @@
       "en": "c. 1662"
     },
     "focus": "45% 40%"
+  },
+  {
+    "slug": "heda-bodegon",
+    "source": "met",
+    "id": 438376,
+    "large": true,
+    "title": {
+      "es": "Bodegón con ostras, una tazza de plata y cristalería",
+      "en": "Still Life with Oysters, a Silver Tazza, and Glassware"
+    },
+    "artist": {
+      "es": "Willem Claesz Heda",
+      "en": "Willem Claesz Heda"
+    },
+    "date": {
+      "es": "1635",
+      "en": "1635"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "cezanne-manzanas",
+    "source": "aic",
+    "id": 111436,
+    "title": {
+      "es": "La cesta de manzanas",
+      "en": "The Basket of Apples"
+    },
+    "artist": {
+      "es": "Paul Cézanne",
+      "en": "Paul Cézanne"
+    },
+    "date": {
+      "es": "c. 1893",
+      "en": "c. 1893"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "gauguin-mahana",
+    "source": "aic",
+    "id": 27943,
+    "title": {
+      "es": "Mahana no atua (El día del dios)",
+      "en": "Mahana no atua (Day of the God)"
+    },
+    "artist": {
+      "es": "Paul Gauguin",
+      "en": "Paul Gauguin"
+    },
+    "date": {
+      "es": "1894",
+      "en": "1894"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "monet-almiares-otono",
+    "source": "aic",
+    "id": 14624,
+    "title": {
+      "es": "Almiares (final del día, otoño)",
+      "en": "Stacks of Wheat (End of Day, Autumn)"
+    },
+    "artist": {
+      "es": "Claude Monet",
+      "en": "Claude Monet"
+    },
+    "date": {
+      "es": "1890–91",
+      "en": "1890–91"
+    },
+    "focus": "50% 55%"
+  },
+  {
+    "slug": "monet-almiar-nieve",
+    "source": "aic",
+    "id": 16560,
+    "title": {
+      "es": "Almiar (efecto de nieve, día nublado)",
+      "en": "Stack of Wheat (Snow Effect, Overcast Day)"
+    },
+    "artist": {
+      "es": "Claude Monet",
+      "en": "Claude Monet"
+    },
+    "date": {
+      "es": "1890–91",
+      "en": "1890–91"
+    },
+    "focus": "50% 55%"
+  },
+  {
+    "slug": "monet-almiares-atardecer",
+    "source": "aic",
+    "id": 81545,
+    "title": {
+      "es": "Almiares (atardecer, efecto de nieve)",
+      "en": "Stacks of Wheat (Sunset, Snow Effect)"
+    },
+    "artist": {
+      "es": "Claude Monet",
+      "en": "Claude Monet"
+    },
+    "date": {
+      "es": "1890–91",
+      "en": "1890–91"
+    },
+    "focus": "50% 55%"
+  },
+  {
+    "slug": "monet-tren",
+    "source": "aic",
+    "id": 16571,
+    "title": {
+      "es": "Llegada del tren de Normandía, estación Saint-Lazare",
+      "en": "Arrival of the Normandy Train, Gare Saint-Lazare"
+    },
+    "artist": {
+      "es": "Claude Monet",
+      "en": "Claude Monet"
+    },
+    "date": {
+      "es": "1877",
+      "en": "1877"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "caillebotte-lluvia",
+    "source": "aic",
+    "id": 20684,
+    "title": {
+      "es": "Calle de París, día de lluvia",
+      "en": "Paris Street; Rainy Day"
+    },
+    "artist": {
+      "es": "Gustave Caillebotte",
+      "en": "Gustave Caillebotte"
+    },
+    "date": {
+      "es": "1877",
+      "en": "1877"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "renoir-remeros",
+    "source": "aic",
+    "id": 81555,
+    "title": {
+      "es": "Almuerzo en el restaurante Fournaise (El almuerzo de los remeros)",
+      "en": "Lunch at the Restaurant Fournaise (The Rowers’ Lunch)"
+    },
+    "artist": {
+      "es": "Pierre-Auguste Renoir",
+      "en": "Pierre-Auguste Renoir"
+    },
+    "date": {
+      "es": "1875",
+      "en": "1875"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "morisot-tocador",
+    "source": "aic",
+    "id": 11723,
+    "title": {
+      "es": "Mujer en su tocador",
+      "en": "Woman at Her Toilette"
+    },
+    "artist": {
+      "es": "Berthe Morisot",
+      "en": "Berthe Morisot"
+    },
+    "date": {
+      "es": "1875–80",
+      "en": "1875–80"
+    },
+    "focus": "45% 40%"
+  },
+  {
+    "slug": "monet-nenufares",
+    "source": "aic",
+    "id": 16568,
+    "title": {
+      "es": "Nenúfares",
+      "en": "Water Lilies"
+    },
+    "artist": {
+      "es": "Claude Monet",
+      "en": "Claude Monet"
+    },
+    "date": {
+      "es": "1906",
+      "en": "1906"
+    },
+    "focus": "50% 50%",
+    "iiifWidth": 3000,
+    "large": true
+  },
+  {
+    "slug": "monet-impresion",
+    "source": "commons",
+    "id": "Monet - Impression, Sunrise.jpg",
+    "title": {
+      "es": "Impresión, sol naciente",
+      "en": "Impression, Sunrise"
+    },
+    "artist": {
+      "es": "Claude Monet",
+      "en": "Claude Monet"
+    },
+    "date": {
+      "es": "1872",
+      "en": "1872"
+    },
+    "focus": "50% 50%",
+    "large": true,
+    "museum": "Musée Marmottan Monet (foto: Wikimedia Commons)"
+  },
+  {
+    "slug": "ciudad-ideal",
+    "source": "commons",
+    "id": "The Ideal City of Urbino.jpg",
+    "title": {
+      "es": "La ciudad ideal",
+      "en": "The Ideal City"
+    },
+    "artist": {
+      "es": "Anónimo, Italia central",
+      "en": "Anonymous, central Italy"
+    },
+    "date": {
+      "es": "c. 1480",
+      "en": "c. 1480"
+    },
+    "museum": "Galleria Nazionale delle Marche, Urbino (foto: Wikimedia Commons)",
+    "focus": "50% 55%",
+    "large": true,
+    "trim": [
+      0.02,
+      0.06,
+      0.028,
+      0.055
+    ]
   }
 ]

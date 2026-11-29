@@ -4,17 +4,28 @@ import { Suspense, type ComponentType } from "react";
 import { hasLocale, href, locales, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { movementBySlug, movements } from "@/content/movements";
-import { Footer } from "@/components/Footer";
+import { Footer, type FooterMark } from "@/components/Footer";
 import { SiteHeader } from "@/components/client/SiteHeader";
 import { Motion } from "@/components/client/Motion";
 import { ScrollFX } from "@/components/client/ScrollFX";
 import { BaroqueCapsule } from "@/components/capsule/BaroqueCapsule";
 import { barroco } from "@/content/capsules/barroco";
+import { PostImpCapsule } from "@/components/capsule/PostImpCapsule";
+import { postimpresionismo } from "@/content/capsules/postimpresionismo";
+import { ImpressionismCapsule } from "@/components/capsule/ImpressionismCapsule";
+import { impresionismo } from "@/content/capsules/impresionismo";
+import { RenaissanceCapsule } from "@/components/capsule/RenaissanceCapsule";
+import { renacimiento } from "@/content/capsules/renacimiento";
 import "@/styles/capsule.css";
+import "@/styles/renacimiento.css";
+import "@/styles/impresionismo.css";
 
 /** Cápsulas escritas, por id de movimiento. Una sala abierta sin cápsula aún responde 404. */
-const capsules: Record<string, { Component: ComponentType<{ lang: Locale }>; line: Record<Locale, string> }> = {
-  barroco: { Component: BaroqueCapsule, line: barroco.hero.line },
+const capsules: Record<string, { Component: ComponentType<{ lang: Locale }>; line: Record<Locale, string>; footer: FooterMark }> = {
+  renacimiento: { Component: RenaissanceCapsule, line: renacimiento.hero.line, footer: { work: "ciudad-ideal", focus: "50% 62%" } },
+  barroco: { Component: BaroqueCapsule, line: barroco.hero.line, footer: { work: "caravaggio-musicos", focus: "50% 24%" } },
+  impresionismo: { Component: ImpressionismCapsule, line: impresionismo.hero.line, footer: { work: "caillebotte-lluvia", focus: "50% 45%" } },
+  postimpresionismo: { Component: PostImpCapsule, line: postimpresionismo.hero.line, footer: { work: "gauguin-mahana", focus: "50% 55%" } },
 };
 
 export function generateStaticParams() {
@@ -67,7 +78,7 @@ async function Room({ params }: { params: PageProps<"/[lang]/movements/[slug]">[
       <main id="contenido">
         <Component lang={lang} />
       </main>
-      <Footer lang={lang} mark={{ work: "caravaggio-musicos", focus: "50% 24%" }} />
+      <Footer lang={lang} mark={capsule.footer} />
       <Motion />
       <ScrollFX />
     </div>

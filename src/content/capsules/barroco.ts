@@ -54,8 +54,8 @@ export const barroco = {
   lab: {
     title: { es: "Ahora la luz la <em>mueves</em> tú.", en: "Now <em>you</em> move the light." },
     intro: {
-      es: "Mueve la vela por la mesa. Fíjate en tres cosas: la esfera muestra su volumen solo del lado iluminado, las sombras se alargan cuando la llama se aleja y, si bajas el alcance, el cuarto entero se vuelve barroco.",
-      en: "Move the candle across the table. Watch three things: the sphere shows its volume only on the lit side, shadows stretch as the flame moves away and, if you lower the reach, the whole room turns Baroque.",
+      es: "Mueve la vela sobre el bodegón que Willem Claesz Heda pintó en 1635. La plata brilla solo donde llega la llama, el vidrio se enciende y las ostras se hunden en la sombra. Si bajas el alcance, el cuadro entero se vuelve tenebrista.",
+      en: "Move the candle over the still life Willem Claesz Heda painted in 1635. The silver shines only where the flame reaches, the glass lights up and the oysters sink into shadow. Lower the reach and the whole painting turns tenebrist.",
     },
     labTitle: { es: "La vela", en: "The candle" },
     hint: {

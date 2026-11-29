@@ -1,0 +1,107 @@
+/* ═════════════════ Sala del Impresionismo ═════════════════ */
+html:has(.cap[data-theme="impresionismo"]) { background: #f6f4ef; }
+
+/* Entrada: cuatro almiares se funden uno en otro (16 s), con la luz de cada tela debajo. */
+.imp-hours { margin: 0; display: grid; gap: var(--space-4); }
+.imp-hours__media { box-shadow: var(--shadow-object); }
+.imp-hours__layer { position: absolute; inset: 0; animation: imp-hour 16s linear infinite both; animation-delay: calc(var(--i) * 4s - 1s); }
+.imp-hours__layer img { width: 100%; height: 100%; object-fit: cover; display: block; animation: imp-drift 16s linear infinite both; animation-delay: calc(var(--i) * 4s - 1s); }
+@keyframes imp-hour { 0% { opacity: 0; } 8% { opacity: 1; } 25% { opacity: 1; } 33% { opacity: 0; } 100% { opacity: 0; } }
+@keyframes imp-drift { from { scale: 1.06; } 33% { scale: 1; } to { scale: 1; } }
+.imp-hours__caption { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-2) var(--space-5); }
+.imp-hours__labels { display: grid; }
+.imp-hours__labels > span { grid-area: 1 / 1; font: italic 400 clamp(1.3rem, 1rem + 0.8cqi, 1.75rem)/1.2 var(--font-epoch); color: var(--accent-ink); animation: imp-hour 16s linear infinite both; animation-delay: calc(var(--i) * 4s - 1s); }
+.imp-hours .mm-credit { margin: 0; color: var(--ink-muted); }
+@container (min-width: 1024px) {
+  .imp-hours { grid-column: 8 / -1; }
+  .cap[data-theme="impresionismo"] .cap-hero__text { grid-column: 1 / span 7; }
+  .cap[data-theme="impresionismo"] .cap-hero__title--long { font-size: clamp(3.2rem, 0.6rem + 5.4cqi, 7.2rem); }
+}
+
+/* I · La Magdalena (Barroco) se apaga: la luz del taller. */
+.imp-before__frame { justify-self: center; width: min(100%, 420px); }
+
+/* II · La serie: las cuatro telas apiladas se cuelgan en fila. --k va de 0 (pila) a 1 (fila). */
+.cap section.imp-wall { position: relative; height: 300svh; padding: 0; --k: clamp(0, calc((var(--p, 0) - 0.1) / 0.5), 1); }
+.imp-wall__sticky { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; grid-template-rows: auto 1fr auto; padding-block: calc(72px + var(--space-6)) var(--space-7); }
+.imp-wall__head { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4) var(--grid-gutter); align-items: end; }
+.imp-wall__head .mm-l { margin: 0; }
+.imp-wall__head p { margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink-muted); max-width: 52ch; text-wrap: pretty; }
+@container (min-width: 1024px) {
+  .imp-wall__head { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .imp-wall__head > :first-child { grid-column: 1 / span 6; }
+  .imp-wall__head > :last-child { grid-column: 8 / -1; }
+}
+.imp-wall__stage { position: relative; list-style: none; margin: 0; padding: 0; container-type: size; }
+.imp-wall__item {
+  --fw: min(21.5cqi, 58cqh * var(--r));
+  position: absolute; left: 50%; top: 50%; width: var(--fw); margin: 0;
+  translate: calc(-50% + (var(--i) - 1.5) * (var(--fw) + 1.6cqi) * var(--k)) calc(-50% + (1 - var(--k)) * (var(--i) - 1.5) * 10px);
+  rotate: calc((var(--i) - 1.5) * 3deg * (1 - var(--k)));
+  scale: calc(1.55 - 0.55 * var(--k));
+  will-change: translate, scale;
+}
+.imp-wall__item .mm-media { box-shadow: var(--shadow-object); }
+.imp-wall__item .mm-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.imp-wall__label { position: absolute; top: calc(100% + var(--space-3)); left: 0; font: italic 400 clamp(1rem, 0.85rem + 0.4cqi, 1.3rem)/1.25 var(--font-epoch); color: var(--accent-ink); opacity: clamp(0, calc((var(--k) - 0.75) * 4), 1); }
+.imp-wall__foot { margin: 0 auto; font-size: 18px; line-height: 1.6; color: var(--ink-muted); max-width: 62ch; text-align: center; text-wrap: pretty; opacity: clamp(0, calc((var(--p, 0) - 0.62) * 5), 1); }
+
+/* III · El nombre: la bruma de Impresión, sol naciente se aclara mientras lees. */
+.imp-name { background: var(--surface); }
+.imp-name__art { margin: 0; }
+.imp-name__art .mm-media { box-shadow: var(--shadow-object); }
+.imp-name__art .mm-media img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  filter: blur(calc((1 - var(--p, 1)) * 9px)) saturate(calc(0.6 + var(--p, 1) * 0.4));
+  scale: calc(1.08 - var(--p, 1) * 0.08);
+}
+
+/* IV · La vida moderna: la fila de cuadros pasa de lado con el scroll. */
+.cap section.imp-modern { position: relative; height: calc(100svh + var(--overflow, 0px)); padding: 0; }
+.imp-modern__sticky { position: sticky; top: 0; height: 100svh; min-height: 620px; overflow: hidden; display: grid; align-items: center; padding-top: 72px; }
+.imp-modern__track { overflow: hidden; }
+.imp-modern__row { display: flex; align-items: center; gap: clamp(2.5rem, 1rem + 5cqi, 7rem); width: max-content; padding-inline: var(--page-margin); translate: calc(var(--p, 0) * -1 * var(--overflow, 0px)) 0; will-change: translate; }
+.imp-modern__intro { width: min(34ch, 80vw); flex: none; }
+.imp-modern__intro p { font-size: 19px; line-height: 1.6; color: var(--ink-muted); }
+.imp-modern__item { --h: min(54svh, 560px); flex: none; width: calc(var(--h) * var(--r)); margin: 0; display: grid; gap: var(--space-4); }
+.imp-modern__item:nth-child(odd) { margin-top: var(--space-9); }
+.imp-modern__item .mm-media { box-shadow: var(--shadow-object); }
+.imp-modern__item .mm-media > img { scale: 1.08; translate: calc((var(--p, 0.5) - 0.5) * -60px) 0; }
+.imp-modern__item > p { margin: 0; max-width: 46ch; font-size: 17px; line-height: 1.6; color: var(--ink-muted); text-wrap: pretty; }
+
+/* V · La lupa: dentro del círculo, la tela grande (2800 px) aumentada. */
+.mg-stage { cursor: crosshair; container-type: inline-size; }
+.mg-stage:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.mg-stage__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.mg-lens {
+  --d: clamp(130px, 34cqi, 260px);
+  position: absolute; left: calc(var(--mx, 0.6) * 100%); top: calc(var(--my, 0.4) * 100%);
+  width: var(--d); height: var(--d); translate: -50% -50%;
+  border-radius: 50%; pointer-events: none;
+  background-image: var(--large); background-repeat: no-repeat; background-color: var(--media);
+  background-size: calc(var(--zoom) * 100cqi) auto;
+  /* El punto bajo el centro de la lupa queda en el centro del círculo. */
+  background-position: calc(var(--d) / 2 - var(--mx, 0.6) * var(--zoom) * 100cqi) calc(var(--d) / 2 - var(--my, 0.4) * var(--zoom) * 100cqi / var(--r, 1.0413));
+  box-shadow: 0 0 0 3px var(--paper), 0 0 0 4px #1e234055, 0 24px 50px -12px #1e234099;
+}
+.mm-lab .mm-range output { font: 500 14px/1 var(--font-sans); color: var(--ink-muted); min-width: 3ch; }
+
+/* Pantallas pequeñas y movimiento reducido: sin anclar. */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .cap section.imp-wall, .cap section.imp-modern { height: auto; padding-block: var(--space-9); }
+  .imp-wall__sticky, .imp-modern__sticky { position: static; height: auto; min-height: 0; padding: 0; overflow: visible; display: grid; gap: var(--space-7); }
+  .imp-wall__stage { container-type: normal; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-8) var(--grid-gutter); padding-inline: var(--page-margin); }
+  .imp-wall__item { position: relative; left: auto; top: auto; width: auto; translate: none; rotate: none; scale: 1; display: grid; gap: var(--space-3); }
+  .imp-wall__label { position: static; opacity: 1; }
+  .imp-wall__foot { opacity: 1; text-align: left; }
+  .imp-modern__track { overflow-x: auto; scroll-snap-type: x mandatory; }
+  .imp-modern__row { translate: none; padding-bottom: var(--space-4); }
+  .imp-modern__item { --h: min(48svh, 420px); width: min(calc(var(--h) * var(--r)), 82vw); scroll-snap-align: center; }
+  .imp-modern__item:nth-child(odd) { margin-top: 0; }
+  .imp-modern__item .mm-media > img { scale: 1; translate: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .imp-hours__layer, .imp-hours__layer img, .imp-hours__labels > span { animation: none; }
+  .imp-hours__layer:not(:first-child), .imp-hours__labels > span:not(:first-child) { opacity: 0; }
+  .imp-name__art .mm-media img { filter: none; scale: 1; }
+}

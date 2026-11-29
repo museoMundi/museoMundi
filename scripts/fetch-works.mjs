@@ -45,7 +45,8 @@ async function resolveWork(w) {
     if (!a.is_public_domain) throw new Error(`${w.slug}: no es de dominio público según el AIC`);
     if (!a.image_id) throw new Error(`${w.slug}: el AIC no ofrece imagen`);
     return {
-      imageUrl: `https://www.artic.edu/iiif/2/${a.image_id}/full/1686,/0/default.jpg`,
+      // 1686 px por defecto; una obra puede pedir más (iiifWidth) cuando hace falta verla de cerca (la lupa).
+      imageUrl: `https://www.artic.edu/iiif/2/${a.image_id}/full/${w.iiifWidth ?? 1686},/0/default.jpg`,
       artist: a.artist_title || null,
       date: a.date_display,
       medium: a.medium_display,
@@ -84,7 +85,14 @@ async function download(w) {
   const meta = await resolveWork(w);
   console.log(`↓ ${w.slug} — ${meta.artist ?? "anónimo"}, ${meta.date} · ${meta.museum}`);
   const original = Buffer.from(await (await get(meta.imageUrl)).arrayBuffer());
-  const img = sharp(original, { limitInputPixels: false }).rotate();
+  let img = sharp(original, { limitInputPixels: false }).rotate();
+  // trim: [izquierda, arriba, derecha, abajo] en fracciones, para quitar el marco o el fondo de una foto.
+  if (w.trim) {
+    const m = await img.metadata();
+    const [l, t, r, b] = w.trim;
+    const region = { left: Math.round(m.width * l), top: Math.round(m.height * t), width: Math.round(m.width * (1 - l - r)), height: Math.round(m.height * (1 - t - b)) };
+    img = sharp(await img.extract(region).toBuffer(), { limitInputPixels: false });
+  }
   const { width, height } = await img.metadata();
   const { dominant } = await img.clone().resize(64).stats();
 
@@ -122,7 +130,7 @@ async function main() {
       title: w.title,
       artist: w.artist ?? { es: raw.artist, en: raw.artist },
       date: w.date ?? { es: raw.date, en: raw.date },
-      museum: raw.museum,
+      museum: w.museum ?? raw.museum,
       ...(raw.photographer ? { photographer: raw.photographer } : {}),
       url: raw.url,
       license: raw.license,
