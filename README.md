@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Museo Mundi
 
-## Getting Started
+**museomundi.com** · Un museo digital, gratuito y de código abierto, para recorrer la historia del arte. En español y en inglés.
 
-First, run the development server:
+*A free, open-source digital museum for walking through art history. In Spanish and English.*
+
+Cada movimiento es una sala: obras reales de dominio público, textos breves, animaciones con el scroll que desarrollan lo que cuenta el texto y un laboratorio interactivo. La primera ruta tiene cinco salas abiertas:
+
+| Sala | Laboratorio |
+| --- | --- |
+| Renacimiento | Líneas de fuga: construye una habitación en perspectiva |
+| Barroco | La vela: ilumina un bodegón con WebGL2 |
+| Impresionismo | La lupa: las pinceladas de los *Nenúfares* de Monet |
+| Post-Impresionismo | Los puntos: tu ojo mezcla los colores de Seurat |
+| Abstracción y Bauhaus | La retícula: compón como Mondrian |
+
+## Stack
+
+- [Next.js 16](https://nextjs.org) (App Router, `cacheComponents`), React 19, TypeScript
+- Tailwind CSS 4 + tokens propios por época (paleta, tipografía, textura)
+- [Lenis](https://lenis.darkroom.engineering/) para el scroll suave
+- WebGL2 sin librerías para los laboratorios de luz y de puntos
+- pnpm
+
+## Desarrollo
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
+pnpm dev        # http://localhost:3000
+pnpm lint
+pnpm build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Las rutas en español se reescriben a las carpetas en inglés en `src/proxy.ts` (`/es/movimientos` → `/es/movements`).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Obras
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Todas las imágenes son de dominio público o CC0. La lista está en `content/works.source.json`; el script
 
-## Learn More
+```bash
+pnpm works            # descarga solo lo que falta
+pnpm works --force    # vuelve a descargar todo
+```
 
-To learn more about Next.js, take a look at the following resources:
+comprueba la licencia en la API de cada fuente (The Met, Art Institute of Chicago, Wikimedia Commons), genera versiones `webp` en `public/works/` y escribe los metadatos en `src/content/works.json`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Estructura
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/app/[lang]/            páginas (portada, movimientos, salas)
+src/content/               movimientos, cápsulas de cada sala, obras
+src/components/capsule/    una sala por movimiento
+src/components/client/     motor de movimiento, laboratorios, WebGL
+src/styles/                tokens, componentes y estilos de cada sala
+scripts/fetch-works.mjs    descarga y verificación de obras
+```
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Para añadir una sala: escribe su cápsula en `src/content/capsules/`, su componente en `src/components/capsule/` y regístrala en `src/app/[lang]/movements/[slug]/page.tsx`.
