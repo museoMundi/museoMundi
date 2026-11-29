@@ -16,7 +16,10 @@ import { ImpressionismCapsule } from "@/components/capsule/ImpressionismCapsule"
 import { impresionismo } from "@/content/capsules/impresionismo";
 import { RenaissanceCapsule } from "@/components/capsule/RenaissanceCapsule";
 import { renacimiento } from "@/content/capsules/renacimiento";
+import { BauhausCapsule } from "@/components/capsule/BauhausCapsule";
+import { bauhaus } from "@/content/capsules/bauhaus";
 import "@/styles/capsule.css";
+import "@/styles/bauhaus.css";
 import "@/styles/renacimiento.css";
 import "@/styles/impresionismo.css";
 
@@ -26,6 +29,7 @@ const capsules: Record<string, { Component: ComponentType<{ lang: Locale }>; lin
   barroco: { Component: BaroqueCapsule, line: barroco.hero.line, footer: { work: "caravaggio-musicos", focus: "50% 24%" } },
   impresionismo: { Component: ImpressionismCapsule, line: impresionismo.hero.line, footer: { work: "caillebotte-lluvia", focus: "50% 45%" } },
   postimpresionismo: { Component: PostImpCapsule, line: postimpresionismo.hero.line, footer: { work: "gauguin-mahana", focus: "50% 55%" } },
+  bauhaus: { Component: BauhausCapsule, line: bauhaus.hero.line, footer: { work: "kandinsky-verde", focus: "50% 45%" } },
 };
 
 export function generateStaticParams() {

@@ -811,5 +811,111 @@
       0.028,
       0.055
     ]
+  },
+  {
+    "slug": "kandinsky-murnau",
+    "source": "aic",
+    "id": 129849,
+    "title": {
+      "es": "Casas en Murnau",
+      "en": "Houses at Murnau"
+    },
+    "artist": {
+      "es": "Vasili Kandinsky",
+      "en": "Vasily Kandinsky"
+    },
+    "date": {
+      "es": "1909",
+      "en": "1909"
+    }
+  },
+  {
+    "slug": "kandinsky-verde",
+    "source": "aic",
+    "id": 8987,
+    "title": {
+      "es": "Pintura con centro verde",
+      "en": "Painting with Green Center"
+    },
+    "artist": {
+      "es": "Vasili Kandinsky",
+      "en": "Vasily Kandinsky"
+    },
+    "date": {
+      "es": "1913",
+      "en": "1913"
+    }
+  },
+  {
+    "slug": "mondrian-granja",
+    "source": "aic",
+    "id": 144467,
+    "title": {
+      "es": "Granja cerca de Duivendrecht",
+      "en": "Farm near Duivendrecht"
+    },
+    "artist": {
+      "es": "Piet Mondrian",
+      "en": "Piet Mondrian"
+    },
+    "date": {
+      "es": "c. 1916",
+      "en": "c. 1916"
+    }
+  },
+  {
+    "slug": "mondrian-gris-rojo",
+    "source": "aic",
+    "id": 65821,
+    "title": {
+      "es": "Composición (n.º 1) gris-rojo",
+      "en": "Composition (No. 1) Gray-Red"
+    },
+    "artist": {
+      "es": "Piet Mondrian",
+      "en": "Piet Mondrian"
+    },
+    "date": {
+      "es": "1935",
+      "en": "1935"
+    }
+  },
+  {
+    "slug": "bauhaus-maestros",
+    "source": "commons",
+    "id": "Anonymous photograph of Bauhaus masters on the roof of the studio building, Bauhaus Dessau.jpg",
+    "title": {
+      "es": "Maestros de la Bauhaus en la azotea del edificio de talleres, Dessau",
+      "en": "Bauhaus masters on the roof of the studio building, Dessau"
+    },
+    "artist": {
+      "es": "Fotógrafo anónimo",
+      "en": "Anonymous photographer"
+    },
+    "date": {
+      "es": "1926",
+      "en": "1926"
+    },
+    "museum": "Wikimedia Commons",
+    "focus": "50% 40%"
+  },
+  {
+    "slug": "bauhaus-dessau",
+    "source": "commons",
+    "id": "Bauhaus-Dessau Werkstätten.jpg",
+    "title": {
+      "es": "El muro de vidrio del edificio de talleres de la Bauhaus, Dessau (1925–26)",
+      "en": "The glass curtain wall of the Bauhaus workshop wing, Dessau (1925–26)"
+    },
+    "artist": {
+      "es": "Walter Gropius (arquitecto); foto: Cethegus, 2005",
+      "en": "Walter Gropius (architect); photo: Cethegus, 2005"
+    },
+    "date": {
+      "es": "1925–26",
+      "en": "1925–26"
+    },
+    "museum": "Wikimedia Commons",
+    "focus": "50% 50%"
   }
 ]

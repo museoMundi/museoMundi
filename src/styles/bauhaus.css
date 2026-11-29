@@ -1,0 +1,106 @@
+/* ═════════════════ Sala de Abstracción y Bauhaus ═════════════════ */
+html:has(.cap[data-theme="bauhaus"]) { background: #f6f4ee; }
+
+/* Entrada: triángulo amarillo, cuadrado rojo y círculo azul entran alrededor de la obra. */
+.bh-hero__art { position: relative; }
+.bh-hero__art::before { display: none; }
+.bh-hero__art .mm-media > img { animation: none; }
+.bh-shapes { position: absolute; inset: -9% -9% auto auto; width: 118%; height: auto; aspect-ratio: 1; left: -9%; top: -9%; pointer-events: none; overflow: visible; z-index: 0; }
+.bh-hero__art .mm-artwork-fig { position: relative; z-index: 1; }
+.bh-shape { transform-box: fill-box; transform-origin: center; animation: bh-in 900ms cubic-bezier(0.23, 1, 0.32, 1) both; }
+.bh-shape--t { fill: #f2c00f; animation-delay: 300ms; }
+.bh-shape--s { fill: #d0281b; animation-delay: 450ms; }
+.bh-shape--c { fill: #1c4fa0; animation-delay: 600ms; }
+@keyframes bh-in { from { opacity: 0; scale: 0.6; rotate: -30deg; } }
+
+/* I · Murnau se disuelve en la Improvisación mientras lees. */
+.bh-dissolve { margin: 0; display: grid; gap: var(--space-3); }
+.bh-dissolve .mm-media { box-shadow: var(--shadow-object); }
+.bh-dissolve .mm-media > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.bh-dissolve { --k: clamp(0, calc((var(--p, 0) - 0.25) / 0.6), 1); }
+.bh-dissolve__from { opacity: calc(1 - var(--k)); filter: blur(calc(var(--k) * 6px)); scale: calc(1 + var(--k) * 0.06); }
+.bh-dissolve__to { scale: calc(1.06 - var(--k) * 0.06); }
+.bh-dissolve__caps { display: grid; }
+.bh-dissolve__cap { grid-area: 1 / 1; margin: 0; color: var(--ink-muted); }
+.bh-dissolve__cap--from { opacity: clamp(0, calc(1 - (var(--k) - 0.4) * 5), 1); }
+.bh-dissolve__cap--to { opacity: clamp(0, calc((var(--k) - 0.6) * 5), 1); }
+
+/* II · Mondrian: tres telas que se relevan con el scroll; el paso activo se enciende. */
+.cap section.bh-mondrian { position: relative; height: 320svh; padding: 0; }
+.bh-mondrian__sticky { position: sticky; top: 0; height: 100svh; display: grid; align-items: center; padding-top: 72px; overflow: hidden; }
+.bh-mondrian__grid { display: grid; gap: var(--space-7) var(--grid-gutter); align-items: center; }
+@container (min-width: 1024px) {
+  .bh-mondrian__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .bh-mondrian__art { grid-column: 1 / span 6; }
+  .bh-mondrian__text { grid-column: 8 / -1; }
+}
+.bh-mondrian__art { display: grid; place-items: center; }
+.bh-mondrian__frame { grid-area: 1 / 1; margin: 0; width: min(100%, calc((100svh - 72px - 9rem) * var(--fr, 1))); opacity: 0; translate: 0 24px; transition: opacity 700ms var(--ease-museum), translate 900ms var(--ease-museum); }
+.bh-mondrian__frame .mm-media { box-shadow: var(--shadow-object); }
+.bh-mondrian__frame .mm-media > img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bh-mondrian__frame:nth-child(1) { --fr: 1.26; }
+.bh-mondrian[data-step="0"] .bh-mondrian__frame:nth-child(1),
+.bh-mondrian[data-step="1"] .bh-mondrian__frame:nth-child(2),
+.bh-mondrian[data-step="2"] .bh-mondrian__frame:nth-child(3) { opacity: 1; translate: 0 0; }
+.bh-mondrian:not([data-step]) .bh-mondrian__frame:nth-child(1) { opacity: 1; translate: 0 0; }
+.bh-mondrian__text .mm-l { margin-bottom: var(--space-3); }
+.bh-mondrian__intro { margin: 0 0 var(--space-6); font-size: 18px; line-height: 1.6; color: var(--ink-muted); max-width: 40ch; text-wrap: pretty; }
+.bh-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4); }
+.bh-steps li { padding-top: var(--space-3); border-top: 2px solid var(--border); opacity: 0.32; transition: opacity var(--duration-slow) var(--ease-museum), border-color var(--duration-slow); }
+.bh-steps h3 { margin: 0 0 var(--space-1); font: 500 clamp(1.3rem, 1.05rem + 0.7cqi, 1.75rem)/1.15 var(--font-epoch); letter-spacing: -0.02em; }
+.bh-steps p { margin: 0; font-size: 17px; line-height: 1.55; color: var(--ink-muted); max-width: 42ch; text-wrap: pretty; }
+.bh-mondrian[data-step="0"] .bh-steps li:nth-child(1), .bh-mondrian[data-step="1"] .bh-steps li:nth-child(2), .bh-mondrian[data-step="2"] .bh-steps li:nth-child(3) { opacity: 1; border-top-color: var(--accent-edge); }
+.bh-mondrian:not([data-step]) .bh-steps li:nth-child(1) { opacity: 1; }
+
+/* III · La retícula. */
+.mm-lab__stage.gl-stage { aspect-ratio: auto; overflow: visible; background: var(--surface-raised); padding: var(--space-5) var(--space-5) var(--space-3); display: grid; place-items: center; }
+.gl-stage svg { display: block; width: min(100%, 56svh); aspect-ratio: 1; height: auto; }
+.gl-cell { cursor: crosshair; transition: fill 160ms ease-out; outline: none; }
+.gl-cell:not([data-tool="split"]) { cursor: pointer; }
+.gl-cell:focus-visible { stroke: #f2c00f; }
+.gl-balance { padding: var(--space-3) var(--space-5) 0; border-top: 1px solid var(--border); }
+.gl-balance svg { display: block; width: 180px; margin-inline: auto; }
+.gl-beam { transition: transform 600ms cubic-bezier(0.23, 1, 0.32, 1); }
+.gl-controls { flex-wrap: wrap; }
+.gl-tools { display: inline-flex; flex-wrap: wrap; border: 2px solid #111; }
+.gl-tool { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 12px; font: 600 14px/1 var(--font-sans); color: #111; transition: background-color 120ms ease-out, color 120ms ease-out; }
+.gl-tool + .gl-tool { border-left: 2px solid #111; }
+.gl-tool:not(.gl-tool--split)::before { content: ""; width: 12px; height: 12px; border: 1.5px solid #111; background: var(--sw); }
+.gl-tool--red { --sw: #d0281b; } .gl-tool--yellow { --sw: #f2c00f; } .gl-tool--blue { --sw: #1c4fa0; } .gl-tool--white { --sw: #f7f5ef; } .gl-tool--black { --sw: #111; }
+.gl-tool[aria-checked="true"] { background: #111; color: #fff; }
+.gl-tool[aria-checked="true"]::before { border-color: #fff; }
+.gl-tool:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.gl-reset { min-height: 40px; }
+
+/* IV · El cuestionario: las formas se rellenan una a una mientras lees. */
+.bh-quiz { margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-5); align-items: end; }
+.bh-quiz__item { display: grid; gap: var(--space-3); justify-items: center; --f: clamp(0, calc((var(--p, 0) - 0.12 - var(--i) * 0.16) / 0.14), 1); }
+.bh-quiz__item svg { width: 100%; height: auto; overflow: visible; }
+.bh-quiz__item :is(polygon, rect, circle) { stroke: #111; stroke-width: 3; fill-opacity: var(--f); transform-box: fill-box; transform-origin: center; rotate: calc((1 - var(--f)) * -12deg); }
+.bh-quiz__item:nth-child(1) polygon { fill: #f2c00f; }
+.bh-quiz__item:nth-child(2) rect { fill: #d0281b; }
+.bh-quiz__item:nth-child(3) circle { fill: #1c4fa0; }
+.bh-quiz__item span { font: 600 15px/1.2 var(--font-sans); color: var(--ink-muted); }
+
+/* V · Dessau: dos fotos altas, escalonadas. */
+.bh-dessau__photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--grid-gutter); align-items: start; }
+.bh-dessau__photos > :nth-child(2) { margin-top: var(--space-9); }
+.bh-dessau__photos .mm-media { box-shadow: var(--shadow-object); }
+.bh-dessau__photos .mm-media > img { filter: grayscale(1) contrast(1.05); }
+
+/* Pantallas pequeñas y movimiento reducido: sin anclar. */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .cap section.bh-mondrian { height: auto; padding-block: var(--space-9); }
+  .bh-mondrian__sticky { position: static; height: auto; padding-top: 0; overflow: visible; }
+  .bh-mondrian__art { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); align-items: end; }
+  .bh-mondrian__frame { grid-area: auto; width: auto; opacity: 1; translate: none; }
+  .bh-mondrian__frame .mm-credit { display: none; }
+  .bh-steps li { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bh-shape { animation: none; }
+  .bh-dissolve__from, .bh-dissolve__cap--from { opacity: 0; filter: none; scale: 1; }
+  .bh-dissolve__to { scale: 1; }
+  .bh-dissolve__cap--to { opacity: 1; }
+  .bh-quiz__item { --f: 1; }
+}

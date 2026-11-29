@@ -2976,5 +2976,359 @@
         }
       ]
     }
+  },
+  "kandinsky-murnau": {
+    "slug": "kandinsky-murnau",
+    "title": {
+      "es": "Casas en Murnau",
+      "en": "Houses at Murnau"
+    },
+    "artist": {
+      "es": "Vasili Kandinsky",
+      "en": "Vasily Kandinsky"
+    },
+    "date": {
+      "es": "1909",
+      "en": "1909"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/129849",
+    "license": "CC0",
+    "color": "#283838",
+    "ratio": 1.2969,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/kandinsky-murnau-640.webp",
+        "width": 640,
+        "height": 493
+      },
+      {
+        "src": "/works/kandinsky-murnau-843.webp",
+        "width": 843,
+        "height": 650
+      }
+    ],
+    "raw": {
+      "artist": "Vasily Kandinsky",
+      "date": "1909",
+      "medium": "Oil on cardboard",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/129849",
+      "license": "CC0",
+      "color": "#283838",
+      "ratio": 1.2969,
+      "sizes": [
+        {
+          "src": "/works/kandinsky-murnau-640.webp",
+          "width": 640,
+          "height": 493
+        },
+        {
+          "src": "/works/kandinsky-murnau-843.webp",
+          "width": 843,
+          "height": 650
+        }
+      ]
+    }
+  },
+  "kandinsky-verde": {
+    "slug": "kandinsky-verde",
+    "title": {
+      "es": "Pintura con centro verde",
+      "en": "Painting with Green Center"
+    },
+    "artist": {
+      "es": "Vasili Kandinsky",
+      "en": "Vasily Kandinsky"
+    },
+    "date": {
+      "es": "1913",
+      "en": "1913"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/8987",
+    "license": "CC0",
+    "color": "#b8b8a8",
+    "ratio": 1.0739,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/kandinsky-verde-640.webp",
+        "width": 640,
+        "height": 596
+      },
+      {
+        "src": "/works/kandinsky-verde-1280.webp",
+        "width": 1280,
+        "height": 1192
+      },
+      {
+        "src": "/works/kandinsky-verde-1686.webp",
+        "width": 1686,
+        "height": 1570
+      }
+    ],
+    "raw": {
+      "artist": "Vasily Kandinsky",
+      "date": "1913",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/8987",
+      "license": "CC0",
+      "color": "#b8b8a8",
+      "ratio": 1.0739,
+      "sizes": [
+        {
+          "src": "/works/kandinsky-verde-640.webp",
+          "width": 640,
+          "height": 596
+        },
+        {
+          "src": "/works/kandinsky-verde-1280.webp",
+          "width": 1280,
+          "height": 1192
+        },
+        {
+          "src": "/works/kandinsky-verde-1686.webp",
+          "width": 1686,
+          "height": 1570
+        }
+      ]
+    }
+  },
+  "mondrian-granja": {
+    "slug": "mondrian-granja",
+    "title": {
+      "es": "Granja cerca de Duivendrecht",
+      "en": "Farm near Duivendrecht"
+    },
+    "artist": {
+      "es": "Piet Mondrian",
+      "en": "Piet Mondrian"
+    },
+    "date": {
+      "es": "c. 1916",
+      "en": "c. 1916"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/144467",
+    "license": "CC0",
+    "color": "#b89888",
+    "ratio": 1.2601,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/mondrian-granja-640.webp",
+        "width": 640,
+        "height": 508
+      },
+      {
+        "src": "/works/mondrian-granja-843.webp",
+        "width": 843,
+        "height": 669
+      }
+    ],
+    "raw": {
+      "artist": "Piet Mondrian",
+      "date": "c. 1916",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/144467",
+      "license": "CC0",
+      "color": "#b89888",
+      "ratio": 1.2601,
+      "sizes": [
+        {
+          "src": "/works/mondrian-granja-640.webp",
+          "width": 640,
+          "height": 508
+        },
+        {
+          "src": "/works/mondrian-granja-843.webp",
+          "width": 843,
+          "height": 669
+        }
+      ]
+    }
+  },
+  "mondrian-gris-rojo": {
+    "slug": "mondrian-gris-rojo",
+    "title": {
+      "es": "Composición (n.º 1) gris-rojo",
+      "en": "Composition (No. 1) Gray-Red"
+    },
+    "artist": {
+      "es": "Piet Mondrian",
+      "en": "Piet Mondrian"
+    },
+    "date": {
+      "es": "1935",
+      "en": "1935"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/65821",
+    "license": "CC0",
+    "color": "#e8e8e8",
+    "ratio": 0.9695,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/mondrian-gris-rojo-640.webp",
+        "width": 640,
+        "height": 660
+      },
+      {
+        "src": "/works/mondrian-gris-rojo-1280.webp",
+        "width": 1280,
+        "height": 1320
+      },
+      {
+        "src": "/works/mondrian-gris-rojo-1686.webp",
+        "width": 1686,
+        "height": 1739
+      }
+    ],
+    "raw": {
+      "artist": "Piet Mondrian",
+      "date": "1935",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/65821",
+      "license": "CC0",
+      "color": "#e8e8e8",
+      "ratio": 0.9695,
+      "sizes": [
+        {
+          "src": "/works/mondrian-gris-rojo-640.webp",
+          "width": 640,
+          "height": 660
+        },
+        {
+          "src": "/works/mondrian-gris-rojo-1280.webp",
+          "width": 1280,
+          "height": 1320
+        },
+        {
+          "src": "/works/mondrian-gris-rojo-1686.webp",
+          "width": 1686,
+          "height": 1739
+        }
+      ]
+    }
+  },
+  "bauhaus-maestros": {
+    "slug": "bauhaus-maestros",
+    "title": {
+      "es": "Maestros de la Bauhaus en la azotea del edificio de talleres, Dessau",
+      "en": "Bauhaus masters on the roof of the studio building, Dessau"
+    },
+    "artist": {
+      "es": "Fotógrafo anónimo",
+      "en": "Anonymous photographer"
+    },
+    "date": {
+      "es": "1926",
+      "en": "1926"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "AnonymousUnknown author",
+    "url": "https://commons.wikimedia.org/wiki/File:Anonymous_photograph_of_Bauhaus_masters_on_the_roof_of_the_studio_building,_Bauhaus_Dessau.jpg",
+    "license": "Dominio público",
+    "color": "#f8f8f8",
+    "ratio": 0.556,
+    "focus": "50% 40%",
+    "sizes": [
+      {
+        "src": "/works/bauhaus-maestros-640.webp",
+        "width": 640,
+        "height": 1151
+      },
+      {
+        "src": "/works/bauhaus-maestros-1172.webp",
+        "width": 1172,
+        "height": 2108
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Anonymous_photograph_of_Bauhaus_masters_on_the_roof_of_the_studio_building,_Bauhaus_Dessau.jpg",
+      "license": "Dominio público",
+      "photographer": "AnonymousUnknown author",
+      "color": "#f8f8f8",
+      "ratio": 0.556,
+      "sizes": [
+        {
+          "src": "/works/bauhaus-maestros-640.webp",
+          "width": 640,
+          "height": 1151
+        },
+        {
+          "src": "/works/bauhaus-maestros-1172.webp",
+          "width": 1172,
+          "height": 2108
+        }
+      ]
+    }
+  },
+  "bauhaus-dessau": {
+    "slug": "bauhaus-dessau",
+    "title": {
+      "es": "El muro de vidrio del edificio de talleres de la Bauhaus, Dessau (1925–26)",
+      "en": "The glass curtain wall of the Bauhaus workshop wing, Dessau (1925–26)"
+    },
+    "artist": {
+      "es": "Walter Gropius (arquitecto); foto: Cethegus, 2005",
+      "en": "Walter Gropius (architect); photo: Cethegus, 2005"
+    },
+    "date": {
+      "es": "1925–26",
+      "en": "1925–26"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Cethegus",
+    "url": "https://commons.wikimedia.org/wiki/File:Bauhaus-Dessau_Werkst%C3%A4tten.jpg",
+    "license": "Dominio público",
+    "color": "#f8f8f8",
+    "ratio": 0.6039,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/bauhaus-dessau-640.webp",
+        "width": 640,
+        "height": 1060
+      },
+      {
+        "src": "/works/bauhaus-dessau-924.webp",
+        "width": 924,
+        "height": 1530
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Bauhaus-Dessau_Werkst%C3%A4tten.jpg",
+      "license": "Dominio público",
+      "photographer": "Cethegus",
+      "color": "#f8f8f8",
+      "ratio": 0.6039,
+      "sizes": [
+        {
+          "src": "/works/bauhaus-dessau-640.webp",
+          "width": 640,
+          "height": 1060
+        },
+        {
+          "src": "/works/bauhaus-dessau-924.webp",
+          "width": 924,
+          "height": 1530
+        }
+      ]
+    }
   }
 }
