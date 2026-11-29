@@ -1,28 +1,68 @@
 # Museo Mundi
 
-**museomundi.com** · Un museo digital, gratuito y de código abierto, para recorrer la historia del arte. En español y en inglés.
+**A free, open-source digital museum of art history — in English and Spanish.**
+[museomundi.com](https://museomundi.com)
 
-*A free, open-source digital museum for walking through art history. In Spanish and English.*
+## What we are
 
-Cada movimiento es una sala: obras reales de dominio público, textos breves, animaciones con el scroll que desarrollan lo que cuenta el texto y un laboratorio interactivo. La primera ruta tiene cinco salas abiertas:
+Museo Mundi is a museum you can walk through from your browser. Each art movement is a **room**: real public-domain artworks, short texts anyone can follow, scroll animations that show what the text is explaining, and a small hands-on **lab** where you try the idea yourself.
 
-| Sala | Laboratorio |
+There are no accounts, no ads and no paywall. Your visits are stamped on a museum ticket that stays in your own browser.
+
+The first route has five rooms open:
+
+| Room | Lab |
 | --- | --- |
-| Renacimiento | Líneas de fuga: construye una habitación en perspectiva |
-| Barroco | La vela: ilumina un bodegón con WebGL2 |
-| Impresionismo | La lupa: las pinceladas de los *Nenúfares* de Monet |
-| Post-Impresionismo | Los puntos: tu ojo mezcla los colores de Seurat |
-| Abstracción y Bauhaus | La retícula: compón como Mondrian |
+| Renaissance | **Vanishing lines** — build a room in one-point perspective |
+| Baroque | **The candle** — light a still life with a flame (WebGL2) |
+| Impressionism | **The magnifier** — see the loose brushstrokes in Monet’s *Water Lilies* |
+| Post-Impressionism | **The dots** — watch your eye mix Seurat’s colours |
+| Abstraction & Bauhaus | **The grid** — compose like Mondrian and find the balance |
 
-## Stack
+The movements index already covers the whole timeline, from cave painting to the twentieth century. The other movements are marked “coming soon” until their rooms are written.
 
-- [Next.js 16](https://nextjs.org) (App Router, `cacheComponents`), React 19, TypeScript
-- Tailwind CSS 4 + tokens propios por época (paleta, tipografía, textura)
-- [Lenis](https://lenis.darkroom.engineering/) para el scroll suave
-- WebGL2 sin librerías para los laboratorios de luz y de puntos
-- pnpm
+## Why
 
-## Desarrollo
+Art is how people have told who they are since the Stone Age. Most of that history is locked behind expensive books, dense academic writing, or museum websites that only show a catalogue.
+
+Museo Mundi is meant to be the opposite:
+
+- **Free and open to everyone**: no sign-up, readable on any phone.
+- **Real works, not illustrations**: every image is a public-domain or CC0 photograph of the actual artwork, with its source credited.
+- **Explained by showing**: each animation and lab exists to make one idea visible, such as perspective, chiaroscuro, optical mixing or balance.
+- **Bilingual from day one**: every text exists in Spanish and English.
+- **Open source**: the code, the texts and the list of works are all here, so anyone can learn from them, fix them or add a room.
+
+## How to contribute
+
+Contributions of every size are welcome, and you don't need to be a developer.
+
+### Ways to help
+
+- **Report a mistake.** A wrong date, a misattributed painting, a typo, a broken animation, a contrast problem: open an [issue](https://github.com/museoMundi/museoMundi/issues) and say where you saw it.
+- **Improve a text or a translation.** Room texts live in `src/content/capsules/` and site copy in `src/i18n/dictionaries/`. Keep them short, plain and accurate, and change both languages.
+- **Suggest or add a public-domain work.** Add an entry to `content/works.source.json` (see [Artworks](#artworks)).
+- **Write a new room.** Pick a movement marked “coming soon” in `src/content/movements.ts`, and open an issue first so we can agree on the works, the story and the lab.
+- **Accessibility and performance.** Keyboard access, screen readers, reduced motion and slow phones all matter here.
+
+### Workflow
+
+1. Fork the repo and create a branch: `git checkout -b room/cubism` or `fix/baroque-typo`.
+2. Make your change and run `pnpm lint` and `pnpm build`.
+3. Check your change in the browser in **both languages** (`/es/...` and `/en/...`), on a phone-sized screen, and with *reduce motion* turned on.
+4. Open a pull request that explains what you changed and why. For visual changes, attach a screenshot.
+
+### Guidelines
+
+- **Facts need a source.** For dates, attributions and anecdotes, link the museum page or a reliable reference in your pull request.
+- **Only public-domain or CC0 images.** No exceptions, even for a “temporary” placeholder.
+- **Every animation has to explain something.** Motion should show what the text is saying. All motion must respect `prefers-reduced-motion`, and every lab needs a still fallback.
+- **Accessible by default**: readable contrast, visible focus, keyboard support and real alt text.
+- **No tracking, no accounts, no third-party scripts.**
+
+## Run it locally
+
+Requirements: Node 20+ and [pnpm](https://pnpm.io).
 
 ```bash
 pnpm install
@@ -31,28 +71,39 @@ pnpm lint
 pnpm build
 ```
 
-Las rutas en español se reescriben a las carpetas en inglés en `src/proxy.ts` (`/es/movimientos` → `/es/movements`).
+Spanish URLs are rewritten to the English route folders in `src/proxy.ts` (`/es/movimientos` → `/es/movements`).
 
-## Obras
+### Artworks
 
-Todas las imágenes son de dominio público o CC0. La lista está en `content/works.source.json`; el script
+Every work is listed in `content/works.source.json` with its source (`met`, `aic` or `commons`), its ID, and its title, artist and date in both languages. Then run:
 
 ```bash
-pnpm works            # descarga solo lo que falta
-pnpm works --force    # vuelve a descargar todo
+pnpm works            # downloads only what is missing
+pnpm works --force    # downloads everything again
 ```
 
-comprueba la licencia en la API de cada fuente (The Met, Art Institute of Chicago, Wikimedia Commons), genera versiones `webp` en `public/works/` y escribe los metadatos en `src/content/works.json`.
+The script checks the licence through each source's API (The Met, Art Institute of Chicago, Wikimedia Commons) and rejects anything that is not public domain or CC0. It writes optimised `webp` sizes to `public/works/` and the metadata to `src/content/works.json`.
 
-## Estructura
+### Project structure
 
 ```
-src/app/[lang]/            páginas (portada, movimientos, salas)
-src/content/               movimientos, cápsulas de cada sala, obras
-src/components/capsule/    una sala por movimiento
-src/components/client/     motor de movimiento, laboratorios, WebGL
-src/styles/                tokens, componentes y estilos de cada sala
-scripts/fetch-works.mjs    descarga y verificación de obras
+src/app/[lang]/            pages: home, movements index, rooms
+src/content/               movements, room texts (capsules), artwork metadata
+src/components/capsule/    one component per room
+src/components/client/     motion engine, labs, WebGL
+src/styles/                design tokens, components, per-room styles
+scripts/fetch-works.mjs    artwork download and licence check
 ```
 
-Para añadir una sala: escribe su cápsula en `src/content/capsules/`, su componente en `src/components/capsule/` y regístrala en `src/app/[lang]/movements/[slug]/page.tsx`.
+To add a room:
+1. Write its texts in `src/content/capsules/<id>.ts`.
+2. Build its component in `src/components/capsule/`.
+3. Register it in `src/app/[lang]/movements/[slug]/page.tsx`.
+
+### Stack
+
+Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4 with per-era design tokens, [Lenis](https://lenis.darkroom.engineering/) for smooth scrolling, and plain WebGL2 (no libraries) for the light and dot labs.
+
+## Credits
+
+Artwork images come from [The Metropolitan Museum of Art](https://www.metmuseum.org/about-the-met/policies-and-documents/open-access), the [Art Institute of Chicago](https://www.artic.edu/open-access/open-access-images) and [Wikimedia Commons](https://commons.wikimedia.org/). They are all public domain or CC0 and credited on each page. The fonts are open-licence typefaces.
