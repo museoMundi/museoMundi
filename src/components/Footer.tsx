@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { href, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
-import { getWork } from "@/lib/works";
+import { getWork, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 
 const GITHUB_URL = "https://github.com/museoMundi/museoMundi";
@@ -62,7 +62,7 @@ export function Footer({ lang, mark }: { lang: Locale; mark: FooterMark }) {
           </p>
         </div>
         <p className="lp-footmark__credit">
-          {w.artist[lang]}, <i>{w.title[lang]}</i>, {w.date[lang]} · {w.museum}
+          {w.artist[lang]}, <i>{w.title[lang]}</i>, {w.date[lang]} · {museumName(w, lang)}
         </p>
         </div>
       </div>

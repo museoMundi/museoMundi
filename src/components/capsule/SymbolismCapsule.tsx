@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { simbolismo as c } from "@/content/capsules/simbolismo";
 import { movements } from "@/content/movements";
 import { route3 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -77,7 +77,7 @@ export function SymbolismCapsule({ lang }: { lang: Locale }) {
               <Split as="h2" id="cap-enigma" html={c.enigma.title[lang]} className="mm-epoch-title mm-l" />
               <Paras list={c.enigma.paragraphs} lang={lang} />
               <p className="mm-credit">
-                {getWork(c.enigma.work).artist[lang]}, <i>{getWork(c.enigma.work).title[lang]}</i>, {getWork(c.enigma.work).date[lang]} · {getWork(c.enigma.work).museum}
+                {getWork(c.enigma.work).artist[lang]}, <i>{getWork(c.enigma.work).title[lang]}</i>, {getWork(c.enigma.work).date[lang]} · {museumName(getWork(c.enigma.work), lang)}
               </p>
             </div>
           </div>

@@ -6,7 +6,7 @@ import { hasLocale, href, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { movements, type Movement } from "@/content/movements";
 import { artists } from "@/content/artists";
-import { getWork } from "@/lib/works";
+import { getWork, museumName } from "@/lib/works";
 import { Footer } from "@/components/Footer";
 import { Split } from "@/components/Split";
 import { SiteHeader } from "@/components/client/SiteHeader";
@@ -40,7 +40,7 @@ function Hung({ slug, lang }: { slug: string; lang: Locale }) {
         sizes="(min-width: 1024px) 18vw, 40vw"
         width={small.width}
         height={small.height}
-        alt={`${w.title[lang]}, ${w.date[lang]} · ${w.museum}`}
+        alt={`${w.title[lang]}, ${w.date[lang]} · ${museumName(w, lang)}`}
         loading="lazy"
         decoding="async"
       />

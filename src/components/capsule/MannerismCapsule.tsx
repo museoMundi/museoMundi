@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { manierismo as c } from "@/content/capsules/manierismo";
 import { movements } from "@/content/movements";
 import { route4 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -77,7 +77,7 @@ export function MannerismCapsule({ lang }: { lang: Locale }) {
               <Split as="h2" id="cap-flames" html={c.flames.title[lang]} className="mm-epoch-title mm-l" />
               <Paras list={c.flames.paragraphs} lang={lang} />
               <p className="mm-credit">
-                {getWork(c.flames.work).artist[lang]}, <i>{getWork(c.flames.work).title[lang]}</i>, {getWork(c.flames.work).date[lang]} · {getWork(c.flames.work).museum}
+                {getWork(c.flames.work).artist[lang]}, <i>{getWork(c.flames.work).title[lang]}</i>, {getWork(c.flames.work).date[lang]} · {museumName(getWork(c.flames.work), lang)}
               </p>
             </div>
           </div>

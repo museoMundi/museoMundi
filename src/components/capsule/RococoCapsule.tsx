@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { rococo as c } from "@/content/capsules/rococo";
 import { movements } from "@/content/movements";
 import { route3 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -103,7 +103,7 @@ export function RococoCapsule({ lang }: { lang: Locale }) {
               <Split as="h2" id="cap-intimacy" html={c.intimacy.title[lang]} className="mm-epoch-title mm-l" />
               <Paras list={c.intimacy.paragraphs} lang={lang} />
               <p className="mm-credit">
-                {getWork(c.intimacy.work).artist[lang]}, <i>{getWork(c.intimacy.work).title[lang]}</i>, {getWork(c.intimacy.work).date[lang]} · {getWork(c.intimacy.work).museum}
+                {getWork(c.intimacy.work).artist[lang]}, <i>{getWork(c.intimacy.work).title[lang]}</i>, {getWork(c.intimacy.work).date[lang]} · {museumName(getWork(c.intimacy.work), lang)}
               </p>
             </div>
           </div>

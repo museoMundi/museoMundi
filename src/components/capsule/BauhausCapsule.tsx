@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { bauhaus as c } from "@/content/capsules/bauhaus";
 import { movementByTheme } from "@/content/movements";
 import { route1 } from "@/content/routes";
-import { getWork } from "@/lib/works";
+import { getWork, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -45,7 +45,7 @@ const credit = (slug: string, lang: Locale) => {
   const w = getWork(slug);
   return (
     <>
-      {w.artist[lang]}, <i>{w.title[lang]}</i>, {w.date[lang]} · {w.museum}
+      {w.artist[lang]}, <i>{w.title[lang]}</i>, {w.date[lang]} · {museumName(w, lang)}
     </>
   );
 };

@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { expresionismo as c } from "@/content/capsules/expresionismo";
 import { movements } from "@/content/movements";
 import { route5 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -80,7 +80,7 @@ export function ExpressionismCapsule({ lang }: { lang: Locale }) {
               <Paras list={c.night.paragraphs} lang={lang} />
               <p className="mm-credit">
                 {getWork(c.night.work).artist[lang]}, <i>{getWork(c.night.work).title[lang]}</i>,{" "}
-                {getWork(c.night.work).date[lang]} · {getWork(c.night.work).museum}
+                {getWork(c.night.work).date[lang]} · {museumName(getWork(c.night.work), lang)}
               </p>
             </div>
           </div>

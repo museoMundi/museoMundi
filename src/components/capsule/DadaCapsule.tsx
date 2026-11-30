@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { dada as c } from "@/content/capsules/dada";
 import { movements } from "@/content/movements";
 import { route5 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -80,7 +80,7 @@ export function DadaCapsule({ lang }: { lang: Locale }) {
               <Paras list={c.fountain.paragraphs} lang={lang} />
               <p className="mm-credit">
                 {getWork(c.fountain.work).artist[lang]}, <i>{getWork(c.fountain.work).title[lang]}</i>,{" "}
-                {getWork(c.fountain.work).date[lang]} · {getWork(c.fountain.work).museum}
+                {getWork(c.fountain.work).date[lang]} · {museumName(getWork(c.fountain.work), lang)}
               </p>
             </div>
           </div>

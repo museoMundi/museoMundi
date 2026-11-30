@@ -3,7 +3,7 @@ import type { CSSProperties } from "react";
 import { href, type Locale } from "@/i18n/config";
 import { rupestre as c } from "@/content/capsules/rupestre";
 import { movements } from "@/content/movements";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -69,7 +69,7 @@ export function CaveCapsule({ lang }: { lang: Locale }) {
               <Split as="h2" id="cap-hands" html={c.hands.title[lang]} className="mm-epoch-title mm-l" />
               <Paras list={c.hands.paragraphs} lang={lang} />
               <p className="mm-credit">
-                {hands.title[lang]}, {hands.date[lang]} · {hands.museum}
+                {hands.title[lang]}, {hands.date[lang]} · {museumName(hands, lang)}
               </p>
             </div>
           </div>
@@ -103,7 +103,7 @@ export function CaveCapsule({ lang }: { lang: Locale }) {
                 ))}
               </div>
               <p className="mm-credit">
-                {lascaux.title[lang]}, {lascaux.date[lang]} · {lascaux.museum}
+                {lascaux.title[lang]}, {lascaux.date[lang]} · {museumName(lascaux, lang)}
               </p>
             </div>
           </div>
@@ -132,7 +132,7 @@ export function CaveCapsule({ lang }: { lang: Locale }) {
           <div className="cap-latour__art" data-progress="view">
             <Artwork slug={c.altamira.work} lang={lang} sizes="(min-width: 1024px) 44vw, 90vw" caption="none" className="mm-mask" />
             <p className="mm-credit mm-credit--below">
-              {altamira.title[lang]}, {altamira.date[lang]} · {altamira.museum}
+              {altamira.title[lang]}, {altamira.date[lang]} · {museumName(altamira, lang)}
             </p>
           </div>
         </div>
@@ -181,7 +181,7 @@ export function CaveCapsule({ lang }: { lang: Locale }) {
                     overlay={i === 0 ? <PaintingLight src={labPainting(w, lang).src} rest={[0.5, 0.45]} /> : undefined}
                   />
                   <figcaption className="mm-credit mm-credit--below">
-                    {work.title[lang]} · {work.museum}
+                    {work.title[lang]} · {museumName(work, lang)}
                   </figcaption>
                 </figure>
               );

@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { realismo as c } from "@/content/capsules/realismo";
 import { movements } from "@/content/movements";
 import { route3 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -77,7 +77,7 @@ export function RealismCapsule({ lang }: { lang: Locale }) {
               <Split as="h2" id="cap-scandal" html={c.scandal.title[lang]} className="mm-epoch-title mm-l" />
               <Paras list={c.scandal.paragraphs} lang={lang} />
               <p className="mm-credit">
-                {getWork(c.scandal.work).artist[lang]}, <i>{getWork(c.scandal.work).title[lang]}</i>, {getWork(c.scandal.work).date[lang]} · {getWork(c.scandal.work).museum}
+                {getWork(c.scandal.work).artist[lang]}, <i>{getWork(c.scandal.work).title[lang]}</i>, {getWork(c.scandal.work).date[lang]} · {museumName(getWork(c.scandal.work), lang)}
               </p>
             </div>
           </div>

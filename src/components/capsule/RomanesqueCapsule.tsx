@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { romanico as c } from "@/content/capsules/romanico";
 import { movements } from "@/content/movements";
 import { route4 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -77,7 +77,7 @@ export function RomanesqueCapsule({ lang }: { lang: Locale }) {
               <Split as="h2" id="cap-tapestry" html={c.tapestry.title[lang]} className="mm-epoch-title mm-l" />
               <Paras list={c.tapestry.paragraphs} lang={lang} />
               <p className="mm-credit">
-                {getWork(c.tapestry.work).artist[lang]}, <i>{getWork(c.tapestry.work).title[lang]}</i>, {getWork(c.tapestry.work).date[lang]} · {getWork(c.tapestry.work).museum}
+                {getWork(c.tapestry.work).artist[lang]}, <i>{getWork(c.tapestry.work).title[lang]}</i>, {getWork(c.tapestry.work).date[lang]} · {museumName(getWork(c.tapestry.work), lang)}
               </p>
             </div>
           </div>

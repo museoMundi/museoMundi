@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { renacimiento as c } from "@/content/capsules/renacimiento";
 import { movementByTheme } from "@/content/movements";
 import { route1 } from "@/content/routes";
-import { getWork } from "@/lib/works";
+import { getWork, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -90,7 +90,7 @@ export function RenaissanceCapsule({ lang }: { lang: Locale }) {
           <figure className="cap-before__frame ren-gold">
             <Artwork slug={c.before.work} lang={lang} sizes="(min-width: 1024px) 34vw, 80vw" caption="none" />
             <figcaption className="mm-credit mm-credit--below">
-              {before.artist[lang]}, <i>{before.title[lang]}</i>, {before.date[lang]} · {before.museum}
+              {before.artist[lang]}, <i>{before.title[lang]}</i>, {before.date[lang]} · {museumName(before, lang)}
             </figcaption>
           </figure>
         </div>
@@ -126,7 +126,7 @@ export function RenaissanceCapsule({ lang }: { lang: Locale }) {
               <figcaption className="mm-credit mm-credit--below">
                 {city.artist[lang]}, <i>{city.title[lang]}</i>, {city.date[lang]} ·{" "}
                 <a href={city.url} target="_blank" rel="noopener noreferrer">
-                  {city.museum}
+                  {museumName(city, lang)}
                 </a>
               </figcaption>
             </figure>
@@ -173,7 +173,7 @@ export function RenaissanceCapsule({ lang }: { lang: Locale }) {
             <Split as="h2" id="cap-carnevale" html={c.carnevale.title[lang]} className="mm-epoch-title mm-l" />
             <Paras list={c.carnevale.paragraphs} lang={lang} />
             <p className="mm-credit">
-              {carnevale.artist[lang]}, <i>{carnevale.title[lang]}</i>, {carnevale.date[lang]} · {carnevale.museum}
+              {carnevale.artist[lang]}, <i>{carnevale.title[lang]}</i>, {carnevale.date[lang]} · {museumName(carnevale, lang)}
             </p>
           </div>
           <div className="ren-details">
@@ -194,7 +194,7 @@ export function RenaissanceCapsule({ lang }: { lang: Locale }) {
               <Split as="h2" id="cap-bruegel" html={c.bruegel.title[lang]} className="mm-epoch-title mm-l" />
               <Paras list={c.bruegel.paragraphs} lang={lang} />
               <p className="mm-credit">
-                {bruegel.artist[lang]}, <i>{bruegel.title[lang]}</i>, {bruegel.date[lang]} · {bruegel.museum}
+                {bruegel.artist[lang]}, <i>{bruegel.title[lang]}</i>, {bruegel.date[lang]} · {museumName(bruegel, lang)}
               </p>
             </div>
           </div>

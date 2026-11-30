@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { postimpresionismo as c } from "@/content/capsules/postimpresionismo";
 import { movementByTheme } from "@/content/movements";
 import { route1 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -95,7 +95,7 @@ export function PostImpCapsule({ lang }: { lang: Locale }) {
             <Split as="h2" id="cap-seurat" html={c.seurat.title[lang]} className="mm-epoch-title mm-l" />
             <Paras list={c.seurat.paragraphs} lang={lang} />
             <p className="mm-credit">
-              {seurat.artist[lang]}, <i>{seurat.title[lang]}</i>, {seurat.date[lang]} · {seurat.museum}
+              {seurat.artist[lang]}, <i>{seurat.title[lang]}</i>, {seurat.date[lang]} · {museumName(seurat, lang)}
             </p>
             </div>
           </div>

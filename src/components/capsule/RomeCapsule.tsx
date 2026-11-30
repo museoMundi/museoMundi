@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { roma as c } from "@/content/capsules/roma";
 import { movements } from "@/content/movements";
 import { route2 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -65,7 +65,7 @@ export function RomeCapsule({ lang }: { lang: Locale }) {
               <Split as="h2" id="cap-room" html={c.room.title[lang]} className="mm-epoch-title mm-l" />
               <Paras list={c.room.paragraphs} lang={lang} />
               <p className="mm-credit">
-                {room.title[lang]}, {room.date[lang]} · {room.museum}
+                {room.title[lang]}, {room.date[lang]} · {museumName(room, lang)}
               </p>
             </div>
           </div>
@@ -101,7 +101,7 @@ export function RomeCapsule({ lang }: { lang: Locale }) {
               <figcaption>
                 <p>{c.lab.reference.text[lang]}</p>
                 <p className="mm-credit">
-                  <i>{ref.title[lang]}</i>, {ref.date[lang]} · {ref.museum}
+                  <i>{ref.title[lang]}</i>, {ref.date[lang]} · {museumName(ref, lang)}
                 </p>
               </figcaption>
             </figure>

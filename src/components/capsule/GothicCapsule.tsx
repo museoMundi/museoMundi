@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { gotico as c } from "@/content/capsules/gotico";
 import { movements } from "@/content/movements";
 import { route2 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -120,7 +120,7 @@ export function GothicCapsule({ lang }: { lang: Locale }) {
               <Split as="h2" id="cap-go-zoom" html={c.zoom.title[lang]} className="mm-epoch-title mm-l" />
               <Paras list={c.zoom.paragraphs} lang={lang} />
               <p className="mm-credit">
-                {getWork(c.zoom.work).artist[lang]}, <i>{getWork(c.zoom.work).title[lang]}</i>, {getWork(c.zoom.work).date[lang]} · {getWork(c.zoom.work).museum}
+                {getWork(c.zoom.work).artist[lang]}, <i>{getWork(c.zoom.work).title[lang]}</i>, {getWork(c.zoom.work).date[lang]} · {museumName(getWork(c.zoom.work), lang)}
               </p>
             </div>
           </div>
@@ -138,7 +138,7 @@ export function GothicCapsule({ lang }: { lang: Locale }) {
               <figcaption>
                 <p>{c.lab.glass.text[lang]}</p>
                 <p className="mm-credit">
-                  <i>{glass.title[lang]}</i>, {glass.date[lang]} · {glass.museum}
+                  <i>{glass.title[lang]}</i>, {glass.date[lang]} · {museumName(glass, lang)}
                 </p>
               </figcaption>
             </figure>

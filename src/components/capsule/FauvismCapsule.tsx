@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { fauvismo as c } from "@/content/capsules/fauvismo";
 import { movements } from "@/content/movements";
 import { route5 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -80,7 +80,7 @@ export function FauvismCapsule({ lang }: { lang: Locale }) {
               <Paras list={c.collioure.paragraphs} lang={lang} />
               <p className="mm-credit">
                 {getWork(c.collioure.work).artist[lang]}, <i>{getWork(c.collioure.work).title[lang]}</i>,{" "}
-                {getWork(c.collioure.work).date[lang]} · {getWork(c.collioure.work).museum}
+                {getWork(c.collioure.work).date[lang]} · {museumName(getWork(c.collioure.work), lang)}
               </p>
             </div>
           </div>

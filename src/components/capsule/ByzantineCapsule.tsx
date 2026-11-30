@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { bizantino as c } from "@/content/capsules/bizantino";
 import { movements } from "@/content/movements";
 import { route4 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -77,7 +77,7 @@ export function ByzantineCapsule({ lang }: { lang: Locale }) {
               <Split as="h2" id="cap-gold" html={c.gold.title[lang]} className="mm-epoch-title mm-l" />
               <Paras list={c.gold.paragraphs} lang={lang} />
               <p className="mm-credit">
-                {getWork(c.gold.work).artist[lang]}, <i>{getWork(c.gold.work).title[lang]}</i>, {getWork(c.gold.work).date[lang]} · {getWork(c.gold.work).museum}
+                {getWork(c.gold.work).artist[lang]}, <i>{getWork(c.gold.work).title[lang]}</i>, {getWork(c.gold.work).date[lang]} · {museumName(getWork(c.gold.work), lang)}
               </p>
             </div>
           </div>

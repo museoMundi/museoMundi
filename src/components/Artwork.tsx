@@ -1,7 +1,7 @@
 import type { CSSProperties, ReactNode } from "react";
 import type { Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
-import { getWork } from "@/lib/works";
+import { getWork, museumName } from "@/lib/works";
 
 type Props = {
   slug: string;
@@ -61,7 +61,7 @@ export function Artwork({ slug, lang, sizes, ratio, zoom = 1, caption = "cartela
           <p className="mm-cartela__title">{w.title[lang]}</p>
           <p className="mm-meta mm-cartela__source">
             <a href={w.url} target="_blank" rel="noopener noreferrer">
-              {w.museum}
+              {museumName(w, lang)}
             </a>{" "}
             · {t.publicDomain}
           </p>
@@ -71,7 +71,7 @@ export function Artwork({ slug, lang, sizes, ratio, zoom = 1, caption = "cartela
         <figcaption className="mm-credit mm-credit--below">
           {w.artist[lang] ?? "—"}, <i>{w.title[lang]}</i>, {w.date[lang]} ·{" "}
           <a href={w.url} target="_blank" rel="noopener noreferrer">
-            {w.museum}
+            {museumName(w, lang)}
           </a>
         </figcaption>
       )}

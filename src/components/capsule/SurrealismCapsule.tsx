@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { surrealismo as c } from "@/content/capsules/surrealismo";
 import { movements } from "@/content/movements";
 import { route5 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -112,7 +112,7 @@ export function SurrealismCapsule({ lang }: { lang: Locale }) {
               <Paras list={c.gypsy.paragraphs} lang={lang} />
               <p className="mm-credit">
                 {getWork(c.gypsy.work).artist[lang]}, <i>{getWork(c.gypsy.work).title[lang]}</i>,{" "}
-                {getWork(c.gypsy.work).date[lang]} · {getWork(c.gypsy.work).museum}
+                {getWork(c.gypsy.work).date[lang]} · {museumName(getWork(c.gypsy.work), lang)}
               </p>
             </div>
           </div>

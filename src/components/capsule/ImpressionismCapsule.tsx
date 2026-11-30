@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { impresionismo as c, haystacks } from "@/content/capsules/impresionismo";
 import { movementByTheme } from "@/content/movements";
 import { route1 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -144,7 +144,7 @@ export function ImpressionismCapsule({ lang }: { lang: Locale }) {
             <figcaption className="mm-credit mm-credit--below">
               {sunrise.artist[lang]}, <i>{sunrise.title[lang]}</i>, {sunrise.date[lang]} ·{" "}
               <a href={sunrise.url} target="_blank" rel="noopener noreferrer">
-                {sunrise.museum}
+                {museumName(sunrise, lang)}
               </a>
             </figcaption>
           </figure>

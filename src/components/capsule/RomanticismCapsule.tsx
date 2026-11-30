@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { romanticismo as c } from "@/content/capsules/romanticismo";
 import { movements } from "@/content/movements";
 import { route3 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -98,7 +98,7 @@ export function RomanticismCapsule({ lang }: { lang: Locale }) {
               <Split as="h2" id="cap-colour" html={c.colourWar.title[lang]} className="mm-epoch-title mm-l" />
               <Paras list={c.colourWar.paragraphs} lang={lang} />
               <p className="mm-credit">
-                {getWork(c.colourWar.work).artist[lang]}, <i>{getWork(c.colourWar.work).title[lang]}</i>, {getWork(c.colourWar.work).date[lang]} · {getWork(c.colourWar.work).museum}
+                {getWork(c.colourWar.work).artist[lang]}, <i>{getWork(c.colourWar.work).title[lang]}</i>, {getWork(c.colourWar.work).date[lang]} · {museumName(getWork(c.colourWar.work), lang)}
               </p>
             </div>
           </div>

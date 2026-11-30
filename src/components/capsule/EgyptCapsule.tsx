@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { egipto as c } from "@/content/capsules/egipto";
 import { movements } from "@/content/movements";
 import { route2 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -121,7 +121,7 @@ export function EgyptCapsule({ lang }: { lang: Locale }) {
               <Split as="h2" id="cap-eg-zoom" html={c.zoom.title[lang]} className="mm-epoch-title mm-l" />
               <Paras list={c.zoom.paragraphs} lang={lang} />
               <p className="mm-credit">
-                {getWork(c.zoom.work).artist[lang]}, <i>{getWork(c.zoom.work).title[lang]}</i>, {getWork(c.zoom.work).date[lang]} · {getWork(c.zoom.work).museum}
+                {getWork(c.zoom.work).artist[lang]}, <i>{getWork(c.zoom.work).title[lang]}</i>, {getWork(c.zoom.work).date[lang]} · {museumName(getWork(c.zoom.work), lang)}
               </p>
             </div>
           </div>
@@ -139,7 +139,7 @@ export function EgyptCapsule({ lang }: { lang: Locale }) {
               <figcaption>
                 <p>{c.lab.sketch.text[lang]}</p>
                 <p className="mm-credit">
-                  <i>{sketch.title[lang]}</i>, {sketch.date[lang]} · {sketch.museum}
+                  <i>{sketch.title[lang]}</i>, {sketch.date[lang]} · {museumName(sketch, lang)}
                 </p>
               </figcaption>
             </figure>
@@ -183,7 +183,7 @@ export function EgyptCapsule({ lang }: { lang: Locale }) {
             </div>
           </div>
           <p className="mm-wrap mm-credit eg-papyrus__credit">
-            <i>{papyrus.title[lang]}</i>, {papyrus.date[lang]} · {papyrus.museum}
+            <i>{papyrus.title[lang]}</i>, {papyrus.date[lang]} · {museumName(papyrus, lang)}
           </p>
         </div>
       </section>

@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { grecia as c } from "@/content/capsules/grecia";
 import { movements } from "@/content/movements";
 import { route2 } from "@/content/routes";
-import { getWork } from "@/lib/works";
+import { getWork, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -90,7 +90,7 @@ export function GreeceCapsule({ lang }: { lang: Locale }) {
               <Split as="h2" id="cap-gr-zoom" html={c.zoom.title[lang]} className="mm-epoch-title mm-l" />
               <Paras list={c.zoom.paragraphs} lang={lang} />
               <p className="mm-credit">
-                {getWork(c.zoom.work).artist[lang]}, <i>{getWork(c.zoom.work).title[lang]}</i>, {getWork(c.zoom.work).date[lang]} · {getWork(c.zoom.work).museum}
+                {getWork(c.zoom.work).artist[lang]}, <i>{getWork(c.zoom.work).title[lang]}</i>, {getWork(c.zoom.work).date[lang]} · {museumName(getWork(c.zoom.work), lang)}
               </p>
             </div>
           </div>
@@ -156,7 +156,7 @@ export function GreeceCapsule({ lang }: { lang: Locale }) {
                       />
                     </div>
                     <figcaption className="mm-credit mm-credit--below">
-                      {w.artist[lang]}, <i>{w.title[lang]}</i>, {w.date[lang]} · {w.museum}
+                      {w.artist[lang]}, <i>{w.title[lang]}</i>, {w.date[lang]} · {museumName(w, lang)}
                     </figcaption>
                   </figure>
                 );

@@ -4,7 +4,7 @@ import { href, type Locale } from "@/i18n/config";
 import { ukiyoe as c } from "@/content/capsules/ukiyoe";
 import { movements } from "@/content/movements";
 import { route4 } from "@/content/routes";
-import { getWork, labPainting } from "@/lib/works";
+import { getWork, labPainting, museumName } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
 import { Ticket } from "@/components/Ticket";
@@ -80,7 +80,7 @@ export function UkiyoeCapsule({ lang }: { lang: Locale }) {
               <Paras list={c.rain.paragraphs} lang={lang} />
               <p className="mm-credit">
                 {getWork(c.rain.work).artist[lang]}, <i>{getWork(c.rain.work).title[lang]}</i>,{" "}
-                {getWork(c.rain.work).date[lang]} · {getWork(c.rain.work).museum}
+                {getWork(c.rain.work).date[lang]} · {museumName(getWork(c.rain.work), lang)}
               </p>
             </div>
           </div>

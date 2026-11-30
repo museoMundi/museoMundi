@@ -1,4 +1,8 @@
-/* Museo Mundi · 404 (app/global-not-found.tsx): una sala vacía, con la cartela en los dos idiomas. */
+/* Museo Mundi · 404 (app/global-not-found.tsx): una sala vacía, en el idioma de la dirección. */
+
+/* Se generan los dos idiomas; se muestra solo el de <html lang>. */
+html:not([lang="en"]) .nf [data-for="en"], html[lang="en"] .nf [data-for="es"] { display: none; }
+.nf-lang { display: contents; }
 
 .nf { min-height: 100svh; display: grid; grid-template-rows: auto 1fr; background: var(--bg); }
 .nf-bar { display: flex; align-items: center; min-height: 72px; border-bottom: 1px solid var(--border); }
@@ -7,10 +11,8 @@
 .nf-code { margin: 0; font: italic 400 clamp(1.2rem, 1.05rem + 0.5cqi, 1.5rem)/1 var(--font-display); color: var(--accent-ink); font-variant-numeric: oldstyle-nums; }
 .nf-title { margin: 0; font-size: var(--fs-display-xl); line-height: 0.98; max-width: 10ch; }
 .nf-title em { font-style: italic; color: var(--accent-ink); }
-.nf-en { margin: 0; font: italic 400 clamp(1.5rem, 1.2rem + 1cqi, 2.2rem)/1.15 var(--font-display); color: var(--ink-muted); }
 .nf-side { display: grid; gap: var(--space-4); justify-items: start; }
 .nf-lead { max-width: 44ch; margin: 0; }
-.nf-lead span { display: block; margin-top: var(--space-3); }
 .nf-links { display: flex; flex-wrap: wrap; gap: var(--space-4); margin-top: var(--space-2); }
 /* La ciudad ideal es muy apaisada: en escritorio, un friso que cabe en la primera pantalla. */
 @media (min-width: 1024px) { .nf-art .mm-media { aspect-ratio: auto !important; height: clamp(260px, 38svh, 420px); } }
