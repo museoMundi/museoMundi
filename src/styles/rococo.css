@@ -1,0 +1,323 @@
+/* ═════════════════ Sala del Rococó ═════════════════ */
+html:has(.cap[data-theme="rococo"]) { background: #f8f2ee; }
+
+/* Entrada: la obra entra en un óvalo suave dorado, como un medallón de salón. */
+.ro-hero__art .mm-media {
+  border-radius: 999px 999px 14px 14px;
+  box-shadow: 0 0 0 1px var(--highlight), 0 0 0 6px var(--bg), 0 0 0 7px color-mix(in srgb, var(--highlight) 45%, transparent), var(--shadow-object);
+  animation: ro-bloom 1.25s var(--ease-museum) both;
+}
+.ro-hero__art .mm-media img {
+  animation: ro-drift 1.6s var(--ease-museum) both;
+}
+@keyframes ro-bloom {
+  from { opacity: 0; translate: 0 22px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes ro-drift {
+  from { scale: 1.07; }
+  to { scale: 1; }
+}
+
+/* I · Antes: la Magdalena del Barroco se aclara ligeramente al fondo del salón. */
+.ro-before__art .mm-media {
+  box-shadow: var(--shadow-object);
+}
+
+/* II · La curva en S: tres pasos anclados sobre El tocador de Venus. */
+.cap section.ro-curve {
+  position: relative;
+  height: 290svh;
+  padding: 0;
+  background: var(--surface);
+}
+.ro-curve__sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  padding-top: 72px;
+}
+.ro-curve__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6) var(--grid-gutter);
+  align-items: center;
+}
+@container (min-width: 1024px) {
+  .ro-curve__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .ro-curve__text { grid-column: 1 / span 6; }
+  .ro-curve__stage { grid-column: 8 / -1; }
+}
+.ro-curve__text .mm-l { margin: 0 0 var(--space-4); }
+.ro-curve__intro {
+  margin: 0 0 var(--space-5);
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  max-width: 48ch;
+  text-wrap: pretty;
+}
+.ro-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-4);
+  max-width: 46ch;
+}
+.ro-steps li {
+  border-left: 2px solid var(--border);
+  padding-left: var(--space-4);
+  opacity: 0.42;
+  transition: opacity var(--duration-base) var(--ease-museum), border-color var(--duration-base) var(--ease-museum);
+}
+.ro-steps h3 {
+  margin: 0 0 var(--space-1);
+  font: 600 16px/1.3 var(--font-sans);
+  color: var(--ink);
+}
+.ro-steps p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink-muted);
+  text-wrap: pretty;
+}
+.ro-curve[data-step="0"] .ro-steps li:nth-child(1),
+.ro-curve[data-step="1"] .ro-steps li:nth-child(2),
+.ro-curve[data-step="2"] .ro-steps li:nth-child(3) {
+  opacity: 1;
+  border-color: var(--accent);
+}
+
+.ro-curve__stage {
+  position: relative;
+  width: min(100%, 440px);
+  justify-self: center;
+}
+.ro-curve__frame {
+  position: relative;
+}
+.ro-curve__frame .mm-media {
+  box-shadow: var(--shadow-object);
+}
+.ro-curve__svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+.ro-svg-grid {
+  fill: none;
+  stroke: #fdfaf8;
+  stroke-width: 1.5;
+  stroke-dasharray: 6 6;
+  opacity: 0;
+  transition: opacity var(--duration-base) var(--ease-museum);
+}
+.ro-svg-s {
+  fill: none;
+  stroke: var(--highlight);
+  stroke-width: 4.5;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  filter: drop-shadow(0 2px 6px #2c1e2499);
+  transition: stroke-dashoffset var(--duration-slow) var(--ease-museum), opacity var(--duration-base) var(--ease-museum);
+}
+.ro-svg-arcs {
+  fill: none;
+  stroke: #fdfaf8;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  opacity: 0.9;
+  filter: drop-shadow(0 2px 6px #2c1e2480);
+  transition: stroke-dashoffset var(--duration-slow) var(--ease-museum), opacity var(--duration-base) var(--ease-museum);
+}
+.ro-curve[data-step="0"] .ro-svg-grid { opacity: 0.85; }
+.ro-curve[data-step="1"] .ro-svg-grid { opacity: 0.2; }
+.ro-curve[data-step="1"] .ro-svg-s,
+.ro-curve[data-step="2"] .ro-svg-s { stroke-dashoffset: 0; }
+.ro-curve[data-step="2"] .ro-svg-arcs { stroke-dashoffset: 0; }
+
+/* III · Galería horizontal del salón. */
+.cap section.ro-salon {
+  position: relative;
+  height: calc(100svh + var(--overflow, 0px));
+  padding: 0;
+}
+.ro-salon__sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  padding-top: 72px;
+}
+.ro-salon__track { overflow: hidden; }
+.ro-salon__row {
+  display: flex;
+  align-items: center;
+  gap: clamp(2.5rem, 1rem + 5cqi, 6.5rem);
+  width: max-content;
+  padding-inline: var(--page-margin);
+  translate: calc(var(--p, 0) * -1 * var(--overflow, 0px)) 0;
+  will-change: translate;
+}
+.ro-salon__intro { width: min(34ch, 80vw); flex: none; }
+.ro-salon__intro p { font-size: 19px; line-height: 1.6; color: var(--ink-muted); }
+.ro-salon__item {
+  --h: min(50svh, 500px);
+  flex: none;
+  width: calc(var(--h) * var(--r));
+  margin: 0;
+  display: grid;
+  gap: var(--space-4);
+}
+.ro-salon__item:nth-child(odd) { margin-top: var(--space-7); }
+.ro-salon__item .mm-media {
+  box-shadow: var(--shadow-object);
+  border-radius: 6px;
+}
+.ro-salon__item .mm-media > img {
+  scale: 1.08;
+  translate: calc((var(--p, 0.5) - 0.5) * -56px) 0;
+}
+.ro-salon__item > p {
+  margin: 0;
+  max-width: 44ch;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  text-wrap: pretty;
+}
+
+/* IV · Laboratorio: La paleta pastel. */
+.pl-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: var(--r, 0.8524);
+  max-height: min(56svh, 520px);
+  margin-inline: auto;
+  background: var(--media);
+  overflow: hidden;
+  box-shadow: var(--shadow-object);
+}
+.pl-stage__img,
+.pl-stage__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.pl-stage__canvas { opacity: 0; transition: opacity var(--duration-base) var(--ease-museum); }
+.pl-stage__canvas.is-ready { opacity: 1; }
+
+.pl-controls {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+.pl-slider {
+  display: grid;
+  gap: var(--space-2);
+}
+.pl-slider__ends {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font: 500 13px/1.2 var(--font-sans);
+  color: var(--ink-muted);
+}
+.pl-slider__ends output {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--accent-ink);
+}
+.pl-slider input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.pl-swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.pl-swatch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 6px 12px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-raised);
+  color: var(--ink);
+  font: 500 13px/1.2 var(--font-sans);
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-museum), border-color var(--duration-fast), color var(--duration-fast);
+}
+.pl-swatch:hover { border-color: var(--ink); }
+.pl-swatch[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+.pl-swatch__dot {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--dot);
+  border: 1px solid color-mix(in srgb, var(--ink) 28%, transparent);
+  flex: none;
+}
+
+/* Pantallas pequeñas y movimiento reducido: sin anclar. */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .cap section.ro-curve,
+  .cap section.ro-salon {
+    height: auto;
+    padding-block: var(--space-9);
+  }
+  .ro-curve__sticky,
+  .ro-salon__sticky {
+    position: static;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+    overflow: visible;
+    display: grid;
+    gap: var(--space-7);
+  }
+  .ro-steps li { opacity: 1; border-color: var(--accent); }
+  .ro-svg-s,
+  .ro-svg-arcs { stroke-dashoffset: 0; }
+  .ro-svg-grid { opacity: 0.25; }
+  .ro-salon__track { overflow-x: auto; scroll-snap-type: x mandatory; }
+  .ro-salon__row { translate: none; padding-bottom: var(--space-4); }
+  .ro-salon__item { --h: min(46svh, 400px); width: min(calc(var(--h) * var(--r)), 82vw); scroll-snap-align: center; }
+  .ro-salon__item:nth-child(odd) { margin-top: 0; }
+  .ro-salon__item .mm-media > img { scale: 1; translate: none; }
+}
+
+/* Solo movimiento reducido: todo en su estado final, sin animaciones. */
+@media (prefers-reduced-motion: reduce) {
+  .ro-hero__art .mm-media,
+  .ro-hero__art .mm-media img { animation: none; }
+  .ro-svg-grid,
+  .ro-svg-s,
+  .ro-svg-arcs,
+  .ro-steps li { transition: none; }
+}

@@ -104,6 +104,22 @@ export function BauhausCapsule({ lang }: { lang: Locale }) {
         </div>
       </section>
 
+      {/* ── Zoom anclado: el edificio de Dessau y «la forma sigue a la función» ── */}
+      <section className="cap-zoom" aria-labelledby="cap-bh-zoom" data-progress="pin" style={v({ "--focus": c.zoom.zoomFocus })}>
+        <div className="cap-zoom__sticky">
+          <div className="cap-zoom__img">
+            <Artwork slug={c.zoom.work} lang={lang} sizes="100vw" ratio="auto" focus={c.zoom.zoomFocus} caption="none" />
+          </div>
+          <div className="mm-wrap cap-zoom__text">
+            <div className="cap-zoom__card">
+              <Split as="h2" id="cap-bh-zoom" html={c.zoom.title[lang]} className="mm-epoch-title mm-l" />
+              <Paras list={c.zoom.paragraphs} lang={lang} />
+              <p className="mm-credit">{credit(c.zoom.work, lang)}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ── II · Mondrian: tres telas, tres pasos, con el scroll ── */}
       <section className="bh-mondrian" aria-labelledby="cap-mondrian" data-progress="pin" data-steps={c.mondrian.steps.length}>
         <div className="bh-mondrian__sticky">

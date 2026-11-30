@@ -29,6 +29,26 @@ export const egipto = {
     ] as L[],
   },
 
+  /** Zoom anclado: música y vida cotidiana en la tumba de Najt. */
+  zoom: {
+    title: {
+      es: "Pintar para que la vida <em>siga</em>.",
+      en: "Painting so life goes <em>on</em>.",
+    },
+    work: "nakht-banquete",
+    zoomFocus: "52% 42%",
+    paragraphs: [
+      {
+        es: "Las tumbas egipcias no eran lugares tristes: sus paredes guardaban música, banquetes, flores de loto y cosechas para que el difunto disfrutara de todo eso por siempre.",
+        en: "Egyptian tombs were not gloomy places: their walls held music, banquets, lotus flowers and harvests so the dead could enjoy them forever.",
+      },
+      {
+        es: "Acércate a estas músicas de la tumba de Najt (c. 1400–1390 a. C.): mientras las figuras solemnes siguen reglas estrictas, las bailarinas y músicas se permiten giros, perfiles sueltos y gestos llenos de ritmo.",
+        en: "Step close to these musicians from the tomb of Nakht (c. 1400–1390 BC): while solemn figures obey strict rules, dancers and musicians allow themselves turns, lively profiles and rhythmic gestures.",
+      },
+    ] as L[],
+  },
+
   /** II · El laboratorio del canon. */
   lab: {
     title: { es: "Una figura hecha de varias <em>vistas</em>.", en: "A figure made of several <em>views</em>." },

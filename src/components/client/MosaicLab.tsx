@@ -46,6 +46,7 @@ export function MosaicLab({
     const render = (cell: number, reveal = false) => {
       if (!ready) return;
       const r = canvas.getBoundingClientRect();
+      if (!r.width || !r.height) return;
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       canvas.width = Math.round(r.width * dpr);
       canvas.height = Math.round(r.height * dpr);
@@ -54,6 +55,7 @@ export function MosaicLab({
       const c = cell * dpr;
       const cols = Math.ceil(W / c);
       const rows = Math.ceil(H / c);
+      if (!cols || !rows) return;
       sample.width = cols;
       sample.height = rows;
       // Recorte tipo cover hacia el rostro (parte alta de la tabla).

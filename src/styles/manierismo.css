@@ -1,0 +1,263 @@
+/* ═════════════════ Sala del Manierismo ═════════════════ */
+html:has(.cap[data-theme="manierismo"]) { background: #eef0ea; }
+
+/* Entrada: marco alargado de corte con filo esmeralda y oro ácido. */
+.mn-hero__art .mm-media {
+  border: 1px solid var(--accent);
+  box-shadow: 0 0 0 6px var(--bg), 0 0 0 7px color-mix(in srgb, var(--highlight) 55%, transparent), var(--shadow-object);
+  animation: mn-stretch 1.3s var(--ease-museum) both;
+}
+.mn-hero__art .mm-media img {
+  animation: mn-drift 1.7s var(--ease-museum) both;
+}
+@keyframes mn-stretch {
+  from { opacity: 0; translate: 0 20px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes mn-drift {
+  from { scale: 1.06; }
+  to { scale: 1; }
+}
+@container (min-width: 1024px) {
+  .cap[data-theme="manierismo"] .cap-hero__title--long {
+    font-size: clamp(3.1rem, 0.7rem + 5.4cqi, 7.2rem);
+  }
+}
+
+/* III · Elegancia extraña: tres pasos anclados con zoom continuo suave ligado a --p. */
+.cap section.mn-pose {
+  position: relative;
+  height: 290svh;
+  padding: 0;
+  background: var(--surface);
+}
+.mn-pose__sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  padding-top: 72px;
+}
+.mn-pose__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6) var(--grid-gutter);
+  align-items: center;
+}
+@container (min-width: 1024px) {
+  .mn-pose__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .mn-pose__text { grid-column: 1 / span 6; }
+  .mn-pose__stage { grid-column: 8 / -1; }
+}
+.mn-pose__text .mm-l { margin: 0 0 var(--space-4); }
+.mn-pose__intro {
+  margin: 0 0 var(--space-5);
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  max-width: 48ch;
+  text-wrap: pretty;
+}
+.mn-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-4);
+  max-width: 46ch;
+}
+.mn-steps li {
+  border-left: 2px solid var(--border);
+  padding-left: var(--space-4);
+  opacity: 0.42;
+  transition: opacity var(--duration-base) var(--ease-museum), border-color var(--duration-base) var(--ease-museum);
+}
+.mn-steps h3 {
+  margin: 0 0 var(--space-1);
+  font: 600 16px/1.3 var(--font-sans);
+  color: var(--ink);
+}
+.mn-steps p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink-muted);
+  text-wrap: pretty;
+}
+.mn-pose[data-step="0"] .mn-steps li:nth-child(1),
+.mn-pose[data-step="1"] .mn-steps li:nth-child(2),
+.mn-pose[data-step="2"] .mn-steps li:nth-child(3) {
+  opacity: 1;
+  border-color: var(--accent);
+}
+
+.mn-pose__stage {
+  width: min(100%, 420px);
+  justify-self: center;
+}
+.mn-pose__frame .mm-media {
+  box-shadow: var(--shadow-object);
+  border: 1px solid var(--border-strong);
+  overflow: hidden;
+}
+.mn-pose__frame .mm-media img {
+  transform-origin: 50% 50%;
+  scale: calc(1.28 - var(--p, 0) * 0.28);
+  translate: 0 calc((1 - var(--p, 0)) * -7%);
+  will-change: scale, translate;
+}
+
+/* IV · Galería horizontal: tensión, espiral y artificio. */
+.cap section.mn-masters {
+  position: relative;
+  height: calc(100svh + var(--overflow, 0px));
+  padding: 0;
+}
+.mn-masters__sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  padding-top: 72px;
+}
+.mn-masters__track { overflow: hidden; }
+.mn-masters__row {
+  display: flex;
+  align-items: center;
+  gap: clamp(2.5rem, 1rem + 5cqi, 6.5rem);
+  width: max-content;
+  padding-inline: var(--page-margin);
+  translate: calc(var(--p, 0) * -1 * var(--overflow, 0px)) 0;
+  will-change: translate;
+}
+.mn-masters__intro { width: min(34ch, 80vw); flex: none; }
+.mn-masters__intro p { font-size: 19px; line-height: 1.6; color: var(--ink-muted); }
+.mn-masters__item {
+  --h: min(50svh, 480px);
+  flex: none;
+  width: min(calc(var(--h) * var(--r)), 68vw);
+  margin: 0;
+  display: grid;
+  gap: var(--space-4);
+}
+.mn-masters__item:nth-child(odd) { margin-top: var(--space-7); }
+.mn-masters__item .mm-media {
+  box-shadow: var(--shadow-object);
+  border: 1px solid var(--border-strong);
+}
+.mn-masters__item .mm-media > img {
+  scale: 1.07;
+  translate: calc((var(--p, 0.5) - 0.5) * -52px) 0;
+}
+.mn-masters__item > p {
+  margin: 0;
+  max-width: 44ch;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  text-wrap: pretty;
+}
+
+/* V · Laboratorio: El canon elástico (MannerLab). */
+.ml-stage {
+  position: relative;
+  width: min(100%, 420px);
+  aspect-ratio: 0.72;
+  max-height: min(54svh, 480px);
+  margin-inline: auto;
+  background: var(--media);
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-object);
+}
+.ml-stage__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transform-origin: 50% 42%;
+  transform: scaleX(var(--sx, 1)) scaleY(var(--sy, 1));
+  filter: hue-rotate(var(--hue, 0deg)) saturate(var(--sat, 100%)) contrast(var(--con, 100%));
+  will-change: transform, filter;
+}
+.ml-ruler {
+  position: absolute;
+  inset: 8% 12px 8% auto;
+  width: 28px;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-left: 1px solid color-mix(in srgb, var(--paper) 75%, transparent);
+  padding-left: 4px;
+}
+.ml-ruler span {
+  font: 600 10px/1 var(--font-mono);
+  color: var(--paper);
+  text-shadow: 0 1px 4px #17211dcc;
+}
+
+.ml-controls {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+.ml-slider { display: grid; gap: var(--space-2); }
+.ml-slider__ends {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font: 500 13px/1.2 var(--font-sans);
+  color: var(--ink-muted);
+}
+.ml-slider__ends output {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--accent-ink);
+}
+.ml-slider input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+/* Pantallas pequeñas y movimiento reducido: sin anclar. */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .cap section.mn-pose,
+  .cap section.mn-masters {
+    height: auto;
+    padding-block: var(--space-9);
+  }
+  .mn-pose__sticky,
+  .mn-masters__sticky {
+    position: static;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+    overflow: visible;
+    display: grid;
+    gap: var(--space-7);
+  }
+  .mn-steps li { opacity: 1; border-color: var(--accent); }
+  .mn-pose__frame .mm-media img { scale: 1; translate: none; }
+  .mn-masters__track { overflow-x: auto; scroll-snap-type: x mandatory; }
+  .mn-masters__row { translate: none; padding-bottom: var(--space-4); }
+  .mn-masters__item { --h: min(44svh, 380px); width: min(calc(var(--h) * var(--r)), 82vw); scroll-snap-align: center; }
+  .mn-masters__item:nth-child(odd) { margin-top: 0; }
+  .mn-masters__item .mm-media > img { scale: 1; translate: none; }
+}
+
+/* Solo movimiento reducido: sin animaciones. */
+@media (prefers-reduced-motion: reduce) {
+  .mn-hero__art .mm-media,
+  .mn-hero__art .mm-media img { animation: none; }
+  .mn-steps li { transition: none; }
+}

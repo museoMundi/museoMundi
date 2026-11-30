@@ -29,7 +29,6 @@ La receta para abrir una sala está en [`04-crear-una-sala.md`](04-crear-una-sal
 
 ## Páginas y funciones sin hacer
 
-- **`/nosotros` (`/en/about`)** no existe: el menú enlaza a ella y da 404. Debería contar la misión, quién lo hace, cómo se financia, la política de imágenes y cómo colaborar.
 - **Donaciones**: el botón «Hacer una donación» del pie y de la portada apunta a `#`. Falta elegir plataforma (Open Collective, GitHub Sponsors, Ko-fi…). El «Muro de Mecenas» está anunciado como «pronto».
 - **Despliegue**: la web no está publicada. El dominio `museomundi.com` está elegido pero hay que confirmar que está comprado. Opciones: Vercel (lo natural con Next 16) o exportación estática (casi todo es estático salvo `proxy.ts`).
 - **Recorrido**: el progreso con círculos solo cuenta la ruta 1; la ruta 2 se muestra sin progreso. Generalizar `JourneyProgress` a varias rutas y añadir la tercera cuando exista.

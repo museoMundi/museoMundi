@@ -36,6 +36,16 @@
   --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.02 0.025' numOctaves='5' seed='13' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.4  0 0 0 0 0.25  0 0 0 0 0.15  0 0 0 0.45 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .2; --texture-blend: multiply;
   --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Crect x='7' y='7' width='10' height='10' fill='%239e2a1f' stroke='%23faf4e8' stroke-width='1.5' transform='rotate(12 12 12)'/%3E%3C/svg%3E") 12 12, auto;
 }
+[data-theme="bizantino"] {
+  --font-epoch: var(--font-barroco); --epoch-weight: 400; --epoch-style: normal; --epoch-tracking: -0.01em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Crect x='1' y='1' width='4' height='4' fill='%23e5be62' fill-opacity='.12'/%3E%3Crect x='7' y='7' width='4' height='4' fill='%23e5be62' fill-opacity='.09'/%3E%3C/svg%3E"); --texture-opacity: .65; --texture-blend: screen;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Crect x='6' y='6' width='12' height='12' fill='%23c89b3c' stroke='%23f4ebd8' stroke-width='1.4' transform='rotate(45 12 12)'/%3E%3C/svg%3E") 12 12, auto;
+}
+[data-theme="romanico"] {
+  --font-epoch: var(--font-barroco); --epoch-weight: 400; --epoch-style: normal; --epoch-tracking: -0.01em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.024 0.032' numOctaves='4' seed='71' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.32  0 0 0 0 0.24  0 0 0 0 0.16  0 0 0 0.36 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .24; --texture-blend: multiply;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M5 19 V12 A7 7 0 0 1 19 12 V19 Z' fill='none' stroke='%238f2e22' stroke-width='2'/%3E%3C/svg%3E") 12 12, auto;
+}
 [data-theme="gotico"] {
   --font-epoch: var(--font-barroco); --epoch-weight: 400; --epoch-style: normal; --epoch-tracking: -0.01em;
   --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.015 0.02' numOctaves='4' seed='21' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.55  0 0 0 0 0.55  0 0 0 0 0.75  0 0 0 0.4 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .1; --texture-blend: screen;
@@ -46,10 +56,55 @@
   --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018 0.022' numOctaves='4' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1  0 0 0 0 0.08  0 0 0 0 0.06  0 0 0 0.9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .16; --texture-blend: multiply;
   --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='7' fill='none' stroke='%23203f8d' stroke-width='1.5'/%3E%3Cpath d='M12 2v20M2 12h20' stroke='%23203f8d' stroke-width='1'/%3E%3C/svg%3E") 12 12, auto;
 }
+[data-theme="manierismo"] {
+  --font-epoch: var(--font-impresionismo); --epoch-weight: 400; --epoch-opsz: 96; --epoch-style: italic; --epoch-tracking: -0.02em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='380' height='380'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.016 0.04' numOctaves='3' seed='83' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.12  0 0 0 0 0.28  0 0 0 0 0.22  0 0 0 0.25 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .2; --texture-blend: multiply;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M12 3 C17 6 7 11 12 15 C16 18 10 21 12 21' fill='none' stroke='%231d5c4b' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") 12 12, auto;
+}
 [data-theme="barroco"] {
   --font-epoch: var(--font-barroco); --epoch-weight: 400; --epoch-style: normal; --epoch-tracking: -0.01em;
   --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='6' height='6'%3E%3Crect width='6' height='3' fill='%23000' fill-opacity='.06'/%3E%3Crect width='3' height='6' fill='%23000' fill-opacity='.05'/%3E%3C/svg%3E"); --texture-opacity: .9; --texture-blend: screen;
   --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='%23e8a33d' fill-opacity='.25'/%3E%3Ccircle cx='12' cy='12' r='3.5' fill='%23f6e9d4'/%3E%3C/svg%3E") 12 12, auto;
+}
+[data-theme="ukiyoe"] {
+  --font-epoch: var(--font-display); --epoch-weight: 420; --epoch-opsz: 72; --epoch-style: normal; --epoch-tracking: -0.025em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.014 0.45' numOctaves='3' seed='91' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.42  0 0 0 0 0.36  0 0 0 0 0.24  0 0 0 0.24 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .26; --texture-blend: multiply;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Crect x='6' y='6' width='12' height='12' rx='1.5' fill='%23b83a28' stroke='%23fbf8f0' stroke-width='1.5'/%3E%3C/svg%3E") 12 12, auto;
+}
+[data-theme="rococo"] {
+  --font-epoch: var(--font-renacimiento); --epoch-weight: 400; --epoch-style: italic; --epoch-tracking: -0.015em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.025 0.04' numOctaves='3' seed='17' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.55  0 0 0 0 0.36  0 0 0 0 0.34  0 0 0 0.28 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .22; --texture-blend: multiply;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M12 4 C16 4 18 8 15 12 C12 16 14 20 12 20 C8 20 6 16 9 12 C12 8 10 4 12 4 Z' fill='%23a63d58' fill-opacity='.75' stroke='%23c89d4e' stroke-width='1.3'/%3E%3C/svg%3E") 12 12, auto;
+}
+[data-theme="neoclasicismo"] {
+  --font-epoch: var(--font-impresionismo); --epoch-weight: 500; --epoch-opsz: 96; --epoch-style: normal; --epoch-tracking: -0.01em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.008 0.025' numOctaves='3' seed='31' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.2  0 0 0 0 0.22  0 0 0 0 0.25  0 0 0 0.22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .18; --texture-blend: multiply;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M12 3 L20 19 H4 Z' fill='none' stroke='%231d3b66' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='13' r='2' fill='%238f2d24'/%3E%3C/svg%3E") 12 12, auto;
+}
+[data-theme="romanticismo"] {
+  --font-epoch: var(--font-display); --epoch-weight: 360; --epoch-opsz: 72; --epoch-style: italic; --epoch-tracking: -0.025em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='460' height='460'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012 0.018' numOctaves='4' seed='41' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.65  0 0 0 0 0.7  0 0 0 0 0.78  0 0 0 0.35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .11; --texture-blend: screen;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M15 5 A7 7 0 1 0 19 16 A5.5 5.5 0 1 1 15 5 Z' fill='%23e3b25a'/%3E%3C/svg%3E") 12 12, auto;
+}
+[data-theme="realismo"] {
+  --font-epoch: var(--font-display); --epoch-weight: 500; --epoch-opsz: 72; --epoch-style: normal; --epoch-tracking: -0.02em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65 0.08' numOctaves='2' seed='53' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.25  0 0 0 0 0.2  0 0 0 0 0.14  0 0 0 0.35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .24; --texture-blend: multiply;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M5 9V5h4M15 5h4v4M19 15v4h-4M9 19H5v-4' fill='none' stroke='%237a3e26' stroke-width='2'/%3E%3C/svg%3E") 12 12, auto;
+}
+[data-theme="simbolismo"] {
+  --font-epoch: var(--font-renacimiento); --epoch-weight: 400; --epoch-style: italic; --epoch-tracking: -0.015em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='440' height='440'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.014 0.022' numOctaves='4' seed='61' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.58  0 0 0 0 0.44  0 0 0 0 0.78  0 0 0 0.32 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .12; --texture-blend: screen;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M12 4 L14 10 L20 12 L14 14 L12 20 L10 14 L4 12 L10 10 Z' fill='%23d4b16a'/%3E%3C/svg%3E") 12 12, auto;
+}
+[data-theme="artnouveau"] {
+  --font-epoch: var(--font-renacimiento); --epoch-weight: 400; --epoch-style: italic; --epoch-tracking: -0.015em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.02 0.032' numOctaves='3' seed='97' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.25  0 0 0 0 0.34  0 0 0 0 0.24  0 0 0 0.22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .22; --texture-blend: multiply;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M12 3 C17 7 17 15 12 21 C7 15 7 7 12 3 Z' fill='%231c4f44' fill-opacity='.85' stroke='%23b5862c' stroke-width='1.4'/%3E%3C/svg%3E") 12 12, auto;
+}
+[data-theme="fauvismo"] {
+  --font-epoch: var(--font-postimpresionismo); --epoch-weight: 650; --epoch-opsz: 144; --epoch-style: normal; --epoch-tracking: -0.025em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.03 0.04' numOctaves='3' seed='103' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.72  0 0 0 0 0.28  0 0 0 0 0.14  0 0 0 0.16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .18; --texture-blend: multiply;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='6.5' fill='%23cf341c' stroke='%230f7a5a' stroke-width='2'/%3E%3C/svg%3E") 12 12, auto;
 }
 [data-theme="impresionismo"] {
   --font-epoch: var(--font-impresionismo); --epoch-weight: 400; --epoch-opsz: 96; --epoch-style: italic; --epoch-tracking: -0.02em;

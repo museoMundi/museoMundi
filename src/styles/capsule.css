@@ -71,7 +71,7 @@ html:has(.cap[data-theme="postimpresionismo"]) { background: #f6edd2; }
   background: linear-gradient(90deg, color-mix(in srgb, var(--bg) 96%, transparent) 0%, color-mix(in srgb, var(--bg) 86%, transparent) 34%, transparent 70%);
   opacity: clamp(0, calc(var(--p, 0) * 2.4 - 0.35), 1);
 }
-.cap-zoom__text { position: relative; z-index: 1; align-self: center; opacity: clamp(0, calc(var(--p, 0) * 2.6 - 0.6), 1); translate: 0 calc((1 - min(1, var(--p, 0) * 2)) * 48px); }
+.cap-zoom__text { position: relative; z-index: 1; align-self: center; padding-block: calc(76px + var(--space-4)) var(--space-5); opacity: clamp(0, calc(var(--p, 0) * 2.6 - 0.6), 1); translate: 0 calc((1 - min(1, var(--p, 0) * 2)) * 48px); }
 .cap-zoom__text > * { max-width: 34ch; }
 .cap-zoom__text .mm-l { max-width: 14ch; }
 .cap-zoom__text .mm-credit { color: var(--ink-muted); margin-top: var(--space-4); }
@@ -170,7 +170,8 @@ html:has(.cap[data-theme="postimpresionismo"]) { background: #f6edd2; }
   .cap-zoom__img .mm-media { aspect-ratio: 4 / 3; height: auto; }
   .cap-zoom__img .mm-media > img { scale: 1; }
   .cap-zoom__img::after { display: none; }
-  .cap-zoom__text { opacity: 1; translate: none; }
+  .cap-zoom__text { opacity: 1; translate: none; padding-block: 0; }
+  .cap-zoom__card { max-height: none; overflow-y: visible; }
   .cap-light__frame { width: 100%; }
   .cap-light__veil { display: none; }
   .cap-light__steps li { opacity: 1; }
@@ -206,13 +207,15 @@ html:has(.cap[data-theme="postimpresionismo"]) { background: #f6edd2; }
 /* El texto del zoom va en una cartela sólida del color de la sala: se lee sobre cualquier zona de la obra. */
 .cap-zoom__text { max-width: none; }
 .cap-zoom__card {
-  max-width: 40ch; padding: var(--space-6) var(--space-6) var(--space-5);
+  max-width: min(46ch, 100%); max-height: calc(100svh - 104px); overflow-y: auto;
+  padding: var(--space-5) var(--space-6);
   background: color-mix(in srgb, var(--bg) 94%, transparent); color: var(--ink);
   backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
   box-shadow: var(--shadow-object);
 }
-.cap-zoom__card .mm-l { font-size: clamp(2rem, 1.4rem + 2.2cqi, 3.6rem); }
-.cap-zoom__card p { color: var(--ink); }
+.cap-zoom__card .mm-l { font-size: clamp(1.9rem, 1.3rem + 2cqi, 3.2rem); margin-bottom: var(--space-3); }
+.cap-zoom__card p { color: var(--ink); font-size: clamp(15px, 14px + 0.25cqi, 17px); line-height: 1.55; margin: 0 0 0.85em; }
+.cap-zoom__card .mm-credit { margin: var(--space-3) 0 0; }
 .cap-zoom__img::after { display: none; }
 
 /* Lienzos de puntos (DotsCanvas): encima de la obra, en su mismo marco y con su misma escala. */

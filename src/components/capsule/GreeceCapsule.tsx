@@ -79,6 +79,24 @@ export function GreeceCapsule({ lang }: { lang: Locale }) {
         </div>
       </section>
 
+      {/* ── Zoom anclado: Eros dormido y la emoción helenística ── */}
+      <section className="cap-zoom" aria-labelledby="cap-gr-zoom" data-progress="pin" style={v({ "--focus": c.zoom.zoomFocus })}>
+        <div className="cap-zoom__sticky">
+          <div className="cap-zoom__img">
+            <Artwork slug={c.zoom.work} lang={lang} sizes="100vw" ratio="auto" focus={c.zoom.zoomFocus} caption="none" />
+          </div>
+          <div className="mm-wrap cap-zoom__text">
+            <div className="cap-zoom__card">
+              <Split as="h2" id="cap-gr-zoom" html={c.zoom.title[lang]} className="mm-epoch-title mm-l" />
+              <Paras list={c.zoom.paragraphs} lang={lang} />
+              <p className="mm-credit">
+                {getWork(c.zoom.work).artist[lang]}, <i>{getWork(c.zoom.work).title[lang]}</i>, {getWork(c.zoom.work).date[lang]} · {getWork(c.zoom.work).museum}
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ── II · El laboratorio del contrapposto ── */}
       <section className="cap-lab" aria-labelledby="cap-lab">
         <div className="mm-wrap cap-lab__grid">

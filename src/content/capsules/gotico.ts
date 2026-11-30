@@ -45,6 +45,26 @@ export const gotico = {
     ] as { title: L; text: L }[],
   },
 
+  /** Zoom anclado: Giotto devuelve peso y emoción humana a la pintura. */
+  zoom: {
+    title: {
+      es: "Cuando los cuerpos recuperaron el <em>peso</em>.",
+      en: "When bodies regained their <em>weight</em>.",
+    },
+    work: "giotto-adoracion",
+    zoomFocus: "52% 48%",
+    paragraphs: [
+      {
+        es: "Mientras el norte de Europa levantaba catedrales de vidrio, en la Italia de comienzos del siglo XIV Giotto di Bondone dio un vuelco a la pintura: devolvió volumen, sombra y gravedad a las figuras.",
+        en: "While northern Europe raised cathedrals of glass, in early fourteenth-century Italy Giotto di Bondone overturned painting: he gave figures back volume, shadow and gravity.",
+      },
+      {
+        es: "En su Adoración de los Magos (c. 1320), un rey se arrodilla y besa el pie del Niño mientras los camellos miran con curiosidad. Los personajes pisan el suelo de verdad: falta apenas un paso para el Renacimiento.",
+        en: "In his Adoration of the Magi (c. 1320), a king kneels to kiss the Child’s foot while camels peer in curiosity. The figures stand on real ground: the Renaissance is only one step away.",
+      },
+    ] as L[],
+  },
+
   /** II · El laboratorio: la vidriera y el sol. */
   lab: {
     title: { es: "Una pared hecha de <em>luz</em>.", en: "A wall made of <em>light</em>." },

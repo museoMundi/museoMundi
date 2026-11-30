@@ -1,0 +1,206 @@
+/* Museo Mundi · nosotros (/nosotros, /en/about): qué es el museo, qué defiende y cómo sumarse.
+   Mismo motor que el resto: .is-in para las entradas y --p (0 → 1) para lo ligado al scroll.
+   Cada var(--p, X) lleva como respaldo el estado de reposo (sin JS o con movimiento reducido). */
+
+.ab { padding-top: 72px; }
+
+/* ───────── Entrada ───────── */
+.ab-intro { padding-block: var(--space-9) var(--space-7); display: grid; gap: var(--space-6) var(--grid-gutter); align-items: end; }
+.ab-intro__title { margin: 0; max-width: 11ch; }
+.ab-intro__lead { margin: 0; max-width: 40ch; }
+@container (min-width: 1024px) {
+  .ab-intro { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .ab-intro__title { grid-column: 1 / span 8; }
+  .ab-intro__lead { grid-column: 9 / -1; padding-bottom: var(--space-3); }
+}
+
+/* ───────── Galería de rostros: retratos colgados a la misma altura, del s. I al XX.
+   Al bajar, la fila avanza en el tiempo y el raíl de abajo se dibuja: recorres dieciocho siglos. ───────── */
+.ab-faces {
+  --h: clamp(230px, 8rem + 14vw, 400px);
+  --k: clamp(0, calc((var(--p, 0) - 0.3) / 0.55), 1);
+  padding-block: 0 var(--space-9);
+}
+.ab-faces__track { overflow: hidden; padding: var(--space-8) var(--page-margin) var(--space-2); outline-offset: -4px; }
+.ab-faces__row {
+  list-style: none; margin: 0; padding: 0; display: flex; align-items: flex-start;
+  gap: clamp(1.5rem, 0.8rem + 2.4cqi, 4rem); width: max-content;
+  translate: calc(var(--k) * min(0px, 100cqi - 100% - 2 * var(--page-margin))) 0;
+  will-change: translate;
+}
+.ab-face { position: relative; flex: none; width: calc(var(--h) * var(--r)); display: grid; gap: var(--space-1); }
+/* Luz cenital de sala sobre cada cuadro. */
+.ab-face::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  left: -30%; right: -30%; top: calc(var(--space-8) * -1); height: 80%;
+  background: radial-gradient(ellipse 50% 50% at 50% 34%, color-mix(in srgb, var(--highlight) 18%, transparent), transparent 100%);
+}
+.ab-face .mm-media { box-shadow: var(--shadow-object); }
+.ab-face .mm-media > img { transition: scale 1400ms var(--ease-museum); }
+@media (hover: hover) and (pointer: fine) { .ab-face:hover .mm-media > img { scale: 1.05; } }
+.ab-face__date { margin: var(--space-3) 0 0; font: italic 400 19px/1.2 var(--font-display); color: var(--ink); }
+.ab-face__who { margin: 0; font: 500 13px/1.35 var(--font-sans); color: var(--ink-muted); max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* Los retratos entran escalonados, como si se encendieran las luces de la sala de izquierda a derecha. */
+.js .ab-face.mm-reveal { transition-delay: calc(200ms + var(--i, 0) * 110ms); }
+
+.ab-faces__foot { display: grid; gap: var(--space-5); padding-top: var(--space-6); }
+.ab-faces__rail { position: relative; display: block; height: 1px; background: var(--border); }
+.ab-faces__rail::after { content: ""; position: absolute; inset: 0; background: var(--ink); transform-origin: left; transform: scaleX(calc(0.06 + var(--k) * 0.94)); }
+.ab-faces__note { margin: 0; font: italic 400 clamp(1.25rem, 1.1rem + 0.5cqi, 1.6rem)/1.3 var(--font-display); color: var(--ink-muted); max-width: 34ch; }
+
+@media (max-width: 900px), (prefers-reduced-motion: reduce) {
+  .ab-faces { --h: clamp(220px, 58vw, 340px); }
+  .ab-faces__track { overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--page-margin); padding-bottom: var(--space-4); }
+  .ab-faces__row { translate: none; padding-right: var(--page-margin); }
+  .ab-face { scroll-snap-align: start; }
+  .ab-faces__rail::after { transform: none; }
+}
+
+/* ───────── Misión: la frase se entinta al leerla ───────── */
+.ab-mission { padding-block: var(--space-10); display: grid; gap: var(--space-7) var(--grid-gutter); align-items: start; border-top: 1px solid var(--border); }
+.ab-mission__title { margin: 0; font-size: clamp(2.4rem, 1.3rem + 3.8cqi, 5.6rem); line-height: 1.02; max-width: 16ch; }
+.ab-mission__art { width: 100%; max-width: 420px; translate: 0 calc((0.5 - var(--p, 0.5)) * 110px); }
+.ab-mission__body { margin: 0; }
+.ab-mission__body p:last-child { margin-bottom: 0; }
+@container (min-width: 1024px) {
+  .ab-mission { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .ab-mission__title { grid-column: 1 / span 8; grid-row: 1; }
+  .ab-mission__art { grid-column: 9 / -1; grid-row: 1 / span 2; justify-self: end; margin-top: var(--space-9); }
+  .ab-mission__body { grid-column: 2 / span 6; grid-row: 2; }
+}
+@container (max-width: 1023px) { .ab-mission__art { max-width: 70%; justify-self: end; } }
+
+/* ───────── Principios: sección anclada, cinco pasos ───────── */
+.ab-pr { position: relative; height: 440svh; background: var(--surface); }
+.ab-pr__sticky { position: sticky; top: 0; height: 100svh; min-height: 720px; display: grid; align-content: center; padding-top: 72px; overflow: hidden; }
+.ab-pr__grid { display: grid; gap: var(--space-8) var(--grid-gutter); align-items: center; }
+@container (min-width: 1024px) {
+  .ab-pr__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .ab-pr__copy { grid-column: 1 / span 5; }
+  .ab-pr__stage { grid-column: 7 / -1; }
+}
+.ab-pr__copy .mm-epoch-title { margin: 0 0 var(--space-6); }
+.ab-pr__list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-3); }
+.ab-pr__item {
+  display: grid; grid-template-columns: 3.2rem 1fr; gap: var(--space-3);
+  padding-top: var(--space-3); border-top: 1px solid var(--border); opacity: 0.34;
+  transition: opacity var(--duration-slow) var(--ease-museum), border-color var(--duration-slow);
+}
+.ab-pr__item h3 { margin: 0 0 var(--space-2); font: 400 clamp(1.4rem, 1.2rem + 0.6cqi, 1.9rem)/1.08 var(--font-display); font-variation-settings: 'opsz' 36; letter-spacing: -0.01em; }
+.ab-pr__item p { margin: 0; color: var(--ink-muted); max-width: 42ch; max-height: 0; overflow: hidden; opacity: 0; transition: max-height var(--duration-slow) var(--ease-museum), opacity var(--duration-slow) var(--ease-museum); }
+.ab-pr__num { font: italic 400 30px/1 var(--font-display); color: var(--accent-ink); padding-top: 2px; }
+.ab-pr__thumb { display: none; }
+.ab-pr[data-step="0"] .ab-pr__item:nth-child(1),
+.ab-pr[data-step="1"] .ab-pr__item:nth-child(2),
+.ab-pr[data-step="2"] .ab-pr__item:nth-child(3),
+.ab-pr[data-step="3"] .ab-pr__item:nth-child(4),
+.ab-pr[data-step="4"] .ab-pr__item:nth-child(5) { opacity: 1; border-top-color: var(--ink); }
+.ab-pr[data-step="0"] .ab-pr__item:nth-child(1) p,
+.ab-pr[data-step="1"] .ab-pr__item:nth-child(2) p,
+.ab-pr[data-step="2"] .ab-pr__item:nth-child(3) p,
+.ab-pr[data-step="3"] .ab-pr__item:nth-child(4) p,
+.ab-pr[data-step="4"] .ab-pr__item:nth-child(5) p { max-height: 9em; opacity: 1; }
+
+/* Escenario: cada obra sube como un telón sobre la anterior, que queda debajo. */
+.ab-pr__stage { position: relative; height: min(70svh, 720px); }
+.ab-pr__panel {
+  position: absolute; inset: 0; z-index: var(--i); background: var(--surface);
+  clip-path: inset(100% 0 0 0); transition: clip-path 1300ms var(--ease-curtain);
+}
+.ab-pr__panel .mm-artwork-fig { height: 100%; grid-template-rows: minmax(0, 1fr) auto; }
+.ab-pr__panel .mm-media { aspect-ratio: auto; height: 100%; box-shadow: var(--shadow-object); }
+.ab-pr__panel .mm-media > img { scale: 1.16; transition: scale 1800ms var(--ease-museum); }
+.ab-pr[data-step="0"] .ab-pr__panel:nth-child(-n+1),
+.ab-pr[data-step="1"] .ab-pr__panel:nth-child(-n+2),
+.ab-pr[data-step="2"] .ab-pr__panel:nth-child(-n+3),
+.ab-pr[data-step="3"] .ab-pr__panel:nth-child(-n+4),
+.ab-pr[data-step="4"] .ab-pr__panel:nth-child(-n+5) { clip-path: inset(0); }
+.ab-pr[data-step="0"] .ab-pr__panel:nth-child(-n+1) .mm-media > img,
+.ab-pr[data-step="1"] .ab-pr__panel:nth-child(-n+2) .mm-media > img,
+.ab-pr[data-step="2"] .ab-pr__panel:nth-child(-n+3) .mm-media > img,
+.ab-pr[data-step="3"] .ab-pr__panel:nth-child(-n+4) .mm-media > img,
+.ab-pr[data-step="4"] .ab-pr__panel:nth-child(-n+5) .mm-media > img { scale: 1; }
+
+.ab-pr__bar { position: absolute; left: 0; right: 0; bottom: var(--space-6); height: 1px; }
+.ab-pr__bar::before, .ab-pr__bar span { content: ""; position: absolute; left: var(--page-margin); right: var(--page-margin); height: 1px; background: var(--border); }
+.ab-pr__bar span { background: var(--accent-ink); transform-origin: left; transform: scaleX(var(--p, 0)); }
+
+/* Móvil y movimiento reducido: sin anclar; cada principio con su obra debajo. */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .ab-pr { height: auto; padding-block: var(--space-10); }
+  .ab-pr__sticky { position: static; height: auto; min-height: 0; padding-top: 0; overflow: visible; }
+  .ab-pr__stage, .ab-pr__bar { display: none; }
+  .ab-pr__list { gap: var(--space-7); }
+  .ab-pr__item, .ab-pr[data-step] .ab-pr__item { opacity: 1; border-top-color: var(--ink); }
+  .ab-pr__item p, .ab-pr[data-step] .ab-pr__item p { max-height: none; opacity: 1; }
+  .ab-pr__thumb { display: grid; margin-top: var(--space-5); }
+}
+
+/* ───────── El museo hoy: cifras dichas como una frase de cartel de sala ───────── */
+.ab-today { padding-block: var(--space-10); display: grid; justify-items: center; gap: var(--space-6); text-align: center; }
+.ab-today::before { content: ""; width: 1px; height: var(--space-8); background: var(--border-strong); }
+.ab-today__line { margin: 0; font-size: clamp(2rem, 1.1rem + 3cqi, 4.4rem); line-height: 1.1; max-width: 21ch; text-wrap: balance; font-variant-numeric: oldstyle-nums proportional-nums; }
+.ab-today__line .sw__em { font-variant-numeric: lining-nums; }
+.ab-today__zero { margin: 0; font: italic 400 clamp(1.2rem, 1.05rem + 0.5cqi, 1.55rem)/1.35 var(--font-display); color: var(--ink-muted); }
+
+/* ───────── De dónde salen las obras ───────── */
+.ab-works { padding-block: var(--space-10); border-top: 1px solid var(--border); }
+.ab-works__grid { display: grid; gap: var(--space-8) var(--grid-gutter); align-items: center; }
+.ab-works__art { translate: 0 calc((0.5 - var(--p, 0.5)) * 70px); }
+.ab-works__copy { display: grid; gap: var(--space-5); }
+.ab-works__copy .mm-l { margin: 0; max-width: 12ch; }
+.ab-works__copy .mm-lead { max-width: 44ch; }
+@container (min-width: 1024px) {
+  .ab-works__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .ab-works__art { grid-column: 1 / span 5; }
+  .ab-works__copy { grid-column: 7 / -1; }
+}
+.ab-sources { margin: var(--space-3) 0 0; display: grid; }
+.ab-sources div { display: grid; gap: var(--space-1); padding-block: var(--space-4); border-top: 1px solid var(--border); }
+.ab-sources div:last-child { border-bottom: 1px solid var(--border); }
+.ab-sources dt { font: 400 clamp(1.4rem, 1.2rem + 0.6cqi, 1.9rem)/1.1 var(--font-display); font-variation-settings: 'opsz' 36; }
+.ab-sources dd { margin: 0; color: var(--ink-muted); max-width: 48ch; text-wrap: pretty; }
+
+/* ───────── Quién lo hace ───────── */
+.ab-people { padding-block: var(--space-10); background: var(--surface); }
+.ab-people__grid { display: grid; gap: var(--space-8) var(--grid-gutter); align-items: start; }
+.ab-people__copy { display: grid; gap: var(--space-5); justify-items: start; }
+.ab-people__copy .mm-l { margin: 0; }
+.ab-people__copy .mm-body p:last-child { margin-bottom: 0; }
+.ab-people__ways-title { margin: var(--space-5) 0 0; font: italic 400 clamp(1.2rem, 1.05rem + 0.5cqi, 1.5rem)/1.2 var(--font-display); color: var(--accent-ink); }
+.ab-ways { list-style: none; margin: 0; padding: 0; display: grid; width: 100%; }
+.ab-ways li { display: grid; gap: var(--space-1); padding-block: var(--space-4); border-top: 1px solid color-mix(in srgb, var(--border-strong) 45%, transparent); }
+.ab-ways li:last-child { border-bottom: 1px solid color-mix(in srgb, var(--border-strong) 45%, transparent); }
+.ab-ways strong { font: 400 clamp(1.35rem, 1.15rem + 0.6cqi, 1.8rem)/1.1 var(--font-display); }
+.ab-ways p { margin: 0; color: var(--ink-muted); max-width: 46ch; }
+.ab-people__copy .lp-hero__ctas { margin-top: var(--space-3); }
+.ab-people__art { margin: 0; display: grid; gap: var(--space-3); }
+.ab-people__note { margin: 0; font: italic 400 18px/1.4 var(--font-display); color: var(--ink); max-width: 36ch; }
+@container (min-width: 1024px) {
+  .ab-people__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .ab-people__copy { grid-column: 1 / span 6; }
+  /* La foto se queda en su sitio mientras se leen las formas de ayudar. */
+  .ab-people__art { grid-column: 8 / -1; position: sticky; top: calc(72px + var(--space-7)); }
+  .ab-people__art .mm-media { aspect-ratio: auto; height: min(calc(100svh - 72px - 300px), 700px); min-height: 420px; }
+}
+
+/* ───────── Cierre ───────── */
+.ab-close { padding-block: var(--space-10); display: grid; gap: var(--space-8) var(--grid-gutter); align-items: center; }
+.ab-close__copy { display: grid; gap: var(--space-5); justify-items: start; }
+.ab-close .mm-xl { margin: 0; max-width: 12ch; }
+.ab-close .mm-lead { max-width: 40ch; }
+/* Dos figuras de espaldas mirando la luna: el visitante, al salir. */
+.ab-close__art { width: 100%; max-width: 520px; justify-self: end; translate: 0 calc((0.5 - var(--p, 0.5)) * 80px); }
+@container (min-width: 1024px) {
+  .ab-close { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .ab-close__copy { grid-column: 1 / span 6; }
+  .ab-close__art { grid-column: 8 / -1; }
+}
+@container (max-width: 1023px) { .ab-close__art { max-width: 80%; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .ab-mission__art, .ab-works__art, .ab-close__art { translate: none; }
+}
+
+/* Sin palabras sueltas al final de los párrafos cortos. */
+.ab-faces__note, .ab-ways p, .ab-pr__item p, .ab-people__note, .ab-mission__body p { text-wrap: pretty; }

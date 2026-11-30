@@ -1,0 +1,312 @@
+/* ═════════════════ Sala del Neoclasicismo ═════════════════ */
+html:has(.cap[data-theme="neoclasicismo"]) { background: #f4f2ec; }
+
+/* Entrada: doble filete arquitectónico, sin adornos. */
+.neo-hero__art .mm-media {
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 0 0 8px var(--bg), 0 0 0 9px var(--border), var(--shadow-object);
+  animation: neo-settle 1.1s var(--ease-museum) both;
+}
+.neo-hero__art .mm-media img {
+  animation: neo-calm 1.4s var(--ease-museum) both;
+}
+@keyframes neo-settle {
+  from { opacity: 0; translate: 0 16px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes neo-calm {
+  from { scale: 1.04; }
+  to { scale: 1; }
+}
+@container (min-width: 1024px) {
+  .cap[data-theme="neoclasicismo"] .cap-hero__title--long {
+    font-size: clamp(3rem, 0.5rem + 5.2cqi, 6.8rem);
+  }
+}
+
+/* II · El friso de piedra: tres pasos anclados sobre La muerte de Sócrates. */
+.cap section.neo-frieze {
+  position: relative;
+  height: 290svh;
+  padding: 0;
+  background: var(--surface);
+}
+.neo-frieze__sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  padding-top: 72px;
+}
+.neo-frieze__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6) var(--grid-gutter);
+  align-items: center;
+}
+@container (min-width: 1024px) {
+  .neo-frieze__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .neo-frieze__text { grid-column: 1 / span 5; }
+  .neo-frieze__stage { grid-column: 7 / -1; }
+}
+.neo-frieze__text .mm-l { margin: 0 0 var(--space-4); }
+.neo-frieze__intro {
+  margin: 0 0 var(--space-5);
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  max-width: 46ch;
+  text-wrap: pretty;
+}
+.neo-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-4);
+  max-width: 44ch;
+}
+.neo-steps li {
+  border-left: 2px solid var(--border);
+  padding-left: var(--space-4);
+  opacity: 0.42;
+  transition: opacity var(--duration-base) var(--ease-museum), border-color var(--duration-base) var(--ease-museum);
+}
+.neo-steps h3 {
+  margin: 0 0 var(--space-1);
+  font: 600 16px/1.3 var(--font-sans);
+  color: var(--ink);
+}
+.neo-steps p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink-muted);
+  text-wrap: pretty;
+}
+.neo-frieze[data-step="0"] .neo-steps li:nth-child(1),
+.neo-frieze[data-step="1"] .neo-steps li:nth-child(2),
+.neo-frieze[data-step="2"] .neo-steps li:nth-child(3) {
+  opacity: 1;
+  border-color: var(--accent);
+}
+
+.neo-frieze__stage { width: 100%; }
+.neo-frieze__frame { position: relative; }
+.neo-frieze__frame .mm-media {
+  box-shadow: var(--shadow-object);
+  border: 1px solid var(--border-strong);
+}
+.neo-frieze__svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.neo-svg-wall,
+.neo-svg-tri,
+.neo-svg-split {
+  fill: none;
+  stroke-linecap: square;
+  opacity: 0;
+  transition: opacity var(--duration-base) var(--ease-museum), stroke-dashoffset var(--duration-slow) var(--ease-museum);
+}
+.neo-svg-wall {
+  stroke: #fbfaf7;
+  stroke-width: 2;
+  stroke-dasharray: 8 6;
+  filter: drop-shadow(0 1px 4px #17191cb3);
+}
+.neo-svg-tri {
+  stroke: #e3c27a;
+  stroke-width: 3;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  filter: drop-shadow(0 2px 6px #17191ccc);
+}
+.neo-svg-split {
+  stroke: #fbfaf7;
+  stroke-width: 1.8;
+  filter: drop-shadow(0 1px 4px #17191cb3);
+}
+.neo-frieze[data-step="0"] .neo-svg-wall { opacity: 0.92; }
+.neo-frieze[data-step="1"] .neo-svg-wall { opacity: 0.25; }
+.neo-frieze[data-step="1"] .neo-svg-tri,
+.neo-frieze[data-step="2"] .neo-svg-tri { opacity: 1; stroke-dashoffset: 0; }
+.neo-frieze[data-step="2"] .neo-svg-split { opacity: 0.9; }
+
+/* III · Galería horizontal: cuatro formas del ideal clásico. */
+.cap section.neo-ideals {
+  position: relative;
+  height: calc(100svh + var(--overflow, 0px));
+  padding: 0;
+}
+.neo-ideals__sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  padding-top: 72px;
+}
+.neo-ideals__track { overflow: hidden; }
+.neo-ideals__row {
+  display: flex;
+  align-items: center;
+  gap: clamp(2.5rem, 1rem + 5cqi, 6.5rem);
+  width: max-content;
+  padding-inline: var(--page-margin);
+  translate: calc(var(--p, 0) * -1 * var(--overflow, 0px)) 0;
+  will-change: translate;
+}
+.neo-ideals__intro { width: min(34ch, 80vw); flex: none; }
+.neo-ideals__intro p { font-size: 19px; line-height: 1.6; color: var(--ink-muted); }
+.neo-ideals__item {
+  --h: min(50svh, 500px);
+  flex: none;
+  width: calc(var(--h) * var(--r));
+  margin: 0;
+  display: grid;
+  gap: var(--space-4);
+}
+.neo-ideals__item:nth-child(odd) { margin-top: var(--space-7); }
+.neo-ideals__item .mm-media {
+  box-shadow: var(--shadow-object);
+  border: 1px solid var(--border);
+}
+.neo-ideals__item .mm-media > img {
+  scale: 1.07;
+  translate: calc((var(--p, 0.5) - 0.5) * -52px) 0;
+}
+.neo-ideals__item > p {
+  margin: 0;
+  max-width: 44ch;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  text-wrap: pretty;
+}
+
+/* IV · Laboratorio: El dibujo manda (Sobel sobre papel verjurado ↔ óleo). */
+.ll-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: var(--r, 1.52);
+  max-height: min(56svh, 500px);
+  margin-inline: auto;
+  background: var(--media);
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-object);
+}
+.ll-stage__img,
+.ll-stage__canvas,
+.ll-stage__grid {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.ll-stage__img,
+.ll-stage__canvas { object-fit: cover; }
+.ll-stage__canvas { opacity: 0; transition: opacity var(--duration-base) var(--ease-museum); }
+.ll-stage__canvas.is-ready { opacity: 1; }
+.ll-stage__grid {
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--duration-base) var(--ease-museum);
+}
+.ll-stage__grid.is-on { opacity: 1; }
+
+.ll-controls {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+.ll-slider { display: grid; gap: var(--space-2); }
+.ll-slider__ends {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font: 500 13px/1.2 var(--font-sans);
+  color: var(--ink-muted);
+}
+.ll-slider__ends output {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--accent-ink);
+}
+.ll-slider input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.ll-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.ll-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 6px 14px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-raised);
+  color: var(--ink);
+  font: 500 13px/1.2 var(--font-sans);
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-museum), border-color var(--duration-fast), color var(--duration-fast);
+}
+.ll-toggle:hover { border-color: var(--ink); }
+.ll-toggle[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: var(--accent);
+}
+
+/* Pantallas pequeñas y movimiento reducido: sin anclar. */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .cap section.neo-frieze,
+  .cap section.neo-ideals {
+    height: auto;
+    padding-block: var(--space-9);
+  }
+  .neo-frieze__sticky,
+  .neo-ideals__sticky {
+    position: static;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+    overflow: visible;
+    display: grid;
+    gap: var(--space-7);
+  }
+  .neo-steps li { opacity: 1; border-color: var(--accent); }
+  .neo-svg-wall { opacity: 0.25; }
+  .neo-svg-tri { opacity: 1; stroke-dashoffset: 0; }
+  .neo-svg-split { opacity: 0.85; }
+  .neo-ideals__track { overflow-x: auto; scroll-snap-type: x mandatory; }
+  .neo-ideals__row { translate: none; padding-bottom: var(--space-4); }
+  .neo-ideals__item { --h: min(46svh, 400px); width: min(calc(var(--h) * var(--r)), 82vw); scroll-snap-align: center; }
+  .neo-ideals__item:nth-child(odd) { margin-top: 0; }
+  .neo-ideals__item .mm-media > img { scale: 1; translate: none; }
+}
+
+/* Solo movimiento reducido: todo en su estado final, sin animaciones. */
+@media (prefers-reduced-motion: reduce) {
+  .neo-hero__art .mm-media,
+  .neo-hero__art .mm-media img { animation: none; }
+  .neo-svg-wall,
+  .neo-svg-tri,
+  .neo-svg-split,
+  .neo-steps li { transition: none; }
+}

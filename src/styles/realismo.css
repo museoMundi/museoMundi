@@ -1,0 +1,270 @@
+/* ═════════════════ Sala del Realismo ═════════════════ */
+html:has(.cap[data-theme="realismo"]) { background: #ede8df; }
+
+/* Entrada: encuadre firme de carbón, directo y sin adornos. */
+.rl-hero__art .mm-media {
+  border: 2px solid var(--ink);
+  box-shadow: var(--shadow-object);
+  animation: rl-in 1s var(--ease-museum) both;
+}
+@keyframes rl-in {
+  from { opacity: 0; translate: 0 14px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@container (min-width: 1024px) {
+  .cap[data-theme="realismo"] .cap-hero__title--long {
+    font-size: clamp(3.2rem, 0.8rem + 5.8cqi, 7.6rem);
+  }
+}
+
+/* II · El vagón de tercera clase: tres pasos anclados con encuadre progresivo. */
+.cap section.rl-train {
+  position: relative;
+  height: 290svh;
+  padding: 0;
+  background: var(--surface);
+}
+.rl-train__sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  padding-top: 72px;
+}
+.rl-train__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6) var(--grid-gutter);
+  align-items: center;
+}
+@container (min-width: 1024px) {
+  .rl-train__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .rl-train__text { grid-column: 1 / span 5; }
+  .rl-train__stage { grid-column: 7 / -1; }
+}
+.rl-train__text .mm-l { margin: 0 0 var(--space-4); }
+.rl-train__intro {
+  margin: 0 0 var(--space-5);
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  max-width: 46ch;
+  text-wrap: pretty;
+}
+.rl-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-4);
+  max-width: 44ch;
+}
+.rl-steps li {
+  border-left: 2px solid var(--border);
+  padding-left: var(--space-4);
+  opacity: 0.42;
+  transition: opacity var(--duration-base) var(--ease-museum), border-color var(--duration-base) var(--ease-museum);
+}
+.rl-steps h3 {
+  margin: 0 0 var(--space-1);
+  font: 600 16px/1.3 var(--font-sans);
+  color: var(--ink);
+}
+.rl-steps p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink-muted);
+  text-wrap: pretty;
+}
+.rl-train[data-step="0"] .rl-steps li:nth-child(1),
+.rl-train[data-step="1"] .rl-steps li:nth-child(2),
+.rl-train[data-step="2"] .rl-steps li:nth-child(3) {
+  opacity: 1;
+  border-color: var(--accent);
+}
+
+.rl-train__stage { width: 100%; }
+.rl-train__frame .mm-media {
+  box-shadow: var(--shadow-object);
+  border: 1px solid var(--border-strong);
+  overflow: hidden;
+}
+.rl-train__frame .mm-media img {
+  transform-origin: 50% 50%;
+  scale: calc(1.32 - var(--p, 0) * 0.32);
+  translate: calc((1 - var(--p, 0)) * 2%) calc((1 - var(--p, 0)) * -7%);
+  will-change: scale, translate;
+}
+
+/* III · Galería horizontal: el trabajo y la calle. */
+.cap section.rl-work {
+  position: relative;
+  height: calc(100svh + var(--overflow, 0px));
+  padding: 0;
+}
+.rl-work__sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  padding-top: 72px;
+}
+.rl-work__track { overflow: hidden; }
+.rl-work__row {
+  display: flex;
+  align-items: center;
+  gap: clamp(2.5rem, 1rem + 5cqi, 6.5rem);
+  width: max-content;
+  padding-inline: var(--page-margin);
+  translate: calc(var(--p, 0) * -1 * var(--overflow, 0px)) 0;
+  will-change: translate;
+}
+.rl-work__intro { width: min(34ch, 80vw); flex: none; }
+.rl-work__intro p { font-size: 19px; line-height: 1.6; color: var(--ink-muted); }
+.rl-work__item {
+  --h: min(50svh, 480px);
+  flex: none;
+  width: min(calc(var(--h) * var(--r)), 68vw);
+  margin: 0;
+  display: grid;
+  gap: var(--space-4);
+}
+.rl-work__item:nth-child(odd) { margin-top: var(--space-7); }
+.rl-work__item .mm-media {
+  box-shadow: var(--shadow-object);
+  border: 1px solid var(--border-strong);
+}
+.rl-work__item .mm-media > img {
+  scale: 1.06;
+  translate: calc((var(--p, 0.5) - 0.5) * -48px) 0;
+}
+.rl-work__item > p {
+  margin: 0;
+  max-width: 44ch;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  text-wrap: pretty;
+}
+
+/* IV · Laboratorio: El visor realista (FrameLab sobre La feria de caballos). */
+.fl-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: var(--r, 2.06);
+  max-height: min(52svh, 460px);
+  margin-inline: auto;
+  background: var(--media);
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-object);
+  cursor: grab;
+  touch-action: none;
+}
+.fl-stage:active { cursor: grabbing; }
+.fl-stage:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.fl-stage__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transform-origin: calc(var(--fx, 0.5) * 100%) calc(var(--fy, 0.5) * 100%);
+  transform: scale(var(--fz, 1));
+  transition: transform 650ms var(--ease-museum);
+  will-change: transform;
+}
+.fl-stage.is-dragging .fl-stage__img { transition: none; }
+.fl-reticle {
+  position: absolute;
+  inset: 14px;
+  pointer-events: none;
+  border: 1px solid color-mix(in srgb, var(--paper) 55%, transparent);
+  opacity: 0;
+  transition: opacity var(--duration-base) var(--ease-museum);
+}
+.fl-reticle.is-zoomed { opacity: 1; }
+.fl-reticle::before,
+.fl-reticle::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  background: color-mix(in srgb, var(--paper) 75%, transparent);
+  translate: -50% -50%;
+}
+.fl-reticle::before { width: 16px; height: 1px; }
+.fl-reticle::after { width: 1px; height: 16px; }
+
+.fl-note {
+  margin: var(--space-3) 0 0;
+  font: italic 400 16px/1.45 var(--font-display);
+  color: var(--ink);
+  min-height: 1.5em;
+}
+.fl-views {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+.fl-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 6px 13px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-raised);
+  color: var(--ink);
+  font: 500 13px/1.2 var(--font-sans);
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-museum), border-color var(--duration-fast), color var(--duration-fast);
+}
+.fl-btn:hover { border-color: var(--ink); }
+.fl-btn[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: var(--accent);
+}
+
+/* Pantallas pequeñas y movimiento reducido: sin anclar. */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .cap section.rl-train,
+  .cap section.rl-work {
+    height: auto;
+    padding-block: var(--space-9);
+  }
+  .rl-train__sticky,
+  .rl-work__sticky {
+    position: static;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+    overflow: visible;
+    display: grid;
+    gap: var(--space-7);
+  }
+  .rl-steps li { opacity: 1; border-color: var(--accent); }
+  .rl-train__frame .mm-media img { scale: 1; translate: none; }
+  .rl-work__track { overflow-x: auto; scroll-snap-type: x mandatory; }
+  .rl-work__row { translate: none; padding-bottom: var(--space-4); }
+  .rl-work__item { --h: min(44svh, 380px); width: min(calc(var(--h) * var(--r)), 82vw); scroll-snap-align: center; }
+  .rl-work__item:nth-child(odd) { margin-top: 0; }
+  .rl-work__item .mm-media > img { scale: 1; translate: none; }
+}
+
+/* Solo movimiento reducido: sin animaciones. */
+@media (prefers-reduced-motion: reduce) {
+  .rl-hero__art .mm-media { animation: none; }
+  .rl-train__frame .mm-media img,
+  .rl-steps li,
+  .fl-stage__img { transition: none; }
+}

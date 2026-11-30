@@ -31,7 +31,7 @@ La misión, tal como la formuló el fundador: el arte es lo que nos define como 
 
 La ruta 2 es anterior en el tiempo: el Gótico termina con una puerta al Renacimiento, donde empieza la ruta 1.
 
-Páginas hechas: portada (`/es`), índice de movimientos (`/es/movimientos`), cada sala (`/es/movimientos/<slug>`), recorrido (`/es/recorrido`) y artistas (`/es/artistas`). Lo que falta está en [`08-pendiente.md`](08-pendiente.md).
+Páginas hechas: portada (`/es`), índice de movimientos (`/es/movimientos`), cada sala (`/es/movimientos/<slug>`), recorrido (`/es/recorrido`), artistas (`/es/artistas`) y nosotros (`/es/nosotros`, `/en/about`). Lo que falta está en [`08-pendiente.md`](08-pendiente.md).
 
 ## Principios editoriales
 

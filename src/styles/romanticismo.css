@@ -1,0 +1,289 @@
+/* ═════════════════ Sala del Romanticismo ═════════════════ */
+html:has(.cap[data-theme="romanticismo"]) { background: #111519; color-scheme: dark; }
+
+/* Entrada: la obra emerge de la penumbra con un halo lunar suave. */
+.rm-hero__art {
+  position: relative;
+}
+.rm-hero__art::before {
+  content: "";
+  position: absolute;
+  inset: -12% -10% auto;
+  height: 70%;
+  background: radial-gradient(circle at 52% 48%, #e3b25a26 0%, #c86d3b14 38%, transparent 72%);
+  pointer-events: none;
+  z-index: 0;
+}
+.rm-hero__art .mm-media {
+  position: relative;
+  z-index: 1;
+  box-shadow: var(--shadow-object);
+  animation: rm-emerge 1.5s var(--ease-museum) both;
+}
+.rm-hero__art .mm-media img {
+  animation: rm-breathe 2.2s var(--ease-museum) both;
+}
+@keyframes rm-emerge {
+  from { opacity: 0; filter: brightness(0.45); translate: 0 18px; }
+  to { opacity: 1; filter: brightness(1); translate: 0 0; }
+}
+@keyframes rm-breathe {
+  from { scale: 1.07; }
+  to { scale: 1; }
+}
+@container (min-width: 1024px) {
+  .cap[data-theme="romanticismo"] .cap-hero__title--long {
+    font-size: clamp(3rem, 0.5rem + 5.2cqi, 6.8rem);
+  }
+}
+
+/* II · Lo sublime: tres pasos anclados sobre Dos hombres contemplando la luna. */
+.cap section.rm-sublime {
+  position: relative;
+  height: 290svh;
+  padding: 0;
+  background: var(--surface);
+}
+.rm-sublime__sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  padding-top: 72px;
+}
+.rm-sublime__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6) var(--grid-gutter);
+  align-items: center;
+}
+@container (min-width: 1024px) {
+  .rm-sublime__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .rm-sublime__text { grid-column: 1 / span 5; }
+  .rm-sublime__stage { grid-column: 7 / -1; }
+}
+.rm-sublime__text .mm-l { margin: 0 0 var(--space-4); }
+.rm-sublime__intro {
+  margin: 0 0 var(--space-5);
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  max-width: 46ch;
+  text-wrap: pretty;
+}
+.rm-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-4);
+  max-width: 44ch;
+}
+.rm-steps li {
+  border-left: 2px solid var(--border);
+  padding-left: var(--space-4);
+  opacity: 0.4;
+  transition: opacity var(--duration-base) var(--ease-museum), border-color var(--duration-base) var(--ease-museum);
+}
+.rm-steps h3 {
+  margin: 0 0 var(--space-1);
+  font: 600 16px/1.3 var(--font-sans);
+  color: var(--ink);
+}
+.rm-steps p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink-muted);
+  text-wrap: pretty;
+}
+.rm-sublime[data-step="0"] .rm-steps li:nth-child(1),
+.rm-sublime[data-step="1"] .rm-steps li:nth-child(2),
+.rm-sublime[data-step="2"] .rm-steps li:nth-child(3) {
+  opacity: 1;
+  border-color: var(--highlight);
+}
+
+.rm-sublime__stage { width: 100%; }
+.rm-sublime__frame { position: relative; }
+.rm-sublime__frame .mm-media {
+  box-shadow: var(--shadow-object);
+  overflow: hidden;
+}
+.rm-sublime__frame .mm-media img {
+  transition: transform var(--duration-slow) var(--ease-museum), filter var(--duration-slow) var(--ease-museum);
+  transform-origin: 50% 62%;
+}
+.rm-sublime[data-step="0"] .rm-sublime__frame .mm-media img { transform: scale(1.22); }
+.rm-sublime[data-step="1"] .rm-sublime__frame .mm-media img { transform: scale(1.06); }
+.rm-sublime[data-step="2"] .rm-sublime__frame .mm-media img { transform: scale(1); filter: brightness(1.06); }
+
+.rm-sublime__svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.rm-svg-figs,
+.rm-svg-scale,
+.rm-svg-moon {
+  fill: none;
+  opacity: 0;
+  transition: opacity var(--duration-base) var(--ease-museum);
+}
+.rm-svg-figs {
+  stroke: #e3b25a;
+  stroke-width: 1.8;
+  stroke-dasharray: 5 5;
+}
+.rm-svg-scale {
+  stroke: #ece7dc;
+  stroke-width: 1.5;
+}
+.rm-svg-moon {
+  stroke: #e3b25a;
+  stroke-width: 1.8;
+}
+.rm-sublime[data-step="0"] .rm-svg-figs { opacity: 0.9; }
+.rm-sublime[data-step="1"] .rm-svg-scale { opacity: 0.85; }
+.rm-sublime[data-step="2"] .rm-svg-moon { opacity: 0.95; }
+
+/* III · Galería horizontal: tormenta, pasión y cielo. */
+.cap section.rm-storm {
+  position: relative;
+  height: calc(100svh + var(--overflow, 0px));
+  padding: 0;
+}
+.rm-storm__sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  padding-top: 72px;
+}
+.rm-storm__track { overflow: hidden; }
+.rm-storm__row {
+  display: flex;
+  align-items: center;
+  gap: clamp(2.5rem, 1rem + 5cqi, 6.5rem);
+  width: max-content;
+  padding-inline: var(--page-margin);
+  translate: calc(var(--p, 0) * -1 * var(--overflow, 0px)) 0;
+  will-change: translate;
+}
+.rm-storm__intro { width: min(34ch, 80vw); flex: none; }
+.rm-storm__intro p { font-size: 19px; line-height: 1.6; color: var(--ink-muted); }
+.rm-storm__item {
+  --h: min(50svh, 500px);
+  flex: none;
+  width: calc(var(--h) * var(--r));
+  margin: 0;
+  display: grid;
+  gap: var(--space-4);
+}
+.rm-storm__item:nth-child(odd) { margin-top: var(--space-7); }
+.rm-storm__item .mm-media { box-shadow: var(--shadow-object); }
+.rm-storm__item .mm-media > img {
+  scale: 1.08;
+  translate: calc((var(--p, 0.5) - 0.5) * -56px) 0;
+}
+.rm-storm__item > p {
+  margin: 0;
+  max-width: 44ch;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  text-wrap: pretty;
+}
+
+/* IV · Laboratorio: La tormenta y la escala (SublimeLab). */
+.sl-stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: var(--r, 1.33);
+  max-height: min(54svh, 480px);
+  margin-inline: auto;
+  background: var(--media);
+  overflow: hidden;
+  box-shadow: var(--shadow-object);
+}
+.sl-stage__img,
+.sl-stage__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.sl-stage__canvas { opacity: 0; transition: opacity var(--duration-base) var(--ease-museum); }
+.sl-stage__canvas.is-ready { opacity: 1; }
+
+.sl-controls {
+  display: grid;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+.sl-slider { display: grid; gap: var(--space-2); }
+.sl-slider__ends {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font: 500 13px/1.2 var(--font-sans);
+  color: var(--ink-muted);
+}
+.sl-slider__ends output {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--accent-ink);
+}
+.sl-slider input[type="range"] {
+  width: 100%;
+  accent-color: var(--highlight);
+  cursor: pointer;
+}
+
+/* Pantallas pequeñas y movimiento reducido: sin anclar. */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .cap section.rm-sublime,
+  .cap section.rm-storm {
+    height: auto;
+    padding-block: var(--space-9);
+  }
+  .rm-sublime__sticky,
+  .rm-storm__sticky {
+    position: static;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+    overflow: visible;
+    display: grid;
+    gap: var(--space-7);
+  }
+  .rm-steps li { opacity: 1; border-color: var(--highlight); }
+  .rm-sublime__frame .mm-media img { transform: none !important; filter: none !important; }
+  .rm-svg-moon { opacity: 0.9; }
+  .rm-storm__track { overflow-x: auto; scroll-snap-type: x mandatory; }
+  .rm-storm__row { translate: none; padding-bottom: var(--space-4); }
+  .rm-storm__item { --h: min(46svh, 400px); width: min(calc(var(--h) * var(--r)), 82vw); scroll-snap-align: center; }
+  .rm-storm__item:nth-child(odd) { margin-top: 0; }
+  .rm-storm__item .mm-media > img { scale: 1; translate: none; }
+}
+
+/* Solo movimiento reducido: todo en su estado final, sin animaciones. */
+@media (prefers-reduced-motion: reduce) {
+  .rm-hero__art .mm-media,
+  .rm-hero__art .mm-media img { animation: none; }
+  .rm-sublime__frame .mm-media img,
+  .rm-svg-figs,
+  .rm-svg-scale,
+  .rm-svg-moon,
+  .rm-steps li { transition: none; }
+}

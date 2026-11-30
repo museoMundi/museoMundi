@@ -1,0 +1,221 @@
+import Link from "next/link";
+import type { CSSProperties } from "react";
+import { href, type Locale } from "@/i18n/config";
+import { bizantino as c } from "@/content/capsules/bizantino";
+import { movements } from "@/content/movements";
+import { route4 } from "@/content/routes";
+import { getWork, labPainting } from "@/lib/works";
+import { Artwork } from "@/components/Artwork";
+import { Split } from "@/components/Split";
+import { Ticket } from "@/components/Ticket";
+import { GoldLab } from "@/components/client/GoldLab";
+import { VisitMark } from "@/components/client/VisitMark";
+
+const v = (vars: Record<string, string | number>) => vars as CSSProperties;
+const Paras = ({ list, lang }: { list: Record<Locale, string>[]; lang: Locale }) => (
+  <>
+    {list.map((p, i) => (
+      <p key={i} className="mm-reveal" style={v({ "--i": i })} dangerouslySetInnerHTML={{ __html: p[lang] }} />
+    ))}
+  </>
+);
+const ROMAN = ["I", "II", "III", "IV", "V"];
+
+/** La sala de Arte bizantino: fondo de oro, en el cielo no hay sombras. Primera parada de la Ruta 4. */
+export function ByzantineCapsule({ lang }: { lang: Locale }) {
+  const self = movements.find((m) => m.id === "bizantino")!;
+  const next = movements.find((m) => m.id === "romanico")!;
+  const before = getWork(c.before.work);
+  const stop = route4.indexOf(self.id) + 1;
+
+  return (
+    <>
+      {/* ── Entrada: icono Hodegetria en doble marco dorado ── */}
+      <header className="cap-hero bz-hero">
+        <div className="mm-wrap cap-hero__grid">
+          <div className="cap-hero__text">
+            <Link className="cap-back" href={href(lang, "movements")}>
+              <span aria-hidden="true">←</span> {c.hero.back[lang]}
+            </Link>
+            <p className="cap-hero__dates">{self.dates[lang]}</p>
+            <h1 className="mm-epoch-title cap-hero__title cap-hero__title--long">{self.name[lang]}</h1>
+            <p className="cap-hero__line">{c.hero.line[lang]}</p>
+            <p className="cap-hero__meta">
+              {c.readingMinutes} {c.hero.reading[lang]} <span aria-hidden="true">/</span> {lang === "es" ? "Laboratorio" : "Lab"}: <em>{self.lab?.[lang]}</em>
+            </p>
+          </div>
+          <div className="cap-hero__art bz-hero__art">
+            <Artwork slug={c.hero.work} lang={lang} sizes="(min-width: 1024px) 38vw, 85vw" caption="credit" priority />
+          </div>
+        </div>
+      </header>
+
+      {/* ── I · De dónde viene: de la ventana romana al oro de Constantinopla ── */}
+      <section className="cap-before" aria-labelledby="cap-before" data-progress="view">
+        <div className="mm-wrap cap-split">
+          <div className="cap-split__text">
+            <Split as="h2" id="cap-before" html={c.before.title[lang]} className="mm-epoch-title mm-l" />
+            <Paras list={c.before.paragraphs} lang={lang} />
+          </div>
+          <figure className="cap-before__frame" data-theme="roma">
+            <Artwork slug={c.before.work} lang={lang} sizes="(min-width: 1024px) 42vw, 90vw" caption="none" />
+            <figcaption className="mm-credit mm-credit--below">
+              {before.artist[lang]}, <i>{before.title[lang]}</i>, {before.date[lang]} · {lang === "es" ? "Roma" : "Ancient Rome"}
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      {/* ── II · Zoom anclado: Justiniano en San Vital de Rávena ── */}
+      <section className="cap-zoom" aria-labelledby="cap-gold" data-progress="pin" style={v({ "--focus": c.gold.zoomFocus })}>
+        <div className="cap-zoom__sticky">
+          <div className="cap-zoom__img">
+            <Artwork slug={c.gold.work} lang={lang} sizes="100vw" ratio="auto" focus={c.gold.zoomFocus} caption="none" />
+          </div>
+          <div className="mm-wrap cap-zoom__text">
+            <div className="cap-zoom__card">
+              <Split as="h2" id="cap-gold" html={c.gold.title[lang]} className="mm-epoch-title mm-l" />
+              <Paras list={c.gold.paragraphs} lang={lang} />
+              <p className="mm-credit">
+                {getWork(c.gold.work).artist[lang]}, <i>{getWork(c.gold.work).title[lang]}</i>, {getWork(c.gold.work).date[lang]} · {getWork(c.gold.work).museum}
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── III · Cómo se lee un icono: pasos anclados con zoom continuo suave ── */}
+      <section className="bz-icon" aria-labelledby="cap-icon" data-progress="pin" data-steps={c.icon.steps.length} data-step="0">
+        <div className="bz-icon__sticky">
+          <div className="mm-wrap bz-icon__grid">
+            <div className="bz-icon__text">
+              <Split as="h2" id="cap-icon" html={c.icon.title[lang]} className="mm-epoch-title mm-l" />
+              <p className="bz-icon__intro">{c.icon.intro[lang]}</p>
+              <ol className="bz-steps">
+                {c.icon.steps.map((s, i) => (
+                  <li key={i}>
+                    <h3>{s.title[lang]}</h3>
+                    <p>{s.text[lang]}</p>
+                  </li>
+                ))}
+              </ol>
+            </div>
+            <div className="bz-icon__stage">
+              <div className="bz-icon__frame">
+                <Artwork slug={c.icon.work} lang={lang} sizes="(min-width: 1024px) 36vw, 85vw" caption="credit" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── IV · Oro, vidrio y marfil: galería horizontal ── */}
+      <section className="bz-treasures" aria-labelledby="cap-treasures" data-progress="pin">
+        <div className="bz-treasures__sticky">
+          <div className="bz-treasures__track" data-track>
+            <div className="bz-treasures__row">
+              <div className="bz-treasures__intro">
+                <Split as="h2" id="cap-treasures" html={c.treasures.title[lang]} className="mm-epoch-title mm-l" />
+                <p>{c.treasures.intro[lang]}</p>
+              </div>
+              {c.treasures.items.map((item) => {
+                const w = getWork(item.work);
+                return (
+                  <figure key={item.work} className="bz-treasures__item" style={v({ "--r": w.ratio })}>
+                    <Artwork slug={item.work} lang={lang} sizes="(min-width: 1024px) 38vw, 82vw" ratio={String(w.ratio)} caption="credit" />
+                    <p>{item.text[lang]}</p>
+                  </figure>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ── V · El laboratorio: El fondo de oro ── */}
+      <section className="cap-lab" aria-labelledby="cap-lab">
+        <div className="mm-wrap cap-lab__grid">
+          <div className="cap-lab__text">
+            <Split as="h2" id="cap-lab" html={c.lab.title[lang]} className="mm-epoch-title mm-l" />
+            <p className="mm-reveal">{c.lab.intro[lang]}</p>
+          </div>
+          <div className="mm-lab cap-lab__lab mm-reveal">
+            <div className="mm-lab__head">
+              <h3 className="mm-lab__title">{c.lab.labTitle[lang]}</h3>
+            </div>
+            <GoldLab
+              painting={labPainting(c.lab.work, lang)}
+              label={c.lab.label[lang]}
+              hint={c.lab.hint[lang]}
+              angleLabel={c.lab.angleLabel[lang]}
+              leftEnd={c.lab.leftEnd[lang]}
+              rightEnd={c.lab.rightEnd[lang]}
+              goldOn={c.lab.goldOn[lang]}
+              goldOff={c.lab.goldOff[lang]}
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* ── VI · La crisis iconoclasta y su herencia ── */}
+      <section className="cap-latour" aria-labelledby="cap-legacy">
+        <div className="mm-wrap cap-split cap-split--r">
+          <div className="cap-split__text">
+            <Split as="h2" id="cap-legacy" html={c.legacy.title[lang]} className="mm-epoch-title mm-l" />
+            <Paras list={c.legacy.paragraphs} lang={lang} />
+          </div>
+          <div className="cap-latour__art" data-progress="view">
+            <Artwork slug={c.legacy.work} lang={lang} sizes="(min-width: 1024px) 44vw, 90vw" caption="credit" className="mm-mask" />
+          </div>
+        </div>
+      </section>
+
+      {/* ── VII · Puerta hacia Románico (Parada II de la Ruta 4) ── */}
+      <section className="cap-next" aria-labelledby="cap-next">
+        <div className="mm-wrap cap-next__grid">
+          <div>
+            <Split as="h2" id="cap-next" html={c.next.title[lang]} className="mm-epoch-title mm-l" />
+            <p className="mm-reveal">{c.next.text[lang]}</p>
+          </div>
+          <Link
+            className="cap-door mm-textured mm-reveal"
+            data-theme={next.theme}
+            data-fx="drift"
+            href={next.status === "open" ? `${href(lang, "movements")}/${next.slug[lang]}` : href(lang, "journey")}
+          >
+            <Artwork slug={next.work!} lang={lang} sizes="(min-width: 1024px) 34vw, 90vw" ratio="4 / 3" caption="none" />
+            <span className="cap-door__text">
+              <span className="cap-door__label">{next.status === "open" ? c.next.stopOpen[lang] : c.next.stopLabel[lang]}</span>
+              <span className="mm-epoch-title cap-door__name">{next.name[lang]}</span>
+              <span className="cap-door__line">{next.line[lang]}</span>
+            </span>
+          </Link>
+        </div>
+      </section>
+
+      {/* ── VIII · Ticket ── */}
+      <section className="cap-ticket" aria-labelledby="cap-ticket">
+        <div className="mm-wrap cap-ticket__grid">
+          <div>
+            <Split as="h2" id="cap-ticket" html={c.ticket.title[lang]} className="mm-epoch-title mm-l" />
+            <p className="mm-reveal">{c.ticket.text[lang]}</p>
+          </div>
+          <div className="cap-ticket__wrap mm-reveal">
+            <Ticket
+              lang={lang}
+              theme="bizantino"
+              number={`040${stop}`}
+              work={c.hero.work}
+              kicker={c.ticket.kicker[lang]}
+              title={self.name[lang]}
+              line={c.ticket.line[lang]}
+              stamp={ROMAN[stop - 1]}
+              className="cap-ticket__ticket"
+              date={<VisitMark movement={self.id} lang={lang} savedLabel={c.ticket.saved[lang]} />}
+            />
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}

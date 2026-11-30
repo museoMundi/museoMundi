@@ -1,0 +1,330 @@
+/* ═════════════════ Sala del Art Nouveau y Modernismo ═════════════════ */
+html:has(.cap[data-theme="artnouveau"]) { background: #f5f1e4; }
+
+/* Entrada: cartel enmarcado con doble filo verde pavo real y oro envejecido. */
+.an-hero__art .mm-media {
+  border: 1px solid var(--highlight);
+  box-shadow: 0 0 0 6px var(--bg), 0 0 0 7px color-mix(in srgb, var(--accent) 55%, transparent), var(--shadow-object);
+  animation: an-bloom 1.25s var(--ease-museum) both;
+}
+.an-hero__art .mm-media img {
+  animation: an-settle 1.7s var(--ease-museum) both;
+}
+@keyframes an-bloom {
+  from { opacity: 0; translate: 0 20px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes an-settle {
+  from { scale: 1.05; }
+  to { scale: 1; }
+}
+@container (min-width: 1024px) {
+  .cap[data-theme="artnouveau"] .cap-hero__title--long {
+    font-size: clamp(2.8rem, 0.7rem + 4.4cqi, 6.2rem);
+  }
+}
+
+/* III · La línea látigo: tres pasos anclados con zoom continuo ligado a --p. */
+.cap section.an-line {
+  position: relative;
+  height: 290svh;
+  padding: 0;
+  background: var(--surface);
+}
+.an-line__sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  padding-top: 72px;
+}
+.an-line__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6) var(--grid-gutter);
+  align-items: center;
+}
+@container (min-width: 1024px) {
+  .an-line__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .an-line__text { grid-column: 1 / span 6; }
+  .an-line__stage { grid-column: 8 / -1; }
+}
+.an-line__text .mm-l { margin: 0 0 var(--space-4); }
+.an-line__intro {
+  margin: 0 0 var(--space-5);
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  max-width: 46ch;
+  text-wrap: pretty;
+}
+.an-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-4);
+  max-width: 46ch;
+}
+.an-steps li {
+  border-left: 2px solid var(--border);
+  padding-left: var(--space-4);
+  opacity: 0.42;
+  transition: opacity var(--duration-base) var(--ease-museum), border-color var(--duration-base) var(--ease-museum);
+}
+.an-steps h3 {
+  margin: 0 0 var(--space-1);
+  font: 600 16px/1.3 var(--font-sans);
+  color: var(--ink);
+}
+.an-steps p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--ink-muted);
+  text-wrap: pretty;
+}
+.an-line[data-step="0"] .an-steps li:nth-child(1),
+.an-line[data-step="1"] .an-steps li:nth-child(2),
+.an-line[data-step="2"] .an-steps li:nth-child(3) {
+  opacity: 1;
+  border-color: var(--highlight);
+}
+
+.an-line__stage {
+  width: min(100%, 420px);
+  justify-self: center;
+}
+.an-line__frame .mm-media {
+  box-shadow: var(--shadow-object);
+  border: 1px solid var(--highlight);
+  overflow: hidden;
+}
+.an-line__frame .mm-media img {
+  transform-origin: 50% 50%;
+  scale: calc(1.26 - var(--p, 0) * 0.26);
+  translate: 0 calc((1 - var(--p, 0)) * -6%);
+  will-change: scale, translate;
+}
+
+/* IV · Galería horizontal: un solo estilo para toda la vida. */
+.cap section.an-masters {
+  position: relative;
+  height: calc(100svh + var(--overflow, 0px));
+  padding: 0;
+}
+.an-masters__sticky {
+  position: sticky;
+  top: 0;
+  height: 100svh;
+  min-height: 620px;
+  overflow: hidden;
+  display: grid;
+  align-items: center;
+  padding-top: 72px;
+}
+.an-masters__track { overflow: hidden; }
+.an-masters__row {
+  display: flex;
+  align-items: center;
+  gap: clamp(2.5rem, 1rem + 5cqi, 6.5rem);
+  width: max-content;
+  padding-inline: var(--page-margin);
+  translate: calc(var(--p, 0) * -1 * var(--overflow, 0px)) 0;
+  will-change: translate;
+}
+.an-masters__intro { width: min(34ch, 80vw); flex: none; }
+.an-masters__intro p { font-size: 19px; line-height: 1.6; color: var(--ink-muted); }
+.an-masters__item {
+  --h: min(50svh, 480px);
+  flex: none;
+  width: min(calc(var(--h) * var(--r)), 68vw);
+  margin: 0;
+  display: grid;
+  gap: var(--space-4);
+}
+.an-masters__item:nth-child(odd) { margin-top: var(--space-7); }
+.an-masters__item .mm-media {
+  box-shadow: var(--shadow-object);
+  border: 1px solid var(--border-strong);
+}
+.an-masters__item .mm-media > img {
+  scale: 1.06;
+  translate: calc((var(--p, 0.5) - 0.5) * -48px) 0;
+}
+.an-masters__item > p {
+  margin: 0;
+  max-width: 44ch;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  text-wrap: pretty;
+}
+
+/* V · Laboratorio: La línea látigo (WhiplashLab). */
+.an-lab {
+  display: grid;
+  gap: var(--space-4);
+}
+.an-lab__palettes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.an-pal-btn {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-raised);
+  color: var(--ink);
+  font: 500 13px/1.2 var(--font-sans);
+  padding: 7px 13px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-museum), color var(--duration-fast) var(--ease-museum), border-color var(--duration-fast) var(--ease-museum);
+}
+.an-pal-btn[aria-pressed="true"] {
+  background: var(--an-stroke, var(--accent));
+  border-color: var(--an-stroke, var(--accent));
+  color: var(--on-accent);
+}
+.an-lab__stage {
+  position: relative;
+  width: min(100%, 420px);
+  aspect-ratio: 420 / 520;
+  max-height: min(56svh, 490px);
+  margin-inline: auto;
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow-object);
+  overflow: hidden;
+}
+.an-lab__svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.an-lab__svg--front {
+  z-index: 3;
+}
+.an-lab__art {
+  position: absolute;
+  inset: 14% 16% 11% 16%;
+  z-index: 2;
+  overflow: hidden;
+  border: 2px solid var(--highlight);
+  box-shadow: 0 10px 26px -14px rgba(29, 38, 33, 0.45);
+  transition: border-radius 140ms ease-out;
+}
+.an-lab__art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 24%;
+}
+.an-lab__veil {
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+.an-lab__hint {
+  position: absolute;
+  left: var(--space-3);
+  bottom: var(--space-3);
+  z-index: 4;
+  margin: 0;
+  padding: 4px 9px;
+  background: color-mix(in srgb, var(--ink) 78%, transparent);
+  color: var(--paper);
+  font: 400 11px/1.3 var(--font-mono);
+  letter-spacing: 0.03em;
+  pointer-events: none;
+}
+.an-lab__controls {
+  display: grid;
+  gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+}
+.an-lab__control {
+  display: grid;
+  gap: var(--space-2);
+}
+.an-lab__label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font: 500 13px/1.3 var(--font-sans);
+  color: var(--ink);
+}
+.an-lab__label output {
+  font: 400 12px/1 var(--font-mono);
+  color: var(--accent-ink);
+}
+.an-lab__control input[type="range"] {
+  width: 100%;
+  accent-color: var(--accent);
+}
+.an-lab__ends {
+  display: flex;
+  justify-content: space-between;
+  font: 400 11px/1.2 var(--font-mono);
+  color: var(--ink-muted);
+}
+.an-lab__credit {
+  margin: 0;
+  font: 400 12px/1.4 var(--font-mono);
+  color: var(--ink-muted);
+}
+
+/* ── Móvil y movimiento reducido ── */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .cap section.an-line,
+  .cap section.an-masters {
+    height: auto;
+    padding-block: var(--space-9);
+  }
+  .an-line__sticky,
+  .an-masters__sticky {
+    position: static;
+    height: auto;
+    min-height: 0;
+    padding-top: 0;
+    overflow: visible;
+  }
+  .an-steps li {
+    opacity: 1;
+    border-color: var(--highlight);
+  }
+  .an-line__frame .mm-media img {
+    scale: 1;
+    translate: 0 0;
+  }
+  .an-masters__track {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .an-masters__row {
+    translate: 0 0;
+    padding-bottom: var(--space-4);
+  }
+  .an-masters__item {
+    --h: 320px;
+    width: min(calc(var(--h) * var(--r)), 82vw);
+    margin-top: 0 !important;
+  }
+  .an-masters__item .mm-media > img {
+    scale: 1;
+    translate: 0 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .an-hero__art .mm-media,
+  .an-hero__art .mm-media img {
+    animation: none;
+  }
+}

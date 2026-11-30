@@ -159,6 +159,27 @@ export const en: Dictionary = {
       lead: "Five rooms before the Renaissance: the hands of Patagonia, the Egyptian canon, the Greek body, Roman frescoes and the light of stained glass.",
       soon: "In preparation",
     },
+    route3: {
+      kicker: "Third route · in progress",
+      kickerOpen: "Third route",
+      name: "From reason to the <em>storm</em>.",
+      lead: "From Rococo pastel play to Neoclassical order, Romantic storms, Realism and Symbolist dreams.",
+      soon: "In preparation",
+    },
+    route4: {
+      kicker: "Fourth route · in progress",
+      kickerOpen: "Fourth route",
+      name: "Beyond the <em>window</em>.",
+      lead: "Five styles that never try to copy reality: Byzantine gold, Romanesque stone, Mannerist grace, Japanese woodblocks and Art Nouveau curves.",
+      soon: "In preparation",
+    },
+    route5: {
+      kicker: "Fifth route · in progress",
+      kickerOpen: "Fifth route",
+      name: "Twentieth-century <em>avant-gardes</em>.",
+      lead: "Six revolutions that broke every rule: from Fauvism’s wild colour to Expressionism, Cubism, Futurism, Dada and Surrealist dreams.",
+      soon: "In preparation",
+    },
     close: {
       title: "Would you rather go your own <em>way</em>?",
       text: "Every movement is in the index, in order, from the cave to the twentieth century.",
@@ -173,6 +194,83 @@ export const en: Dictionary = {
     room: "Enter the room",
     soon: "Room in preparation",
     works: (n: number) => (n === 1 ? "1 work" : `${n} works`),
+  },
+  aboutPage: {
+    title: "About · Museo Mundi",
+    description:
+      "What Museo Mundi is and what it stands for: a free, open-source art history museum with no accounts and no ads, made with real public-domain works.",
+    heading: "This museum belongs to whoever <em>looks</em>.",
+    lead: "Museo Mundi is an art history museum you walk through in your browser. Free, with no accounts and no ads, open source, in English and Spanish.",
+    faces: "Eighteen centuries of portraits. Every one of them looks back at you.",
+    facesLabel: "Portraits from eighteen centuries, from Roman Egypt to Vienna in 1913",
+    mission: {
+      title: "Since the Stone Age, art is what <em>defines</em> us as a society.",
+      body: [
+        "Every age told its own story by painting, carving and building. Looking at those works is the most direct way to understand who we were, and who we are.",
+        "Yet much of that history is locked away in expensive books, academic writing or museum websites that only show a catalogue. Museo Mundi wants to be the opposite: a visit anyone can make, from any phone.",
+      ],
+    },
+    principles: {
+      title: "What we <em>stand for</em>.",
+      items: [
+        {
+          title: "Real works",
+          text: "Every image is a public-domain or CC0 photograph of the actual artwork, with its source. If it is a replica, we say so. We never use generated images.",
+        },
+        {
+          title: "Explained by showing",
+          text: "Every animation and every lab exists to make one idea visible: perspective, chiaroscuro, optical mixing. If it does not help you understand, it goes.",
+        },
+        {
+          title: "No ticket office",
+          text: "No sign-up, no ads and no tracking. Your progress and your tickets are saved in your own browser, not on a server.",
+        },
+        {
+          title: "Made in the open",
+          text: "The code (MIT), the texts (CC BY 4.0) and the list of works are all published. Like the Bayeux Tapestry, it is stitched by many hands.",
+        },
+        {
+          title: "In your language",
+          text: "Every text exists in English and Spanish from day one, and the museum is ready to welcome more languages.",
+        },
+      ],
+    },
+    today: {
+      line: (rooms: number, total: number, works: number, artists: number) =>
+        `Today there are <em>${rooms}</em> open rooms out of ${total} movements, <em>${works}</em> public-domain works and <em>${artists}</em> artists.`,
+      zero: "Zero ads. Zero accounts. Zero tickets to pay for.",
+    },
+    works: {
+      title: "Where the <em>works</em> come from.",
+      lead: "We only hang works that already belong to everyone. Each one carries its label: who made it, when, where it is and a link to its original record.",
+      sources: [
+        { name: "The Met", text: "The Open Access collection of the Metropolitan Museum of Art in New York, under a CC0 licence." },
+        { name: "Art Institute of Chicago", text: "Public-domain works from its online collection, also CC0." },
+        { name: "Wikimedia Commons", text: "Free photographs of what cannot travel, such as caves, mosaics and buildings, credited to the person who took them." },
+      ],
+    },
+    people: {
+      title: "Who <em>makes</em> it.",
+      body: [
+        "Museo Mundi started as one person’s project and grows in the open, with anyone who wants to join. You don’t need to know how to code.",
+        "It will be funded by voluntary donations, never by advertising. Soon you will be able to support it and leave your name on the Patrons’ Wall.",
+      ],
+      waysTitle: "Ways to help",
+      ways: [
+        { title: "Report a mistake", text: "A date, an attribution, a typo or a broken animation." },
+        { title: "Improve a text", text: "Short, clear and accurate, and always in both languages." },
+        { title: "Suggest a work", text: "Public domain or CC0, with its museum record." },
+        { title: "Write a room", text: "Pick a movement marked “coming soon” and tell us which works and which lab you imagine." },
+      ],
+      cta: "Contribute on GitHub",
+      photo: "The Bauhaus masters in Dessau, 1926: a school made by many.",
+    },
+    close: {
+      title: "The door is <em>open</em>.",
+      text: "Come in wherever you like: a route in order, or a single room.",
+      primary: "Start the journey",
+      secondary: "See movements",
+    },
   },
   footer: {
     support: "Museo Mundi is free because its visitors keep it going. If it helped you, help keep the doors open.",

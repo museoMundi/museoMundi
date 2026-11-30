@@ -30,6 +30,26 @@ export const grecia = {
     ] as L[],
   },
 
+  /** Zoom anclado: el paso al helenismo en Eros dormido. */
+  zoom: {
+    title: {
+      es: "Del ideal sereno a la carne <em>viva</em>.",
+      en: "From calm ideal to living <em>flesh</em>.",
+    },
+    work: "eros-dormido",
+    zoomFocus: "52% 52%",
+    paragraphs: [
+      {
+        es: "Durante el periodo clásico, los escultores griegos buscaron proporciones perfectas y rostros imperturbables. Pero en el siglo III a. C., con el <em>helenismo</em>, la escultura se atrevió a mostrar el peso real del cuerpo y el instante fugaz.",
+        en: "During the Classical period, Greek sculptors sought ideal proportions and unruffled faces. Yet by the third century BC, in the <em>Hellenistic</em> age, sculpture dared to show real bodily weight and fleeting moments.",
+      },
+      {
+        es: "En este bronce de Eros dormido —fundido en hueco y conservado por milagro—, un niño alado se abandona sobre una roca: la cabeza cae hacia un lado, los dedos se relajan y el metal parece respirar.",
+        en: "In this bronze Sleeping Eros — hollow-cast and miraculously preserved — a winged child surrenders to sleep on a rock: his head tilts aside, his fingers loosen and the metal seems to breathe.",
+      },
+    ] as L[],
+  },
+
   /** II · El laboratorio: el contrapposto. */
   lab: {
     title: { es: "Pasa el peso a una <em>pierna</em>.", en: "Shift the weight onto one <em>leg</em>." },

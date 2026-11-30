@@ -162,6 +162,27 @@ export const es = {
       lead: "Cinco salas antes del Renacimiento: las manos de la Patagonia, el canon egipcio, el cuerpo griego, los frescos romanos y la luz de las vidrieras.",
       soon: "En preparación",
     },
+    route3: {
+      kicker: "Tercera ruta · en marcha",
+      kickerOpen: "Tercera ruta",
+      name: "De la razón a la <em>tormenta</em>.",
+      lead: "Del juego pastel del Rococó al orden del Neoclasicismo, la tormenta romántica, el Realismo y los sueños del Simbolismo.",
+      soon: "En preparación",
+    },
+    route4: {
+      kicker: "Cuarta ruta · en marcha",
+      kickerOpen: "Cuarta ruta",
+      name: "Más allá de la <em>ventana</em>.",
+      lead: "Cinco estilos que no copian la realidad: el oro bizantino, la piedra románica, la elegancia manierista, la estampa japonesa y las curvas del Art Nouveau.",
+      soon: "En preparación",
+    },
+    route5: {
+      kicker: "Quinta ruta · en marcha",
+      kickerOpen: "Quinta ruta",
+      name: "Las vanguardias del <em>siglo XX</em>.",
+      lead: "Seis revoluciones que rompieron todas las reglas: del color salvaje del Fauvismo al Expresionismo, el Cubismo, el Futurismo, Dadá y los sueños del Surrealismo.",
+      soon: "En preparación",
+    },
     close: {
       title: "¿Prefieres ir por tu <em>cuenta</em>?",
       text: "Todos los movimientos están en el índice, en orden, de la cueva al siglo XX.",
@@ -176,6 +197,83 @@ export const es = {
     room: "Entrar en la sala",
     soon: "Sala en preparación",
     works: (n: number) => (n === 1 ? "1 obra" : `${n} obras`),
+  },
+  aboutPage: {
+    title: "Nosotros · Museo Mundi",
+    description:
+      "Qué es Museo Mundi y qué defiende: un museo de historia del arte gratuito, sin cuentas, sin anuncios y de código abierto, hecho con obras reales de dominio público.",
+    heading: "Este museo es de quien lo <em>mira</em>.",
+    lead: "Museo Mundi es un museo de historia del arte que se recorre desde el navegador. Gratis, sin cuentas, sin anuncios y de código abierto, en español y en inglés.",
+    faces: "Dieciocho siglos de retratos. Todos te devuelven la mirada.",
+    facesLabel: "Retratos de dieciocho siglos, del Egipto romano a la Viena de 1913",
+    mission: {
+      title: "Desde la Edad de Piedra, el arte es lo que nos <em>define</em> como sociedad.",
+      body: [
+        "Cada época se contó a sí misma pintando, tallando y construyendo. Mirar esas obras es la forma más directa de entender quiénes fuimos, y quiénes somos.",
+        "Pero buena parte de esa historia está encerrada en libros caros, en textos académicos o en webs de museos que solo muestran un catálogo. Museo Mundi quiere ser lo contrario: una visita que cualquiera puede hacer, desde cualquier teléfono.",
+      ],
+    },
+    principles: {
+      title: "Lo que <em>defendemos</em>.",
+      items: [
+        {
+          title: "Obras reales",
+          text: "Cada imagen es una fotografía de dominio público o CC0 de la obra auténtica, con su fuente. Si es una réplica, lo decimos. Nunca usamos imágenes generadas.",
+        },
+        {
+          title: "Explicar mostrando",
+          text: "Cada animación y cada laboratorio existen para hacer visible una idea: la perspectiva, el claroscuro, la mezcla óptica. Si no ayuda a entender, sobra.",
+        },
+        {
+          title: "Sin taquilla",
+          text: "Sin registro, sin anuncios y sin rastreo. Tu progreso y tus entradas se guardan en tu propio navegador, no en un servidor.",
+        },
+        {
+          title: "Hecho en abierto",
+          text: "El código (MIT), los textos (CC BY 4.0) y la lista de obras están publicados. Como el tapiz de Bayeux, se teje entre muchas manos.",
+        },
+        {
+          title: "En tu idioma",
+          text: "Cada texto existe en español y en inglés desde el primer día, y el museo está preparado para recibir más lenguas.",
+        },
+      ],
+    },
+    today: {
+      line: (rooms: number, total: number, works: number, artists: number) =>
+        `Hoy hay <em>${rooms}</em> salas abiertas de ${total} movimientos, <em>${works}</em> obras de dominio público y <em>${artists}</em> artistas.`,
+      zero: "Cero anuncios. Cero cuentas. Cero entradas que pagar.",
+    },
+    works: {
+      title: "De dónde salen las <em>obras</em>.",
+      lead: "Solo colgamos obras que ya son de todos. Cada una lleva su cartela: quién la hizo, cuándo, dónde está y un enlace a su ficha original.",
+      sources: [
+        { name: "The Met", text: "La colección de acceso abierto del Metropolitan Museum de Nueva York, con licencia CC0." },
+        { name: "Art Institute of Chicago", text: "Obras de dominio público de su colección en línea, también CC0." },
+        { name: "Wikimedia Commons", text: "Fotos libres de lo que no viaja, como cuevas, mosaicos y edificios, con el nombre de quien las tomó." },
+      ],
+    },
+    people: {
+      title: "Quién lo <em>hace</em>.",
+      body: [
+        "Museo Mundi empezó como el proyecto de una persona y crece en abierto, con quien quiera sumarse. No hace falta saber programar.",
+        "Se sostendrá con donaciones voluntarias, nunca con publicidad. Pronto podrás apoyarlo y dejar tu nombre en el Muro de Mecenas.",
+      ],
+      waysTitle: "Formas de ayudar",
+      ways: [
+        { title: "Avisar de un error", text: "Una fecha, una atribución, una errata o una animación rota." },
+        { title: "Mejorar un texto", text: "Corto, claro y exacto, y siempre en los dos idiomas." },
+        { title: "Proponer una obra", text: "De dominio público o CC0, con su ficha de museo." },
+        { title: "Escribir una sala", text: "Elige un movimiento en preparación y cuéntanos qué obras y qué laboratorio imaginas." },
+      ],
+      cta: "Colaborar en GitHub",
+      photo: "Los maestros de la Bauhaus en Dessau, 1926: una escuela hecha entre muchos.",
+    },
+    close: {
+      title: "La puerta está <em>abierta</em>.",
+      text: "Entra por donde quieras: una ruta en orden o una sala suelta.",
+      primary: "Empezar el recorrido",
+      secondary: "Ver movimientos",
+    },
   },
   footer: {
     support: "Museo Mundi es gratuito porque lo sostienen sus visitantes. Si te sirvió, ayuda a que siga abierto.",

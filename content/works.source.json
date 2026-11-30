@@ -91,7 +91,8 @@
       "es": "1467",
       "en": "1467"
     },
-    "focus": "50% 30%"
+    "focus": "50% 30%",
+    "large": true
   },
   {
     "slug": "kouros",
@@ -327,7 +328,8 @@
       "es": "s. XIII",
       "en": "13th c."
     },
-    "focus": "50% 30%"
+    "focus": "50% 30%",
+    "large": true
   },
   {
     "slug": "pedret",
@@ -345,7 +347,8 @@
       "es": "c. 1100",
       "en": "c. 1100"
     },
-    "focus": "50% 30%"
+    "focus": "50% 30%",
+    "large": true
   },
   {
     "slug": "duccio-madonna",
@@ -381,7 +384,8 @@
       "es": "década de 1530",
       "en": "1530s"
     },
-    "focus": "50% 30%"
+    "focus": "50% 30%",
+    "large": true
   },
   {
     "slug": "fragonard-carta",
@@ -399,7 +403,8 @@
       "es": "principios de la década de 1770",
       "en": "early 1770s"
     },
-    "focus": "50% 35%"
+    "focus": "50% 35%",
+    "large": true
   },
   {
     "slug": "david-socrates",
@@ -417,7 +422,8 @@
       "es": "1787",
       "en": "1787"
     },
-    "focus": "50% 45%"
+    "focus": "50% 45%",
+    "large": true
   },
   {
     "slug": "turner-barcas",
@@ -471,7 +477,8 @@
       "es": "c. 1830–32",
       "en": "c. 1830–32"
     },
-    "focus": "40% 50%"
+    "focus": "40% 50%",
+    "large": true
   },
   {
     "slug": "moreau-edipo",
@@ -507,7 +514,8 @@
       "es": "1896–97",
       "en": "1896–97"
     },
-    "focus": "50% 30%"
+    "focus": "50% 30%",
+    "large": true
   },
   {
     "slug": "marc-molino",
@@ -544,7 +552,8 @@
       "es": "1650",
       "en": "1650"
     },
-    "focus": "50% 30%"
+    "focus": "50% 30%",
+    "large": true
   },
   {
     "slug": "vermeer-jarra",
@@ -1166,7 +1175,8 @@
       "es": "s. I–II d. C.; original c. 450–425 a. C.",
       "en": "1st–2nd century AD; original c. 450–425 BC"
     },
-    "focus": "50% 30%"
+    "focus": "50% 30%",
+    "large": true
   },
   {
     "slug": "eros-dormido",
@@ -1425,5 +1435,1042 @@
       "en": "1200–1215"
     },
     "focus": "50% 45%"
+  },
+  {
+    "slug": "watteau-mezzetin",
+    "source": "met",
+    "id": 437926,
+    "title": {
+      "es": "Mezzetin",
+      "en": "Mezzetin"
+    },
+    "artist": {
+      "es": "Antoine Watteau",
+      "en": "Antoine Watteau"
+    },
+    "date": {
+      "es": "c. 1718–1720",
+      "en": "c. 1718–20"
+    },
+    "focus": "50% 30%",
+    "large": true
+  },
+  {
+    "slug": "watteau-fiesta",
+    "source": "aic",
+    "id": 107938,
+    "title": {
+      "es": "Fiesta campestre",
+      "en": "Fête champêtre (Pastoral Gathering)"
+    },
+    "artist": {
+      "es": "Antoine Watteau",
+      "en": "Antoine Watteau"
+    },
+    "date": {
+      "es": "1718–1721",
+      "en": "1718–21"
+    },
+    "focus": "50% 55%"
+  },
+  {
+    "slug": "boucher-uvas",
+    "source": "aic",
+    "id": 44742,
+    "title": {
+      "es": "¿Piensan en las uvas?",
+      "en": "Are They Thinking about the Grape?"
+    },
+    "artist": {
+      "es": "François Boucher",
+      "en": "François Boucher"
+    },
+    "date": {
+      "es": "1747",
+      "en": "1747"
+    },
+    "focus": "50% 45%",
+    "large": true
+  },
+  {
+    "slug": "boucher-venus",
+    "source": "met",
+    "id": 435739,
+    "title": {
+      "es": "El tocador de Venus",
+      "en": "The Toilette of Venus"
+    },
+    "artist": {
+      "es": "François Boucher",
+      "en": "François Boucher"
+    },
+    "date": {
+      "es": "1751",
+      "en": "1751"
+    },
+    "focus": "50% 40%",
+    "large": true
+  },
+  {
+    "slug": "vigee-chatre",
+    "source": "met",
+    "id": 437900,
+    "title": {
+      "es": "La condesa de la Châtre",
+      "en": "Comtesse de la Châtre"
+    },
+    "artist": {
+      "es": "Élisabeth Vigée Le Brun",
+      "en": "Élisabeth Vigée Le Brun"
+    },
+    "date": {
+      "es": "1789",
+      "en": "1789"
+    },
+    "focus": "50% 30%",
+    "large": true
+  },
+  {
+    "slug": "tiepolo-armida",
+    "source": "aic",
+    "id": 16485,
+    "title": {
+      "es": "Rinaldo y Armida en su jardín",
+      "en": "Rinaldo and Armida in Her Garden"
+    },
+    "artist": {
+      "es": "Giovanni Battista Tiepolo",
+      "en": "Giovanni Battista Tiepolo"
+    },
+    "date": {
+      "es": "c. 1742–1745",
+      "en": "c. 1742–45"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "david-lavoisier",
+    "source": "met",
+    "id": 436106,
+    "title": {
+      "es": "Antoine-Laurent Lavoisier y Marie-Anne Lavoisier",
+      "en": "Antoine Laurent Lavoisier and Marie Anne Lavoisier"
+    },
+    "artist": {
+      "es": "Jacques-Louis David",
+      "en": "Jacques-Louis David"
+    },
+    "date": {
+      "es": "1788",
+      "en": "1788"
+    },
+    "focus": "50% 35%",
+    "large": true
+  },
+  {
+    "slug": "canova-perseo",
+    "source": "met",
+    "id": 204758,
+    "title": {
+      "es": "Perseo con la cabeza de Medusa",
+      "en": "Perseus with the Head of Medusa"
+    },
+    "artist": {
+      "es": "Antonio Canova",
+      "en": "Antonio Canova"
+    },
+    "date": {
+      "es": "1804–1806",
+      "en": "1804–6"
+    },
+    "focus": "50% 35%"
+  },
+  {
+    "slug": "kauffmann-telemaco",
+    "source": "met",
+    "id": 436809,
+    "title": {
+      "es": "La tristeza de Telémaco",
+      "en": "The Sorrow of Telemachus"
+    },
+    "artist": {
+      "es": "Angelica Kauffmann",
+      "en": "Angelica Kauffmann"
+    },
+    "date": {
+      "es": "1783",
+      "en": "1783"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "kauffmann-calipso",
+    "source": "met",
+    "id": 436810,
+    "title": {
+      "es": "Telémaco y las ninfas de Calipso",
+      "en": "Telemachus and the Nymphs of Calypso"
+    },
+    "artist": {
+      "es": "Angelica Kauffmann",
+      "en": "Angelica Kauffmann"
+    },
+    "date": {
+      "es": "1782",
+      "en": "1782"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "ingres-pastoret",
+    "source": "aic",
+    "id": 111317,
+    "title": {
+      "es": "Amédée-David, conde de Pastoret",
+      "en": "Amédée-David, the Comte de Pastoret"
+    },
+    "artist": {
+      "es": "Jean-Auguste-Dominique Ingres",
+      "en": "Jean-Auguste-Dominique Ingres"
+    },
+    "date": {
+      "es": "1823–1826",
+      "en": "1823–26"
+    },
+    "focus": "50% 30%",
+    "large": true
+  },
+  {
+    "slug": "friedrich-luna",
+    "source": "met",
+    "id": 438417,
+    "title": {
+      "es": "Dos hombres contemplando la luna",
+      "en": "Two Men Contemplating the Moon"
+    },
+    "artist": {
+      "es": "Caspar David Friedrich",
+      "en": "Caspar David Friedrich"
+    },
+    "date": {
+      "es": "c. 1825–1830",
+      "en": "c. 1825–30"
+    },
+    "focus": "50% 45%",
+    "large": true
+  },
+  {
+    "slug": "turner-balleneros",
+    "source": "met",
+    "id": 437854,
+    "title": {
+      "es": "Balleneros",
+      "en": "Whalers"
+    },
+    "artist": {
+      "es": "J. M. W. Turner",
+      "en": "J. M. W. Turner"
+    },
+    "date": {
+      "es": "c. 1845",
+      "en": "c. 1845"
+    },
+    "focus": "50% 50%",
+    "large": true
+  },
+  {
+    "slug": "delacroix-leones",
+    "source": "aic",
+    "id": 81505,
+    "title": {
+      "es": "Caza de leones",
+      "en": "Lion Hunt"
+    },
+    "artist": {
+      "es": "Eugène Delacroix",
+      "en": "Eugène Delacroix"
+    },
+    "date": {
+      "es": "1860–1861",
+      "en": "1860–61"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "constable-stoke",
+    "source": "aic",
+    "id": 4758,
+    "title": {
+      "es": "Stoke-by-Nayland",
+      "en": "Stoke-by-Nayland"
+    },
+    "artist": {
+      "es": "John Constable",
+      "en": "John Constable"
+    },
+    "date": {
+      "es": "1836",
+      "en": "1836"
+    },
+    "focus": "50% 42%"
+  },
+  {
+    "slug": "turner-venecia",
+    "source": "met",
+    "id": 437853,
+    "title": {
+      "es": "Venecia, desde el pórtico de la Madonna della Salute",
+      "en": "Venice, from the Porch of Madonna della Salute"
+    },
+    "artist": {
+      "es": "J. M. W. Turner",
+      "en": "J. M. W. Turner"
+    },
+    "date": {
+      "es": "c. 1835",
+      "en": "c. 1835"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "daumier-vagon",
+    "source": "met",
+    "id": 436095,
+    "title": {
+      "es": "El vagón de tercera clase",
+      "en": "The Third-Class Carriage"
+    },
+    "artist": {
+      "es": "Honoré Daumier",
+      "en": "Honoré Daumier"
+    },
+    "date": {
+      "es": "1864",
+      "en": "1864"
+    },
+    "focus": "50% 45%",
+    "large": true
+  },
+  {
+    "slug": "bonheur-caballos",
+    "source": "met",
+    "id": 435702,
+    "title": {
+      "es": "La feria de caballos",
+      "en": "The Horse Fair"
+    },
+    "artist": {
+      "es": "Rosa Bonheur",
+      "en": "Rosa Bonheur"
+    },
+    "date": {
+      "es": "1852–1855",
+      "en": "1852–55"
+    },
+    "focus": "50% 50%",
+    "large": true
+  },
+  {
+    "slug": "millet-ternero",
+    "source": "aic",
+    "id": 111648,
+    "title": {
+      "es": "Campesinos trayendo a casa un ternero nacido en el campo",
+      "en": "Peasants Bringing Home a Calf Born in the Fields"
+    },
+    "artist": {
+      "es": "Jean-François Millet",
+      "en": "Jean-François Millet"
+    },
+    "date": {
+      "es": "1864",
+      "en": "1864"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "courbet-gregoire",
+    "source": "aic",
+    "id": 4428,
+    "title": {
+      "es": "Mère Grégoire",
+      "en": "Mère Grégoire"
+    },
+    "artist": {
+      "es": "Gustave Courbet",
+      "en": "Gustave Courbet"
+    },
+    "date": {
+      "es": "1855–1859",
+      "en": "1855–59"
+    },
+    "focus": "50% 35%"
+  },
+  {
+    "slug": "millet-rastrillo",
+    "source": "met",
+    "id": 437099,
+    "title": {
+      "es": "Mujer con rastrillo",
+      "en": "Woman with a Rake"
+    },
+    "artist": {
+      "es": "Jean-François Millet",
+      "en": "Jean-François Millet"
+    },
+    "date": {
+      "es": "c. 1856–1857",
+      "en": "c. 1856–57"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "bocklin-isla",
+    "source": "met",
+    "id": 435683,
+    "title": {
+      "es": "La isla de los muertos",
+      "en": "Island of the Dead"
+    },
+    "artist": {
+      "es": "Arnold Böcklin",
+      "en": "Arnold Böcklin"
+    },
+    "date": {
+      "es": "1880",
+      "en": "1880"
+    },
+    "focus": "50% 48%",
+    "large": true
+  },
+  {
+    "slug": "redon-apolo",
+    "source": "met",
+    "id": 437380,
+    "title": {
+      "es": "El carro de Apolo",
+      "en": "The Chariot of Apollo"
+    },
+    "artist": {
+      "es": "Odilon Redon",
+      "en": "Odilon Redon"
+    },
+    "date": {
+      "es": "1905–1916",
+      "en": "1905–16"
+    },
+    "focus": "50% 45%",
+    "large": true
+  },
+  {
+    "slug": "redon-nubes",
+    "source": "aic",
+    "id": 76395,
+    "title": {
+      "es": "Nubes de flores",
+      "en": "Flower Clouds"
+    },
+    "artist": {
+      "es": "Odilon Redon",
+      "en": "Odilon Redon"
+    },
+    "date": {
+      "es": "c. 1903",
+      "en": "c. 1903"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "puvis-bosque",
+    "source": "aic",
+    "id": 81566,
+    "title": {
+      "es": "El bosque sagrado, amado de las artes y las musas",
+      "en": "The Sacred Grove, Beloved of the Arts and the Muses"
+    },
+    "artist": {
+      "es": "Pierre Puvis de Chavannes",
+      "en": "Pierre Puvis de Chavannes"
+    },
+    "date": {
+      "es": "1884–1889",
+      "en": "1884–89"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "puvis-sueno",
+    "source": "met",
+    "id": 437349,
+    "title": {
+      "es": "El sueño",
+      "en": "Sleep"
+    },
+    "artist": {
+      "es": "Pierre Puvis de Chavannes",
+      "en": "Pierre Puvis de Chavannes"
+    },
+    "date": {
+      "es": "c. 1867–1870",
+      "en": "c. 1867–70"
+    },
+    "focus": "50% 55%"
+  },
+  {
+    "slug": "ravena-justiniano",
+    "source": "commons",
+    "id": "Meister von San Vitale in Ravenna 003.jpg",
+    "title": {
+      "es": "El emperador Justiniano y su séquito, San Vital de Rávena",
+      "en": "Emperor Justinian and His Retinue, Basilica of San Vitale, Ravenna"
+    },
+    "artist": {
+      "es": "Taller imperial bizantino",
+      "en": "Byzantine imperial workshop"
+    },
+    "date": {
+      "es": "c. 547",
+      "en": "c. 547"
+    },
+    "museum": "Basílica de San Vital, Rávena",
+    "focus": "50% 42%",
+    "large": true
+  },
+  {
+    "slug": "santa-sofia-deesis",
+    "source": "commons",
+    "id": "Hagia Sophia Deesis mosaic (3).JPG",
+    "title": {
+      "es": "Mosaico de la Déesis, Santa Sofía",
+      "en": "Deesis Mosaic, Hagia Sophia"
+    },
+    "artist": {
+      "es": "Taller bizantino de Constantinopla",
+      "en": "Constantinople Byzantine workshop"
+    },
+    "date": {
+      "es": "c. 1261",
+      "en": "c. 1261"
+    },
+    "museum": "Santa Sofía, Estambul",
+    "focus": "50% 40%"
+  },
+  {
+    "slug": "bizantino-esmalte",
+    "source": "met",
+    "id": 464514,
+    "title": {
+      "es": "Panel de esmalte cloisonné para un icono de la Virgen",
+      "en": "Cloisonné Enamel Panel from an Icon Cover"
+    },
+    "artist": {
+      "es": "Taller bizantino",
+      "en": "Byzantine workshop"
+    },
+    "date": {
+      "es": "c. 1100",
+      "en": "c. 1100"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "bizantino-marfil",
+    "source": "met",
+    "id": 463984,
+    "title": {
+      "es": "Icono en marfil con la Virgen y el Niño",
+      "en": "Ivory Icon with the Virgin and Child"
+    },
+    "artist": {
+      "es": "Taller bizantino",
+      "en": "Byzantine workshop"
+    },
+    "date": {
+      "es": "s. X–XI",
+      "en": "10th–11th c."
+    },
+    "focus": "50% 40%"
+  },
+  {
+    "slug": "bizantino-pavo",
+    "source": "met",
+    "id": 466653,
+    "title": {
+      "es": "Mosaico con pavo real y flores",
+      "en": "Mosaic with a Peacock and Flowers"
+    },
+    "artist": {
+      "es": "Taller romano o bizantino",
+      "en": "Roman or Byzantine workshop"
+    },
+    "date": {
+      "es": "s. III–IV",
+      "en": "3rd–4th c."
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "taull-pantocrator",
+    "source": "commons",
+    "id": "Pantocràtor de Taüll.jpg",
+    "title": {
+      "es": "Cristo en Majestad (Pantocrátor de Sant Climent de Taüll)",
+      "en": "Christ in Majesty (Pantocrator of Sant Climent de Taüll)"
+    },
+    "artist": {
+      "es": "Maestro de Taüll",
+      "en": "Master of Taüll"
+    },
+    "date": {
+      "es": "c. 1123",
+      "en": "c. 1123"
+    },
+    "museum": "Museu Nacional d’Art de Catalunya, Barcelona",
+    "focus": "50% 32%",
+    "large": true
+  },
+  {
+    "slug": "bayeux-cometa",
+    "source": "commons",
+    "id": "Bayeux Tapestry 32-33 comet Halley Harold.jpg",
+    "title": {
+      "es": "Tapiz de Bayeux: el cometa Halley sobre el rey Harold",
+      "en": "Bayeux Tapestry: Halley’s Comet over King Harold"
+    },
+    "artist": {
+      "es": "Taller anglo-normando",
+      "en": "Anglo-Norman workshop"
+    },
+    "date": {
+      "es": "c. 1070",
+      "en": "c. 1070"
+    },
+    "museum": "Museo del Tapiz de Bayeux",
+    "focus": "50% 48%",
+    "large": true
+  },
+  {
+    "slug": "baudelio-lazaro",
+    "source": "met",
+    "id": 471846,
+    "title": {
+      "es": "La curación del ciego y la resurrección de Lázaro (San Baudelio de Berlanga)",
+      "en": "The Healing of the Blind Man and the Raising of Lazarus (San Baudelio de Berlanga)"
+    },
+    "artist": {
+      "es": "Taller castellano",
+      "en": "Castilian workshop"
+    },
+    "date": {
+      "es": "c. 1129–1134",
+      "en": "c. 1129–34"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "baudelio-tentacion",
+    "source": "met",
+    "id": 471907,
+    "title": {
+      "es": "La tentación de Cristo (San Baudelio de Berlanga)",
+      "en": "The Temptation of Christ by the Devil (San Baudelio de Berlanga)"
+    },
+    "artist": {
+      "es": "Taller castellano",
+      "en": "Castilian workshop"
+    },
+    "date": {
+      "es": "c. 1129–1134",
+      "en": "c. 1129–34"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "bayeux-banquete",
+    "source": "commons",
+    "id": "Bayeux Tapestry scene43 banquet Odo.jpg",
+    "title": {
+      "es": "Tapiz de Bayeux: el banquete del obispo Odón",
+      "en": "Bayeux Tapestry: Bishop Odo’s Banquet"
+    },
+    "artist": {
+      "es": "Taller anglo-normando",
+      "en": "Anglo-Norman workshop"
+    },
+    "date": {
+      "es": "c. 1070",
+      "en": "c. 1070"
+    },
+    "museum": "Museo del Tapiz de Bayeux",
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "greco-vision",
+    "source": "met",
+    "id": 436576,
+    "title": {
+      "es": "La visión de san Juan",
+      "en": "The Vision of Saint John"
+    },
+    "artist": {
+      "es": "El Greco",
+      "en": "El Greco"
+    },
+    "date": {
+      "es": "c. 1608–1614",
+      "en": "c. 1608–14"
+    },
+    "focus": "50% 45%",
+    "large": true
+  },
+  {
+    "slug": "greco-asuncion",
+    "source": "aic",
+    "id": 87479,
+    "title": {
+      "es": "La Asunción de la Virgen",
+      "en": "The Assumption of the Virgin"
+    },
+    "artist": {
+      "es": "El Greco",
+      "en": "El Greco"
+    },
+    "date": {
+      "es": "1577–1579",
+      "en": "1577–79"
+    },
+    "focus": "50% 38%",
+    "large": true
+  },
+  {
+    "slug": "greco-cardenal",
+    "source": "met",
+    "id": 436573,
+    "title": {
+      "es": "El cardenal Fernando Niño de Guevara",
+      "en": "Cardinal Fernando Niño de Guevara"
+    },
+    "artist": {
+      "es": "El Greco",
+      "en": "El Greco"
+    },
+    "date": {
+      "es": "c. 1600",
+      "en": "c. 1600"
+    },
+    "focus": "50% 32%"
+  },
+  {
+    "slug": "tintoretto-panes",
+    "source": "met",
+    "id": 437821,
+    "title": {
+      "es": "El milagro de los panes y los peces",
+      "en": "The Miracle of the Loaves and Fishes"
+    },
+    "artist": {
+      "es": "Jacopo Tintoretto",
+      "en": "Jacopo Tintoretto"
+    },
+    "date": {
+      "es": "c. 1545–1550",
+      "en": "c. 1545–50"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "tintoretto-moises",
+    "source": "met",
+    "id": 437820,
+    "title": {
+      "es": "El hallazgo de Moisés",
+      "en": "The Finding of Moses"
+    },
+    "artist": {
+      "es": "Jacopo Tintoretto",
+      "en": "Jacopo Tintoretto"
+    },
+    "date": {
+      "es": "década de 1560",
+      "en": "1560s"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "hiroshige-lluvia",
+    "source": "met",
+    "id": 55433,
+    "title": {
+      "es": "Chaparrón súbito sobre el puente Shin-Ōhashi y Atake",
+      "en": "Sudden Shower over Shin-Ōhashi Bridge and Atake"
+    },
+    "artist": {
+      "es": "Utagawa Hiroshige",
+      "en": "Utagawa Hiroshige"
+    },
+    "date": {
+      "es": "1857",
+      "en": "1857"
+    },
+    "focus": "50% 45%",
+    "large": true
+  },
+  {
+    "slug": "hokusai-fuji-rojo",
+    "source": "met",
+    "id": 36490,
+    "title": {
+      "es": "Viento del sur, cielo despejado (Fuji rojo)",
+      "en": "South Wind, Clear Sky (Red Fuji)"
+    },
+    "artist": {
+      "es": "Katsushika Hokusai",
+      "en": "Katsushika Hokusai"
+    },
+    "date": {
+      "es": "c. 1830–32",
+      "en": "c. 1830–32"
+    },
+    "focus": "56% 52%",
+    "large": true
+  },
+  {
+    "slug": "utamaro-espejo",
+    "source": "met",
+    "id": 54864,
+    "title": {
+      "es": "Dos damas con un espejo lacado",
+      "en": "Two Ladies, Each with a Portion of a Lacquered Mirror"
+    },
+    "artist": {
+      "es": "Kitagawa Utamaro",
+      "en": "Kitagawa Utamaro"
+    },
+    "date": {
+      "es": "década de 1790",
+      "en": "1790s"
+    },
+    "focus": "50% 35%"
+  },
+  {
+    "slug": "sharaku-actor",
+    "source": "met",
+    "id": 37368,
+    "title": {
+      "es": "El actor de kabuki Ichikawa Ebizō",
+      "en": "Kabuki Actor Ichikawa Ebizō (Ichikawa Danjūrō V)"
+    },
+    "artist": {
+      "es": "Tōshūsai Sharaku",
+      "en": "Tōshūsai Sharaku"
+    },
+    "date": {
+      "es": "1794",
+      "en": "1794"
+    },
+    "focus": "50% 34%"
+  },
+  {
+    "slug": "hiroshige-nieve",
+    "source": "met",
+    "id": 45302,
+    "title": {
+      "es": "El santuario Tenmangū en Kameido bajo la nieve",
+      "en": "Tenmangū Shrine at Kameido in Snow"
+    },
+    "artist": {
+      "es": "Utagawa Hiroshige",
+      "en": "Utagawa Hiroshige"
+    },
+    "date": {
+      "es": "c. 1833–43",
+      "en": "c. 1833–43"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "lautrec-divan",
+    "source": "met",
+    "id": 334197,
+    "title": {
+      "es": "Divan Japonais",
+      "en": "Divan Japonais"
+    },
+    "artist": {
+      "es": "Henri de Toulouse-Lautrec",
+      "en": "Henri de Toulouse-Lautrec"
+    },
+    "date": {
+      "es": "1892–93",
+      "en": "1892–93"
+    },
+    "focus": "50% 36%",
+    "large": true
+  },
+  {
+    "slug": "klimt-mada",
+    "source": "met",
+    "id": 436819,
+    "title": {
+      "es": "Mäda Primavesi",
+      "en": "Mäda Primavesi"
+    },
+    "artist": {
+      "es": "Gustav Klimt",
+      "en": "Gustav Klimt"
+    },
+    "date": {
+      "es": "1912–13",
+      "en": "1912–13"
+    },
+    "focus": "50% 35%",
+    "large": true
+  },
+  {
+    "slug": "tiffany-ventana",
+    "source": "met",
+    "id": 701086,
+    "title": {
+      "es": "Ventana con calabazas y guijarros",
+      "en": "Squash Window with Pebbles"
+    },
+    "artist": {
+      "es": "Louis Comfort Tiffany",
+      "en": "Louis Comfort Tiffany"
+    },
+    "date": {
+      "es": "1885–90",
+      "en": "1885–90"
+    },
+    "focus": "50% 50%",
+    "large": true
+  },
+  {
+    "slug": "lautrec-bruant",
+    "source": "met",
+    "id": 333995,
+    "title": {
+      "es": "Aristide Bruant en su cabaret",
+      "en": "Aristide Bruant, at His Cabaret"
+    },
+    "artist": {
+      "es": "Henri de Toulouse-Lautrec",
+      "en": "Henri de Toulouse-Lautrec"
+    },
+    "date": {
+      "es": "1893",
+      "en": "1893"
+    },
+    "focus": "50% 34%"
+  },
+  {
+    "slug": "klimt-serena",
+    "source": "met",
+    "id": 436820,
+    "title": {
+      "es": "Serena Pulitzer Lederer",
+      "en": "Serena Pulitzer Lederer"
+    },
+    "artist": {
+      "es": "Gustav Klimt",
+      "en": "Gustav Klimt"
+    },
+    "date": {
+      "es": "1899",
+      "en": "1899"
+    },
+    "focus": "50% 30%"
+  },
+  {
+    "slug": "matisse-ventana",
+    "source": "commons",
+    "id": "Fenêtre ouverte, Collioure, par Henri Matisse.jpg",
+    "title": {
+      "es": "La ventana abierta, Collioure",
+      "en": "Open Window, Collioure"
+    },
+    "artist": {
+      "es": "Henri Matisse",
+      "en": "Henri Matisse"
+    },
+    "date": {
+      "es": "1905",
+      "en": "1905"
+    },
+    "focus": "50% 48%",
+    "large": true
+  },
+  {
+    "slug": "derain-montanas",
+    "source": "commons",
+    "id": "Montagnes à Collioure, par André Derain.jpg",
+    "title": {
+      "es": "Montañas en Collioure",
+      "en": "Mountains at Collioure"
+    },
+    "artist": {
+      "es": "André Derain",
+      "en": "André Derain"
+    },
+    "date": {
+      "es": "1905",
+      "en": "1905"
+    },
+    "focus": "50% 48%",
+    "large": true
+  },
+  {
+    "slug": "derain-barcas",
+    "source": "commons",
+    "id": "André Derain, Boote im Hafen von Collioure.jpg",
+    "title": {
+      "es": "Barcas en el puerto de Collioure",
+      "en": "Boats in the Harbor at Collioure"
+    },
+    "artist": {
+      "es": "André Derain",
+      "en": "André Derain"
+    },
+    "date": {
+      "es": "1905",
+      "en": "1905"
+    },
+    "focus": "50% 52%"
+  },
+  {
+    "slug": "manguin-siesta",
+    "source": "commons",
+    "id": "Henri Manguin, 1905, La Sieste (Le repos, Jeanne), oil on canvas, 88.9 x 116.84 cm, Villa Flora, Winterthur.jpg",
+    "title": {
+      "es": "La siesta (Jeanne)",
+      "en": "The Siesta (Jeanne)"
+    },
+    "artist": {
+      "es": "Henri Manguin",
+      "en": "Henri Manguin"
+    },
+    "date": {
+      "es": "1905",
+      "en": "1905"
+    },
+    "focus": "50% 46%"
+  },
+  {
+    "slug": "marquet-midi",
+    "source": "commons",
+    "id": "Albert Marquet, 1906 - Paysage du Midi.jpg",
+    "title": {
+      "es": "Paisaje del Midi",
+      "en": "Landscape in the Midi"
+    },
+    "artist": {
+      "es": "Albert Marquet",
+      "en": "Albert Marquet"
+    },
+    "date": {
+      "es": "1906",
+      "en": "1906"
+    },
+    "focus": "50% 50%"
   }
 ]

@@ -5,7 +5,7 @@ import type { CSSProperties } from "react";
 import { hasLocale, href, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { movements, type Movement } from "@/content/movements";
-import { route1, route2 } from "@/content/routes";
+import { route1, route2, route3, route4, route5 } from "@/content/routes";
 import { renacimiento } from "@/content/capsules/renacimiento";
 import { barroco } from "@/content/capsules/barroco";
 import { impresionismo } from "@/content/capsules/impresionismo";
@@ -51,6 +51,9 @@ export default async function JourneyPage({ params }: PageProps<"/[lang]/journey
   const t = d.journeyPage;
   const stops = route1.map(byId);
   const next = route2.map(byId);
+  const third = route3.map(byId);
+  const fourth = route4.map(byId);
+  const fifth = route5.map(byId);
   const labels = Array.from({ length: stops.length + 1 }, (_, n) => t.progress(n, stops.length));
 
   return (
@@ -139,6 +142,100 @@ export default async function JourneyPage({ params }: PageProps<"/[lang]/journey
                       <Artwork slug={m.work!} lang={lang} sizes="(min-width: 1024px) 18vw, 45vw" ratio="3 / 4" caption="none" />
                       <p className="jr-next__name">{m.name[lang]}</p>
                       <p className="jr-next__soon">{t.route2.soon}</p>
+                    </>
+                  )}
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        {/* ── Tercera ruta: De la razón a la tormenta ── */}
+        <section className="jr-next" aria-labelledby="jr-route3">
+          <div className="mm-wrap">
+            <div className="jr-next__head">
+              <p className="jr-next__kicker mm-reveal">{third.every((m) => m.status === "open") ? t.route3.kickerOpen : t.route3.kicker}</p>
+              <Split as="h2" id="jr-route3" html={t.route3.name} className="mm-epoch-title mm-l" />
+              <p className="mm-reveal">{t.route3.lead}</p>
+            </div>
+            <ol className="jr-next__list">
+              {third.map((m, i) => (
+                <li key={m.id} className={`mm-reveal${m.status === "open" ? " is-open" : ""}`} style={{ "--i": i } as CSSProperties}>
+                  {m.status === "open" ? (
+                    <Link href={roomHref(lang, m)} className="jr-next__link">
+                      <Artwork slug={m.work!} lang={lang} sizes="(min-width: 1024px) 18vw, 45vw" ratio="3 / 4" caption="none" />
+                      <span className="jr-next__name">{m.name[lang]}</span>
+                      <span className="jr-next__soon">{t.enter}</span>
+                    </Link>
+                  ) : (
+                    <>
+                      <Artwork slug={m.work!} lang={lang} sizes="(min-width: 1024px) 18vw, 45vw" ratio="3 / 4" caption="none" />
+                      <p className="jr-next__name">{m.name[lang]}</p>
+                      <p className="jr-next__soon">{t.route3.soon}</p>
+                    </>
+                  )}
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        {/* ── Cuarta ruta: Más allá de la ventana ── */}
+        <section className="jr-next" aria-labelledby="jr-route4">
+          <div className="mm-wrap">
+            <div className="jr-next__head">
+              <p className="jr-next__kicker mm-reveal">{fourth.every((m) => m.status === "open") ? t.route4.kickerOpen : t.route4.kicker}</p>
+              <Split as="h2" id="jr-route4" html={t.route4.name} className="mm-epoch-title mm-l" />
+              <p className="mm-reveal">{t.route4.lead}</p>
+            </div>
+            <ol className="jr-next__list">
+              {fourth.map((m, i) => (
+                <li key={m.id} className={`mm-reveal${m.status === "open" ? " is-open" : ""}`} style={{ "--i": i } as CSSProperties}>
+                  {m.status === "open" ? (
+                    <Link href={roomHref(lang, m)} className="jr-next__link">
+                      <Artwork slug={m.work!} lang={lang} sizes="(min-width: 1024px) 18vw, 45vw" ratio="3 / 4" caption="none" />
+                      <span className="jr-next__name">{m.name[lang]}</span>
+                      <span className="jr-next__soon">{t.enter}</span>
+                    </Link>
+                  ) : (
+                    <>
+                      <Artwork slug={m.work!} lang={lang} sizes="(min-width: 1024px) 18vw, 45vw" ratio="3 / 4" caption="none" />
+                      <p className="jr-next__name">{m.name[lang]}</p>
+                      <p className="jr-next__soon">{t.route4.soon}</p>
+                    </>
+                  )}
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        {/* ── Quinta ruta: Las vanguardias del siglo XX ── */}
+        <section className="jr-next" aria-labelledby="jr-route5">
+          <div className="mm-wrap">
+            <div className="jr-next__head">
+              <p className="jr-next__kicker mm-reveal">{fifth.every((m) => m.status === "open") ? t.route5.kickerOpen : t.route5.kicker}</p>
+              <Split as="h2" id="jr-route5" html={t.route5.name} className="mm-epoch-title mm-l" />
+              <p className="mm-reveal">{t.route5.lead}</p>
+            </div>
+            <ol className="jr-next__list">
+              {fifth.map((m, i) => (
+                <li key={m.id} className={`mm-reveal${m.status === "open" ? " is-open" : ""}`} style={{ "--i": i } as CSSProperties}>
+                  {m.status === "open" && m.work ? (
+                    <Link href={roomHref(lang, m)} className="jr-next__link">
+                      <Artwork slug={m.work} lang={lang} sizes="(min-width: 1024px) 18vw, 45vw" ratio="3 / 4" caption="none" />
+                      <span className="jr-next__name">{m.name[lang]}</span>
+                      <span className="jr-next__soon">{t.enter}</span>
+                    </Link>
+                  ) : (
+                    <>
+                      {m.work ? (
+                        <Artwork slug={m.work} lang={lang} sizes="(min-width: 1024px) 18vw, 45vw" ratio="3 / 4" caption="none" />
+                      ) : (
+                        <div className="mm-media" style={{ "--ratio": "3 / 4" } as CSSProperties} aria-hidden="true" />
+                      )}
+                      <p className="jr-next__name">{m.name[lang]}</p>
+                      <p className="jr-next__soon">{t.route5.soon}</p>
                     </>
                   )}
                 </li>

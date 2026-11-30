@@ -30,6 +30,26 @@ export const bauhaus = {
     ] as L[],
   },
 
+  /** Zoom anclado: Pintura con centro verde de Kandinsky — pintar como si fuera música. */
+  zoom: {
+    title: {
+      es: "Pintar como si fuera <em>música</em>.",
+      en: "Painting as if it were <em>music</em>.",
+    },
+    work: "kandinsky-verde",
+    zoomFocus: "52% 48%",
+    paragraphs: [
+      {
+        es: "En Pintura con centro verde (1913), Vasili Kandinsky construye una escena entera sin un solo objeto reconocible: líneas negras que tensan el espacio, manchas de color que chocan y un núcleo verde que lo sostiene todo.",
+        en: "In Painting with Green Center (1913), Vasily Kandinsky builds an entire scene without a single recognisable object: black lines tightening the space, bursts of colour colliding and a green core holding it all together.",
+      },
+      {
+        es: "Kandinsky comparaba el color con el teclado de un piano y el ojo con el martillo que hace sonar las cuerdas. Años después llevó esas mismas ideas a las aulas de la Bauhaus, donde enseñó a toda una generación a pensar en punto, línea y plano.",
+        en: "Kandinsky compared colour to a piano keyboard and the eye to the hammer striking the strings. Years later he brought those same ideas into the Bauhaus classrooms, teaching a generation to think in point, line and plane.",
+      },
+    ] as L[],
+  },
+
   /** II · Mondrian: del árbol a la retícula, paso a paso con el scroll. */
   mondrian: {
     title: { es: "Del árbol a la <em>retícula</em>.", en: "From the tree to the <em>grid</em>." },
