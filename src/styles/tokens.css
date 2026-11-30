@@ -40,6 +40,108 @@
   --focus: #ee8f63;
   --shadow-object: 0 1px 2px #00000066, 0 18px 40px -18px #000000b3;
 }
+[data-theme="rupestre"] {
+  --bg: #15100c;
+  --surface: #1e1712;
+  --surface-raised: #2a2018;
+  --ink: #f0e2cc;
+  --ink-muted: #b8a288;
+  --border: #3d2f24;
+  --border-strong: #8a7259;
+  --accent: #b5482a;
+  --accent-edge: #d9774c;
+  --on-accent: #fbf1e2;
+  --accent-ink: #e58a5c;
+  --highlight: #d39a3c;
+  --highlight-2: #6e2a1a;
+  --stone: #6b5a4a;
+  --media: #2a2018;
+  --focus: #e58a5c;
+  --scrim: #15100cd9;
+  --paper: #f3e6d0;
+  --shadow-object: 0 1px 2px #00000080, 0 18px 40px -18px #000000cc;
+}
+[data-theme="egipto"] {
+  --bg: #efe4cc;
+  --surface: #e4d5b6;
+  --surface-raised: #f7efdc;
+  --ink: #1c1a16;
+  --ink-muted: #574e40;
+  --border: #d2c19e;
+  --border-strong: #7f6f52;
+  --accent: #1f4e8c;
+  --accent-edge: #1f4e8c;
+  --on-accent: #f7efdc;
+  --accent-ink: #1f4e8c;
+  --highlight: #c79a2e;
+  --highlight-2: #a8442a;
+  --stone: #9a8a6c;
+  --media: #dccaa4;
+  --focus: #1f4e8c;
+  --scrim: #1c1a16cc;
+  --paper: #f7efdc;
+}
+[data-theme="grecia"] {
+  --bg: #f3f1eb;
+  --surface: #e7e3d9;
+  --surface-raised: #fbfaf6;
+  --ink: #1b1c1e;
+  --ink-muted: #55565a;
+  --border: #d6d1c4;
+  --border-strong: #75736c;
+  --accent: #b24e26;
+  --accent-edge: #b24e26;
+  --on-accent: #fbfaf6;
+  --accent-ink: #a8481f;
+  --highlight: #1b1c1e;
+  --highlight-2: #c9864f;
+  --stone: #a19d93;
+  --media: #dedad0;
+  --focus: #a8481f;
+  --scrim: #1b1c1ecc;
+  --paper: #fbfaf6;
+}
+[data-theme="roma"] {
+  --bg: #f2e9d8;
+  --surface: #e8dcc4;
+  --surface-raised: #faf4e8;
+  --ink: #1f1814;
+  --ink-muted: #5a4b40;
+  --border: #d8c7a8;
+  --border-strong: #82705a;
+  --accent: #9e2a1f;
+  --accent-edge: #9e2a1f;
+  --on-accent: #faf4e8;
+  --accent-ink: #94271c;
+  --highlight: #c8922e;
+  --highlight-2: #1f1814;
+  --stone: #a0907a;
+  --media: #e0d2b6;
+  --focus: #94271c;
+  --scrim: #1f1814cc;
+  --paper: #faf4e8;
+}
+[data-theme="gotico"] {
+  --bg: #0f111c;
+  --surface: #161a29;
+  --surface-raised: #1e2336;
+  --ink: #ece6d8;
+  --ink-muted: #aaa6b4;
+  --border: #2e3348;
+  --border-strong: #7a7a90;
+  --accent: #c2303f;
+  --accent-edge: #e0b850;
+  --on-accent: #fbf6ea;
+  --accent-ink: #e5b74c;
+  --highlight: #3d63c9;
+  --highlight-2: #c2303f;
+  --stone: #5d6072;
+  --media: #1a1e2e;
+  --focus: #e5b74c;
+  --scrim: #0f111cd9;
+  --paper: #f3ecdc;
+  --shadow-object: 0 1px 2px #00000080, 0 18px 40px -18px #000000cc;
+}
 [data-theme="renacimiento"] {
   --bg: #eee5d2;
   --surface: #e3d6bc;

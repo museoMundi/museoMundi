@@ -1,0 +1,96 @@
+/* ═════════════════ Sala del Gótico ═════════════════ */
+html:has(.cap[data-theme="gotico"]) { background: #0f111c; color-scheme: dark; }
+.cap[data-theme="gotico"] :is(.cap-hero__art, .cap-latour__art, .cap-door, .go-paint__item) .mm-media,
+.cap[data-theme="gotico"] .cap-door { box-shadow: 0 30px 80px -30px #000; }
+
+/* Entrada: el rosetón amanece (de casi negro a encendido) y queda latiendo apenas, como la luz de fuera. */
+.go-hero__art { width: min(100%, 420px); }
+.go-hero__art::before { background: radial-gradient(closest-side, #3d63c955, #c2303f22 55%, transparent); animation: go-halo 7s ease-in-out infinite alternate; }
+.go-hero__art .mm-media { background: #05060b; }
+.go-hero__art .mm-media > img { animation: go-dawn 3200ms var(--ease-museum) 200ms both, go-sky 9s ease-in-out 3.4s infinite alternate; }
+@keyframes go-dawn { from { filter: brightness(0.08) saturate(0.4); } to { filter: brightness(1.05) saturate(1.15); } }
+@keyframes go-sky { from { filter: brightness(1.05) saturate(1.15); } to { filter: brightness(0.86) saturate(1.05); } }
+@keyframes go-halo { from { opacity: 0.6; scale: 0.96; } to { opacity: 1; scale: 1.05; } }
+
+/* I · El corte de la iglesia, en tres pasos */
+.cap section.go-walls { position: relative; height: 300svh; padding: 0; }
+.go-walls__sticky { position: sticky; top: 0; height: 100svh; display: grid; align-items: center; padding-top: 72px; overflow: hidden; }
+.go-walls__grid { display: grid; gap: var(--space-7) var(--grid-gutter); align-items: center; }
+@container (min-width: 1024px) {
+  .go-walls__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .go-walls__text { grid-column: 1 / span 5; }
+  .go-walls__art { grid-column: 6 / -1; }
+}
+.go-walls__intro { margin: 0 0 var(--space-6); font-size: 18px; line-height: 1.6; color: var(--ink-muted); max-width: 44ch; text-wrap: pretty; }
+.go-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4); }
+.go-steps li { padding-top: var(--space-3); border-top: 1px solid var(--border); opacity: 0.32; transition: opacity var(--duration-slow) var(--ease-museum), border-color var(--duration-slow); }
+.go-steps h3 { margin: 0 0 var(--space-1); font: 400 clamp(1.4rem, 1.1rem + 0.8cqi, 1.9rem)/1.15 var(--font-epoch); }
+.go-steps p { margin: 0; font-size: 17px; line-height: 1.55; color: var(--ink-muted); max-width: 44ch; text-wrap: pretty; }
+.go-walls[data-step="0"] .go-steps li:nth-child(1), .go-walls[data-step="1"] .go-steps li:nth-child(2), .go-walls[data-step="2"] .go-steps li:nth-child(3), .go-walls:not([data-step]) .go-steps li:nth-child(1) { opacity: 1; border-top-color: var(--accent-edge); }
+
+.go-cut { width: 100%; height: auto; overflow: visible; }
+.go-ground { stroke: var(--border-strong); stroke-width: 1.5; }
+.go-step { opacity: 0; transition: opacity 700ms var(--ease-museum); }
+.go-walls[data-step="0"] .go-step--0, .go-walls[data-step="1"] .go-step--1, .go-walls[data-step="2"] .go-step--2, .go-walls:not([data-step]) .go-step--0 { opacity: 1; }
+.go-mass { fill: #2a2f45; stroke: var(--ink-muted); stroke-width: 1.5; }
+.go-line { fill: none; stroke: var(--ink); stroke-width: 2.5; stroke-linecap: round; }
+.go-line--rib { stroke-width: 1.2; opacity: 0.6; }
+.go-line--fly { stroke-width: 6; stroke: var(--ink-muted); }
+.go-glass { fill: #3d63c9; stroke: #e5b74c; stroke-width: 1; }
+.go-glass--big { fill: #3d63c9; filter: drop-shadow(0 0 10px #3d63c9aa); }
+.go-push { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.go-walls[data-step="2"] .go-glass--big { animation: go-glow 2.4s ease-in-out infinite alternate; }
+@keyframes go-glow { from { fill: #3d63c9; } to { fill: #c2303f; } }
+
+/* II · Laboratorio de la vidriera */
+.gl2-stage {
+  --win: 30%;
+  position: relative; aspect-ratio: 5 / 4; overflow: hidden; background: linear-gradient(#0a0c15 0%, #12152200 60%), #0b0d16;
+  isolation: isolate;
+}
+.gl2-window { position: absolute; left: 50%; top: 5%; width: var(--win); translate: -50% 0; aspect-ratio: var(--r); }
+.gl2-window img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; display: block; filter: brightness(calc(0.18 + var(--e) * 0.95)) saturate(calc(0.6 + var(--e) * 0.6)); transition: filter 120ms linear; }
+/* El haz: un trapecio de luz polvorienta del vidrio al suelo, inclinado según la hora. */
+.gl2-beam {
+  position: absolute; left: 50%; top: 18%; width: var(--win); height: 62%; translate: -50% 0; transform-origin: 50% 0;
+  transform: skewX(calc((var(--t) - 0.5) * 60deg));
+  background: linear-gradient(#fff3d61f, #9fb4ff14 60%, transparent);
+  clip-path: polygon(30% 0, 70% 0, 100% 100%, 0 100%);
+  opacity: calc(var(--e) * 0.9); mix-blend-mode: screen; pointer-events: none;
+}
+.gl2-floor { position: absolute; left: 0; right: 0; bottom: 0; height: 34%; background: linear-gradient(#1a1c26, #2a2b33); perspective: 400px; overflow: hidden; }
+.gl2-floor::before { content: ""; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, #ffffff08 0 1px, transparent 1px 60px), repeating-linear-gradient(0deg, #ffffff08 0 1px, transparent 1px 40px); }
+/* La mancha de color: el rosetón tumbado en el suelo, desenfocado, que se desplaza con el sol. */
+.gl2-pool {
+  position: absolute; left: 50%; top: 4%; width: 46%; aspect-ratio: 1;
+  background-image: var(--src); background-size: 100% auto; background-position: 50% 0;
+  translate: calc(-50% + (0.5 - var(--t)) * 140%) 0;
+  transform: rotateX(68deg) scaleY(calc(1.3 + (1 - var(--e)) * 1.4));
+  transform-origin: 50% 0;
+  filter: blur(calc(5px + (1 - var(--e)) * 6px)) saturate(1.5);
+  opacity: calc(var(--e) * 0.85); mix-blend-mode: screen; border-radius: 50%;
+}
+.gl2-sun { position: absolute; width: 14px; height: 14px; border-radius: 50%; left: calc(6% + var(--t) * 88%); top: calc(4% + (1 - var(--e)) * 12%); background: #ffd98a; box-shadow: 0 0 18px 6px #ffd98a88; opacity: calc(0.4 + var(--e) * 0.6); }
+.gl2-controls strong { font-weight: 600; color: var(--accent-ink); }
+.go-glassref { margin: var(--space-6) 0 0; display: grid; grid-template-columns: 110px 1fr; gap: var(--space-4); align-items: start; }
+.go-glassref .mm-media { background: #f3ecdc; }
+.go-glassref figcaption p { margin: 0; font-size: 16px; line-height: 1.55; color: var(--ink-muted); }
+.go-glassref figcaption .mm-credit { margin-top: var(--space-2); font-size: 13px; }
+
+/* III · Simone Martini y Giotto, escalonados */
+.go-paint__pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--grid-gutter); align-items: start; }
+.go-paint__item { translate: 0 calc((0.5 - var(--p, 0.5)) * (40px + var(--i) * 50px)); }
+.go-paint__item:nth-child(2) { margin-top: var(--space-9); }
+
+/* Pantallas pequeñas y movimiento reducido */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .cap section.go-walls { height: auto; padding-block: var(--space-9); }
+  .go-walls__sticky { position: static; height: auto; padding-top: 0; overflow: visible; }
+  .go-steps li { opacity: 1; }
+  .go-walls .go-step, .go-walls[data-step] .go-step { opacity: 0; }
+  .go-walls .go-step--2, .go-walls[data-step] .go-step--2 { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .go-hero__art .mm-media > img, .go-hero__art::before, .go-walls[data-step="2"] .go-glass--big { animation: none; }
+  .go-paint__item { translate: none; }
+}

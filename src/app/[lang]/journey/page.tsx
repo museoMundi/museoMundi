@@ -121,16 +121,26 @@ export default async function JourneyPage({ params }: PageProps<"/[lang]/journey
         <section className="jr-next" aria-labelledby="jr-route2">
           <div className="mm-wrap">
             <div className="jr-next__head">
-              <p className="jr-next__kicker mm-reveal">{t.route2.kicker}</p>
+              <p className="jr-next__kicker mm-reveal">{next.every((m) => m.status === "open") ? t.route2.kickerOpen : t.route2.kicker}</p>
               <Split as="h2" id="jr-route2" html={t.route2.name} className="mm-epoch-title mm-l" />
               <p className="mm-reveal">{t.route2.lead}</p>
             </div>
             <ol className="jr-next__list">
               {next.map((m, i) => (
-                <li key={m.id} className="mm-reveal" style={{ "--i": i } as CSSProperties}>
-                  <Artwork slug={m.work!} lang={lang} sizes="(min-width: 1024px) 18vw, 45vw" ratio="3 / 4" caption="none" />
-                  <p className="jr-next__name">{m.name[lang]}</p>
-                  <p className="jr-next__soon">{t.route2.soon}</p>
+                <li key={m.id} className={`mm-reveal${m.status === "open" ? " is-open" : ""}`} style={{ "--i": i } as CSSProperties}>
+                  {m.status === "open" ? (
+                    <Link href={roomHref(lang, m)} className="jr-next__link">
+                      <Artwork slug={m.work!} lang={lang} sizes="(min-width: 1024px) 18vw, 45vw" ratio="3 / 4" caption="none" />
+                      <span className="jr-next__name">{m.name[lang]}</span>
+                      <span className="jr-next__soon">{t.enter}</span>
+                    </Link>
+                  ) : (
+                    <>
+                      <Artwork slug={m.work!} lang={lang} sizes="(min-width: 1024px) 18vw, 45vw" ratio="3 / 4" caption="none" />
+                      <p className="jr-next__name">{m.name[lang]}</p>
+                      <p className="jr-next__soon">{t.route2.soon}</p>
+                    </>
+                  )}
                 </li>
               ))}
             </ol>

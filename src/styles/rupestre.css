@@ -1,0 +1,81 @@
+/* ═════════════════ Sala del arte rupestre ═════════════════ */
+html:has(.cap[data-theme="rupestre"]) { background: #15100c; color-scheme: dark; }
+.cap[data-theme="rupestre"] :is(.cap-hero__art, .cap-latour__art, .cap-door) .mm-media,
+.cap[data-theme="rupestre"] .cap-door { box-shadow: 0 30px 80px -30px #000; }
+
+/* Entrada: la pared de las manos sale de la oscuridad (la animación de entrada de todas las salas). */
+.rp-hero__art { width: min(100%, 620px); }
+.rp-hero__art::before { background: radial-gradient(closest-side, #d39a3c33, transparent); }
+
+/* III · La antorcha recorre Lascaux: la oscuridad tiene un agujero de luz que avanza con el scroll y tiembla. */
+@property --rad { syntax: "<length>"; inherits: true; initial-value: 30vmax; }
+.cap section.rp-torch { position: relative; height: 320svh; padding: 0; }
+.rp-torch__sticky { position: sticky; top: 0; height: 100svh; overflow: hidden; display: grid; }
+.rp-torch__wall { position: absolute; inset: 0; background: var(--media); }
+.rp-torch__wall img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.rp-torch__wall { --tx: calc(30% + var(--p, 0) * 62%); --ty: calc(46% + var(--p, 0) * 8%); }
+.rp-torch__dark {
+  position: absolute; inset: 0; background: #070504;
+  -webkit-mask: radial-gradient(circle var(--rad) at var(--tx) var(--ty), transparent 0%, rgb(0 0 0 / 0.55) 55%, #000 100%);
+  mask: radial-gradient(circle var(--rad) at var(--tx) var(--ty), transparent 0%, rgb(0 0 0 / 0.55) 55%, #000 100%);
+  animation: rp-flicker 2.6s steps(1, end) infinite;
+}
+.rp-torch__glow {
+  position: absolute; inset: 0; mix-blend-mode: soft-light; pointer-events: none;
+  background: radial-gradient(circle var(--rad) at var(--tx) var(--ty), #ff9a3c 0%, #ff9a3c00 70%);
+  animation: rp-flicker 2.6s steps(1, end) infinite;
+}
+@keyframes rp-flicker {
+  0% { --rad: 30vmax; } 9% { --rad: 32vmax; } 17% { --rad: 29vmax; } 26% { --rad: 33vmax; } 38% { --rad: 30.5vmax; }
+  47% { --rad: 34vmax; } 58% { --rad: 31vmax; } 66% { --rad: 32.5vmax; } 78% { --rad: 29.5vmax; } 89% { --rad: 33vmax; }
+}
+.rp-torch__text { position: relative; z-index: 2; align-self: end; padding-bottom: var(--space-8); }
+.rp-torch__card { max-width: 44ch; padding: var(--space-6) var(--space-6) var(--space-5); background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); box-shadow: 0 30px 80px -30px #000; }
+.rp-torch__card .mm-l { font-size: clamp(1.9rem, 1.3rem + 2cqi, 3.2rem); }
+.rp-torch__paras { display: grid; }
+.rp-torch__paras p { grid-area: 1 / 1; margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink); opacity: 0; translate: 0 10px; transition: opacity 600ms var(--ease-museum), translate 700ms var(--ease-museum); text-wrap: pretty; }
+.rp-torch[data-step="0"] .rp-torch__paras p:nth-child(1),
+.rp-torch[data-step="1"] .rp-torch__paras p:nth-child(2),
+.rp-torch[data-step="2"] .rp-torch__paras p:nth-child(3),
+.rp-torch:not([data-step]) .rp-torch__paras p:nth-child(1) { opacity: 1; translate: 0 0; }
+.rp-torch__card .mm-credit { margin-top: var(--space-4); color: var(--ink-muted); }
+
+/* IV · La paleta de Altamira: cada mineral se «carga» de color mientras lees. */
+.rp-palette { margin: var(--space-6) 0 0; }
+.rp-palette ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4) var(--space-5); }
+.rp-palette li { display: grid; grid-template-columns: auto 1fr; gap: 2px var(--space-3); align-items: center; --f: clamp(0, calc((var(--p, 1) - 0.1 - var(--i) * 0.12) / 0.15), 1); }
+.rp-palette__chip { grid-row: span 2; width: 44px; height: 44px; border-radius: 50% 46% 52% 44%; background: var(--c); border: 1.5px solid var(--border-strong); opacity: calc(0.15 + var(--f) * 0.85); scale: calc(0.7 + var(--f) * 0.3); }
+.rp-palette__name { font: 600 15px/1.2 var(--font-sans); }
+.rp-palette__note { font-size: 14px; line-height: 1.35; color: var(--ink-muted); }
+.rp-palette figcaption { margin-top: var(--space-4); font: italic 400 16px/1.4 var(--font-display); color: var(--ink-muted); }
+
+/* V · Chauvet: dos réplicas escalonadas. */
+.rp-chauvet__pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--grid-gutter); align-items: start; }
+.rp-chauvet__item { margin: 0; }
+.rp-chauvet__item:nth-child(2) { margin-top: var(--space-9); }
+.rp-chauvet__item .mm-media { box-shadow: 0 30px 80px -30px #000; }
+
+/* Pantallas pequeñas y movimiento reducido: la pared se ve entera, sin anclar, con el texto completo. */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .cap section.rp-torch { height: auto; padding-block: var(--space-9); }
+  .rp-torch__sticky { position: static; height: auto; overflow: visible; gap: var(--space-6); }
+  .rp-torch__wall { position: relative; inset: auto; aspect-ratio: 4 / 3; }
+  .rp-torch__dark, .rp-torch__glow { display: none; }
+  .rp-torch__text { padding-bottom: 0; }
+  .rp-torch__card { max-width: none; background: none; backdrop-filter: none; box-shadow: none; padding: 0; }
+  .rp-torch__paras { gap: var(--space-4); }
+  .rp-torch__paras p { grid-area: auto; opacity: 1; translate: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .rp-palette li { --f: 1; }
+}
+
+/* Entrada: el pigmento soplado descubre la pared (canvas encima de la foto; se desvanece al terminar). */
+.spray-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; transition: opacity 900ms var(--ease-museum); }
+.rp-hero__art .mm-media > img { animation: none; }
+
+/* I · El zoom a una mano: el velo se tiñe con el color de la cueva. */
+.rp-hands .cap-zoom__card { background: color-mix(in srgb, var(--bg) 90%, transparent); }
+
+/* V · Chauvet: los leones bajo la antorcha del puntero. */
+.rp-chauvet__item .mm-media.relit { box-shadow: 0 30px 80px -30px #000, 0 0 0 1px #d39a3c22; }

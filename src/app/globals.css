@@ -64,3 +64,6 @@ body {
   background: var(--accent);
   color: var(--on-accent);
 }
+
+/* La página llega por partes: que el navegador no desplace la vista para «seguir» el contenido que aparece arriba. */
+html { overflow-anchor: none; }

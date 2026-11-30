@@ -18,9 +18,15 @@ const UA = "MuseoMundi-build-script/0.1";
 const force = process.argv.includes("--force");
 
 async function get(url) {
-  const res = await fetch(url, { headers: { "User-Agent": UA, "AIC-User-Agent": UA } });
-  if (!res.ok) throw new Error(`${res.status} ${url}`);
-  return res;
+  // Wikimedia limita las descargas seguidas (429): se espera y se reintenta, cada vez un poco más.
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(url, { headers: { "User-Agent": UA, "AIC-User-Agent": UA } });
+    if (res.ok) return res;
+    if (res.status !== 429 || attempt >= 5) throw new Error(`${res.status} ${url}`);
+    const wait = Number(res.headers.get("retry-after")) * 1000 || 4000 * 2 ** attempt;
+    console.log(`  … ${res.status}, reintento en ${Math.round(wait / 1000)} s`);
+    await new Promise((r) => setTimeout(r, wait));
+  }
 }
 
 /** Normaliza cada museo a un mismo formato. Lanza si la obra no es de dominio público. */

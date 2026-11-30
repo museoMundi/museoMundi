@@ -6,7 +6,7 @@ import type { Locale } from "@/i18n/config";
  * Para abrir un movimiento nuevo: cambia su status, dale un theme (tokens en styles/tokens.css) y su contenido.
  */
 
-export type Epoch = "renacimiento" | "barroco" | "impresionismo" | "postimpresionismo" | "bauhaus";
+export type Epoch = "rupestre" | "egipto" | "grecia" | "roma" | "gotico" | "renacimiento" | "barroco" | "impresionismo" | "postimpresionismo" | "bauhaus";
 export type EraId = "prehistoria" | "antiguedad" | "medieval" | "moderna" | "xix" | "xx";
 type L = Record<Locale, string>;
 
@@ -39,22 +39,26 @@ export const eras: { id: EraId; name: L; dates: L; door: string; focus: string }
 const m = (x: Movement) => x;
 
 export const movements: Movement[] = [
-  m({ id: "rupestre", era: "prehistoria", start: -40000, status: "soon", work: "cueva-manos-pared",
+  m({ id: "rupestre", era: "prehistoria", start: -40000, status: "open", theme: "rupestre", work: "cueva-manos-pared",
     slug: { es: "arte-rupestre", en: "cave-art" }, name: { es: "Arte rupestre", en: "Cave art" },
     dates: { es: "hace +40 000 años", en: "40,000+ years ago" },
-    line: { es: "La primera firma: una mano.", en: "The first signature: a hand." } }),
-  m({ id: "egipto", era: "antiguedad", start: -3100, status: "soon", work: "hatshepsut",
+    line: { es: "La primera firma: una mano.", en: "The first signature: a hand." },
+    lab: { es: "la antorcha", en: "the torch" } }),
+  m({ id: "egipto", era: "antiguedad", start: -3100, status: "open", theme: "egipto", work: "hatshepsut",
     slug: { es: "antiguo-egipto", en: "ancient-egypt" }, name: { es: "Antiguo Egipto", en: "Ancient Egypt" },
     dates: { es: "c. 3100 – 30 a. C.", en: "c. 3100 – 30 BC" },
-    line: { es: "Arte para la eternidad: reglas que duran tres mil años.", en: "Art for eternity: rules that last three thousand years." } }),
-  m({ id: "grecia", era: "antiguedad", start: -800, status: "soon", work: "kouros",
+    line: { es: "Arte para la eternidad: reglas que duran tres mil años.", en: "Art for eternity: rules that last three thousand years." } ,
+    lab: { es: "el canon", en: "the canon" } }),
+  m({ id: "grecia", era: "antiguedad", start: -800, status: "open", theme: "grecia", work: "kouros",
     slug: { es: "grecia-clasica", en: "classical-greece" }, name: { es: "Grecia clásica", en: "Classical Greece" },
     dates: { es: "c. 800 – 31 a. C.", en: "c. 800 – 31 BC" },
-    line: { es: "El cuerpo humano como medida de todo.", en: "The human body as the measure of all things." } }),
-  m({ id: "roma", era: "antiguedad", start: -500, status: "soon", work: "boscoreale",
+    line: { es: "El cuerpo humano como medida de todo.", en: "The human body as the measure of all things." },
+    lab: { es: "contrapposto", en: "contrapposto" } }),
+  m({ id: "roma", era: "antiguedad", start: -500, status: "open", theme: "roma", work: "boscoreale-cubiculo",
     slug: { es: "roma", en: "ancient-rome" }, name: { es: "Roma", en: "Ancient Rome" },
     dates: { es: "c. 500 a. C. – 476", en: "c. 500 BC – 476" },
-    line: { es: "Paredes pintadas que parecen ventanas, quince siglos antes de la perspectiva.", en: "Painted walls that look like windows, fifteen centuries before perspective." } }),
+    line: { es: "Paredes pintadas que parecen ventanas, quince siglos antes de la perspectiva.", en: "Painted walls that look like windows, fifteen centuries before perspective." },
+    lab: { es: "el mosaico", en: "the mosaic" } }),
   m({ id: "bizantino", era: "medieval", start: 330, status: "soon", work: "icono-hodegetria",
     slug: { es: "bizantino", en: "byzantine" }, name: { es: "Arte bizantino", en: "Byzantine art" },
     dates: { es: "330 – 1453", en: "330 – 1453" },
@@ -63,10 +67,11 @@ export const movements: Movement[] = [
     slug: { es: "romanico", en: "romanesque" }, name: { es: "Románico", en: "Romanesque" },
     dates: { es: "c. 1000 – 1200", en: "c. 1000 – 1200" },
     line: { es: "Iglesias de piedra que enseñan con imágenes.", en: "Stone churches that teach with pictures." } }),
-  m({ id: "gotico", era: "medieval", start: 1140, status: "soon", work: "duccio-madonna",
+  m({ id: "gotico", era: "medieval", start: 1140, status: "open", theme: "gotico", work: "rosa-chartres",
     slug: { es: "gotico", en: "gothic" }, name: { es: "Gótico", en: "Gothic" },
     dates: { es: "c. 1140 – 1400", en: "c. 1140 – 1400" },
-    line: { es: "Los muros se abren y entra la luz.", en: "Walls open up and light comes in." } }),
+    line: { es: "Los muros se abren y entra la luz.", en: "Walls open up and light comes in." },
+    lab: { es: "la vidriera", en: "the stained glass" } }),
   m({ id: "renacimiento", era: "moderna", start: 1400, status: "open", theme: "renacimiento", work: "carnevale-nacimiento",
     slug: { es: "renacimiento", en: "renaissance" }, name: { es: "Renacimiento", en: "Renaissance" },
     dates: { es: "c. 1400 – 1600", en: "c. 1400 – 1600" },

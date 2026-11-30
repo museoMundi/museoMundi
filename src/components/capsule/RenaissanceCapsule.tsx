@@ -2,7 +2,8 @@ import Link from "next/link";
 import type { CSSProperties } from "react";
 import { href, type Locale } from "@/i18n/config";
 import { renacimiento as c } from "@/content/capsules/renacimiento";
-import { movementByTheme, movements } from "@/content/movements";
+import { movementByTheme } from "@/content/movements";
+import { route1 } from "@/content/routes";
 import { getWork } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
@@ -48,7 +49,7 @@ export function RenaissanceCapsule({ lang }: { lang: Locale }) {
   const city = getWork(c.window.work);
   const carnevale = getWork(c.hero.work);
   const bruegel = getWork(c.bruegel.work);
-  const stop = movements.filter((m) => m.status === "open").indexOf(self) + 1;
+  const stop = route1.indexOf(self.id) + 1;
   const roman = ["I", "II", "III", "IV", "V"][stop - 1];
 
   // La obra en unidades del SVG: 1000 de alto, el ancho según su proporción.

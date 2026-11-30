@@ -18,13 +18,33 @@ import { RenaissanceCapsule } from "@/components/capsule/RenaissanceCapsule";
 import { renacimiento } from "@/content/capsules/renacimiento";
 import { BauhausCapsule } from "@/components/capsule/BauhausCapsule";
 import { bauhaus } from "@/content/capsules/bauhaus";
+import { CaveCapsule } from "@/components/capsule/CaveCapsule";
+import { rupestre } from "@/content/capsules/rupestre";
+import { EgyptCapsule } from "@/components/capsule/EgyptCapsule";
+import { egipto } from "@/content/capsules/egipto";
+import { GreeceCapsule } from "@/components/capsule/GreeceCapsule";
+import { grecia } from "@/content/capsules/grecia";
+import { RomeCapsule } from "@/components/capsule/RomeCapsule";
+import { roma } from "@/content/capsules/roma";
+import { GothicCapsule } from "@/components/capsule/GothicCapsule";
+import { gotico } from "@/content/capsules/gotico";
 import "@/styles/capsule.css";
+import "@/styles/gotico.css";
+import "@/styles/roma.css";
+import "@/styles/grecia.css";
+import "@/styles/egipto.css";
+import "@/styles/rupestre.css";
 import "@/styles/bauhaus.css";
 import "@/styles/renacimiento.css";
 import "@/styles/impresionismo.css";
 
 /** Cápsulas escritas, por id de movimiento. Una sala abierta sin cápsula aún responde 404. */
 const capsules: Record<string, { Component: ComponentType<{ lang: Locale }>; line: Record<Locale, string>; footer: FooterMark }> = {
+  rupestre: { Component: CaveCapsule, line: rupestre.hero.line, footer: { work: "chauvet-caballos", focus: "50% 40%" } },
+  egipto: { Component: EgyptCapsule, line: egipto.hero.line, footer: { work: "nakht-banquete", focus: "50% 40%" } },
+  grecia: { Component: GreeceCapsule, line: grecia.hero.line, footer: { work: "eros-dormido", focus: "55% 55%" } },
+  roma: { Component: RomeCapsule, line: roma.hero.line, footer: { work: "mosaico-romano", focus: "50% 50%" } },
+  gotico: { Component: GothicCapsule, line: gotico.hero.line, footer: { work: "giotto-adoracion", focus: "50% 45%" } },
   renacimiento: { Component: RenaissanceCapsule, line: renacimiento.hero.line, footer: { work: "ciudad-ideal", focus: "50% 62%" } },
   barroco: { Component: BaroqueCapsule, line: barroco.hero.line, footer: { work: "caravaggio-musicos", focus: "50% 24%" } },
   impresionismo: { Component: ImpressionismCapsule, line: impresionismo.hero.line, footer: { work: "caillebotte-lluvia", focus: "50% 45%" } },

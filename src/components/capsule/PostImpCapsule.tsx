@@ -2,7 +2,8 @@ import Link from "next/link";
 import type { CSSProperties } from "react";
 import { href, type Locale } from "@/i18n/config";
 import { postimpresionismo as c } from "@/content/capsules/postimpresionismo";
-import { movementByTheme, movements } from "@/content/movements";
+import { movementByTheme } from "@/content/movements";
+import { route1 } from "@/content/routes";
 import { getWork, labPainting } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
@@ -26,7 +27,7 @@ export function PostImpCapsule({ lang }: { lang: Locale }) {
   const next = movementByTheme("bauhaus")!;
   const prev = movementByTheme("impresionismo")!;
   const before = getWork(c.before.work);
-  const stop = movements.filter((m) => m.status === "open").indexOf(self) + 1;
+  const stop = route1.indexOf(self.id) + 1;
   const roman = ["I", "II", "III", "IV", "V"][stop - 1];
   const seurat = getWork(c.seurat.work);
 

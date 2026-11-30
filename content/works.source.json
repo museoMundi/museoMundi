@@ -917,5 +917,513 @@
     },
     "museum": "Wikimedia Commons",
     "focus": "50% 50%"
+  },
+  {
+    "slug": "lascaux-uros",
+    "source": "commons",
+    "id": "Lascaux, replica 03.JPG",
+    "title": {
+      "es": "Lascaux: caballos y uros (réplica)",
+      "en": "Lascaux: horses and aurochs (replica)"
+    },
+    "artist": {
+      "es": "Pintores del Paleolítico, Dordoña (Francia)",
+      "en": "Palaeolithic painters, Dordogne (France)"
+    },
+    "date": {
+      "es": "hace unos 17 000 años",
+      "en": "about 17,000 years ago"
+    },
+    "museum": "Réplica del Museo Anthropos, Brno (foto: Wikimedia Commons)",
+    "focus": "50% 50%",
+    "large": true
+  },
+  {
+    "slug": "lascaux-caballo",
+    "source": "commons",
+    "id": "Lascaux, horse.JPG",
+    "title": {
+      "es": "Lascaux: el «caballo chino» (réplica)",
+      "en": "Lascaux: the “Chinese horse” (replica)"
+    },
+    "artist": {
+      "es": "Pintores del Paleolítico, Dordoña (Francia)",
+      "en": "Palaeolithic painters, Dordogne (France)"
+    },
+    "date": {
+      "es": "hace unos 17 000 años",
+      "en": "about 17,000 years ago"
+    },
+    "museum": "Réplica del Museo Anthropos, Brno (foto: Wikimedia Commons)",
+    "focus": "55% 50%"
+  },
+  {
+    "slug": "altamira-bisonte",
+    "source": "commons",
+    "id": "Altamira, bison, museum.JPG",
+    "title": {
+      "es": "Altamira: bisonte del techo de los policromos (réplica)",
+      "en": "Altamira: bison from the polychrome ceiling (replica)"
+    },
+    "artist": {
+      "es": "Pintores del Paleolítico, Cantabria (España)",
+      "en": "Palaeolithic painters, Cantabria (Spain)"
+    },
+    "date": {
+      "es": "hace unos 15 000 años",
+      "en": "about 15,000 years ago"
+    },
+    "museum": "Réplica del Museo Anthropos, Brno (foto: Wikimedia Commons)",
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "chauvet-leones",
+    "source": "commons",
+    "id": "Lions painting, Chauvet Cave (museum replica).jpg",
+    "title": {
+      "es": "Chauvet: la manada de leones (réplica)",
+      "en": "Chauvet: the pride of lions (replica)"
+    },
+    "artist": {
+      "es": "Pintores del Paleolítico, Ardèche (Francia)",
+      "en": "Palaeolithic painters, Ardèche (France)"
+    },
+    "date": {
+      "es": "hace más de 30 000 años",
+      "en": "more than 30,000 years ago"
+    },
+    "museum": "Réplica del Museo Anthropos, Brno (foto: Wikimedia Commons)",
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "chauvet-caballos",
+    "source": "commons",
+    "id": "Paintings from the Chauvet cave (museum replica).jpg",
+    "title": {
+      "es": "Chauvet: el panel de los caballos (réplica)",
+      "en": "Chauvet: the panel of horses (replica)"
+    },
+    "artist": {
+      "es": "Pintores del Paleolítico, Ardèche (Francia)",
+      "en": "Palaeolithic painters, Ardèche (France)"
+    },
+    "date": {
+      "es": "hace más de 30 000 años",
+      "en": "more than 30,000 years ago"
+    },
+    "museum": "Réplica del Museo Anthropos, Brno (foto: Wikimedia Commons)",
+    "focus": "50% 40%"
+  },
+  {
+    "slug": "menna-caza",
+    "source": "met",
+    "id": 548437,
+    "large": true,
+    "title": {
+      "es": "Menna y su familia cazan en los pantanos (copia de la tumba de Menna)",
+      "en": "Menna and Family Hunting in the Marshes (copy from the Tomb of Menna)"
+    },
+    "date": {
+      "es": "copia de 1924; original c. 1396–1347 a. C.",
+      "en": "copy 1924; original c. 1396–1347 BC"
+    },
+    "focus": "30% 45%"
+  },
+  {
+    "slug": "menna-cosecha",
+    "source": "met",
+    "id": 548574,
+    "title": {
+      "es": "Escenas de cosecha (copia de la tumba de Menna)",
+      "en": "Harvest Scenes (copy from the Tomb of Menna)"
+    },
+    "date": {
+      "es": "original c. 1396–1347 a. C.",
+      "en": "original c. 1396–1347 BC"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "nakht-banquete",
+    "source": "met",
+    "id": 548576,
+    "large": true,
+    "title": {
+      "es": "Banquete con músicas (copia de la tumba de Nakht)",
+      "en": "Banquet Scene with Musicians (copy from the Tomb of Nakht)"
+    },
+    "date": {
+      "es": "copia de 1908–1914; original c. 1410–1370 a. C.",
+      "en": "copy 1908–1914; original c. 1410–1370 BC"
+    },
+    "focus": "40% 45%"
+  },
+  {
+    "slug": "senenmut-boceto",
+    "source": "met",
+    "id": 547684,
+    "title": {
+      "es": "Boceto con cuadrícula de Senenmut",
+      "en": "Artist’s Gridded Sketch of Senenmut"
+    },
+    "artist": {
+      "es": "Dibujante de Tebas",
+      "en": "Theban draughtsman"
+    },
+    "date": {
+      "es": "c. 1473–1458 a. C.",
+      "en": "c. 1473–1458 BC"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "ramses-boceto",
+    "source": "met",
+    "id": 548356,
+    "title": {
+      "es": "Boceto de Ramsés IV",
+      "en": "Artist’s Sketch of Ramesses IV"
+    },
+    "artist": {
+      "es": "Dibujante de Tebas",
+      "en": "Theban draughtsman"
+    },
+    "date": {
+      "es": "c. 1166–1158 a. C.",
+      "en": "c. 1166–1158 BC"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "meketre-panaderia",
+    "source": "met",
+    "id": 544258,
+    "title": {
+      "es": "Maqueta de panadería y cervecería de la tumba de Meketre",
+      "en": "Model Bakery and Brewery from the Tomb of Meketre"
+    },
+    "artist": {
+      "es": "Antiguo Egipto, Reino Medio",
+      "en": "Ancient Egypt, Middle Kingdom"
+    },
+    "date": {
+      "es": "c. 1981–1975 a. C.",
+      "en": "c. 1981–1975 BC"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "nesiamun-libro",
+    "source": "met",
+    "id": 550820,
+    "large": true,
+    "title": {
+      "es": "Libro de los Muertos de Nesiamun",
+      "en": "Nesiamun’s Book of the Dead"
+    },
+    "artist": {
+      "es": "Antiguo Egipto, Tercer Período Intermedio",
+      "en": "Ancient Egypt, Third Intermediate Period"
+    },
+    "date": {
+      "es": "c. 1080–945 a. C.",
+      "en": "c. 1080–945 BC"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "diadumeno",
+    "source": "met",
+    "id": 246991,
+    "large": true,
+    "title": {
+      "es": "Diadúmeno (joven que se ciñe una cinta)",
+      "en": "Diadoumenos (youth tying a fillet around his head)"
+    },
+    "artist": {
+      "es": "Copia romana de un bronce de Policleto",
+      "en": "Roman copy of a bronze by Polykleitos"
+    },
+    "date": {
+      "es": "s. I–II d. C.; original c. 430 a. C.",
+      "en": "1st–2nd century AD; original c. 430 BC"
+    },
+    "focus": "50% 35%"
+  },
+  {
+    "slug": "amazona-herida",
+    "source": "met",
+    "id": 253373,
+    "title": {
+      "es": "Amazona herida",
+      "en": "Wounded Amazon"
+    },
+    "artist": {
+      "es": "Copia romana de un bronce griego",
+      "en": "Roman copy of a Greek bronze"
+    },
+    "date": {
+      "es": "s. I–II d. C.; original c. 450–425 a. C.",
+      "en": "1st–2nd century AD; original c. 450–425 BC"
+    },
+    "focus": "50% 30%"
+  },
+  {
+    "slug": "eros-dormido",
+    "source": "met",
+    "id": 254502,
+    "large": true,
+    "title": {
+      "es": "Eros dormido",
+      "en": "Eros Sleeping"
+    },
+    "artist": {
+      "es": "Escultor helenístico",
+      "en": "Hellenistic sculptor"
+    },
+    "date": {
+      "es": "s. III–II a. C.",
+      "en": "3rd–2nd century BC"
+    },
+    "focus": "55% 50%"
+  },
+  {
+    "slug": "exekias-anfora",
+    "source": "met",
+    "id": 250551,
+    "title": {
+      "es": "Ánfora de figuras negras",
+      "en": "Black-figure neck-amphora"
+    },
+    "artist": {
+      "es": "Exequias",
+      "en": "Exekias"
+    },
+    "date": {
+      "es": "c. 540 a. C.",
+      "en": "c. 540 BC"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "berlin-hidria",
+    "source": "met",
+    "id": 248307,
+    "title": {
+      "es": "Hidria de figuras rojas",
+      "en": "Red-figure hydria"
+    },
+    "artist": {
+      "es": "Pintor de Berlín",
+      "en": "Berlin Painter"
+    },
+    "date": {
+      "es": "c. 500 a. C.",
+      "en": "c. 500 BC"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "boscoreale-cubiculo",
+    "source": "met",
+    "id": 247017,
+    "large": true,
+    "title": {
+      "es": "Dormitorio (cubiculum) de la villa de P. Fannius Synistor en Boscoreale",
+      "en": "Cubiculum (bedroom) from the Villa of P. Fannius Synistor at Boscoreale"
+    },
+    "artist": {
+      "es": "Pintores romanos",
+      "en": "Roman painters"
+    },
+    "date": {
+      "es": "c. 50–40 a. C.",
+      "en": "c. 50–40 BC"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "retrato-romano",
+    "source": "met",
+    "id": 251040,
+    "title": {
+      "es": "Retrato de un hombre",
+      "en": "Portrait of a man"
+    },
+    "artist": {
+      "es": "Escultor romano",
+      "en": "Roman sculptor"
+    },
+    "date": {
+      "es": "finales del s. I a. C.",
+      "en": "late 1st century BC"
+    },
+    "focus": "50% 40%"
+  },
+  {
+    "slug": "caracalla",
+    "source": "met",
+    "id": 253592,
+    "title": {
+      "es": "Retrato del emperador Caracalla",
+      "en": "Portrait of the emperor Caracalla"
+    },
+    "artist": {
+      "es": "Escultor romano",
+      "en": "Roman sculptor"
+    },
+    "date": {
+      "es": "212–217 d. C.",
+      "en": "AD 212–217"
+    },
+    "focus": "50% 40%"
+  },
+  {
+    "slug": "fayum-mujer",
+    "source": "met",
+    "id": 547860,
+    "large": true,
+    "title": {
+      "es": "Retrato de una joven vestida de rojo",
+      "en": "Portrait of a young woman in red"
+    },
+    "artist": {
+      "es": "Pintor del Egipto romano",
+      "en": "Painter in Roman Egypt"
+    },
+    "date": {
+      "es": "90–120 d. C.",
+      "en": "AD 90–120"
+    },
+    "focus": "50% 35%"
+  },
+  {
+    "slug": "fayum-eutiques",
+    "source": "met",
+    "id": 547951,
+    "title": {
+      "es": "Retrato del niño Eutiques",
+      "en": "Portrait of the Boy Eutyches"
+    },
+    "artist": {
+      "es": "Pintor del Egipto romano",
+      "en": "Painter in Roman Egypt"
+    },
+    "date": {
+      "es": "100–150 d. C.",
+      "en": "AD 100–150"
+    },
+    "focus": "50% 35%"
+  },
+  {
+    "slug": "fayum-hombre",
+    "source": "met",
+    "id": 547857,
+    "title": {
+      "es": "Retrato de un hombre con un lunar en la nariz",
+      "en": "Portrait of a man with a mole on his nose"
+    },
+    "artist": {
+      "es": "Pintor del Egipto romano",
+      "en": "Painter in Roman Egypt"
+    },
+    "date": {
+      "es": "130–150 d. C.",
+      "en": "AD 130–150"
+    },
+    "focus": "50% 35%"
+  },
+  {
+    "slug": "mosaico-romano",
+    "source": "met",
+    "id": 253565,
+    "large": true,
+    "title": {
+      "es": "Panel de un suelo de mosaico",
+      "en": "Mosaic floor panel"
+    },
+    "artist": {
+      "es": "Mosaístas romanos",
+      "en": "Roman mosaicists"
+    },
+    "date": {
+      "es": "s. II d. C.",
+      "en": "2nd century AD"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "rosa-chartres",
+    "source": "commons",
+    "id": "Chartres - cathédrale - rosace nord.jpg",
+    "large": true,
+    "title": {
+      "es": "Rosetón norte de la catedral de Chartres",
+      "en": "North rose window, Chartres Cathedral"
+    },
+    "artist": {
+      "es": "Vidrieros de Chartres",
+      "en": "Chartres glaziers"
+    },
+    "date": {
+      "es": "c. 1230",
+      "en": "c. 1230"
+    },
+    "museum": "Catedral de Chartres (foto: Wikimedia Commons)",
+    "focus": "50% 32%"
+  },
+  {
+    "slug": "giotto-adoracion",
+    "source": "met",
+    "id": 436504,
+    "title": {
+      "es": "La Adoración de los Magos",
+      "en": "The Adoration of the Magi"
+    },
+    "artist": {
+      "es": "Giotto di Bondone",
+      "en": "Giotto di Bondone"
+    },
+    "date": {
+      "es": "posiblemente c. 1320",
+      "en": "possibly c. 1320"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "simone-virgen",
+    "source": "met",
+    "id": 459136,
+    "title": {
+      "es": "Virgen con el Niño",
+      "en": "Madonna and Child"
+    },
+    "artist": {
+      "es": "Simone Martini",
+      "en": "Simone Martini"
+    },
+    "date": {
+      "es": "c. 1326",
+      "en": "c. 1326"
+    },
+    "focus": "50% 40%"
+  },
+  {
+    "slug": "vidriera-cabeza",
+    "source": "met",
+    "id": 467269,
+    "title": {
+      "es": "Fragmento de vidriera: cabeza",
+      "en": "Stained glass fragment: head"
+    },
+    "artist": {
+      "es": "Vidriero francés",
+      "en": "French glazier"
+    },
+    "date": {
+      "es": "1200–1215",
+      "en": "1200–1215"
+    },
+    "focus": "50% 45%"
   }
 ]

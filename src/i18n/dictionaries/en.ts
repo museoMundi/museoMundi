@@ -154,6 +154,7 @@ export const en: Dictionary = {
     visited: "Visited on",
     route2: {
       kicker: "Next route",
+      kickerOpen: "Second route",
       name: "From the cave to the <em>cathedral</em>.",
       lead: "Five rooms before the Renaissance: the hands of Patagonia, the Egyptian canon, the Greek body, Roman frescoes and the light of stained glass.",
       soon: "In preparation",

@@ -1,0 +1,64 @@
+/* ═════════════════ Sala de Roma ═════════════════ */
+html:has(.cap[data-theme="roma"]) { background: #f2e9d8; }
+
+/* Entrada: el dormitorio; al bajar, la foto se acerca como si entraras por la puerta. */
+@container (min-width: 1024px) {
+  .ro-hero .cap-hero__text { grid-column: 1 / span 5; }
+  .ro-hero__art.cap-hero__art { grid-column: 6 / -1; width: 100%; }
+}
+.ro-hero__art::before { display: none; }
+.ro-hero__art .mm-media { overflow: hidden; }
+.ro-hero__art .mm-media > img { animation: ro-enter 2200ms var(--ease-museum) 150ms both; scale: calc(1 + var(--p, 0) * 0.35); transform-origin: 55% 50%; }
+@keyframes ro-enter { from { opacity: 0; filter: blur(6px); } }
+
+/* I · La pared del fondo: la tarjeta en el color de la sala. */
+.ro-room .cap-zoom__card { background: color-mix(in srgb, var(--bg) 93%, transparent); }
+
+/* II · Bustos con su luz: escalonados, a ritmos distintos con el scroll. */
+.ro-busts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--grid-gutter); align-items: start; }
+.ro-bust { translate: 0 calc((0.5 - var(--p, 0.5)) * (40px + var(--i) * 50px)); }
+.ro-bust:nth-child(2) { margin-top: var(--space-9); }
+.ro-bust .mm-media { box-shadow: var(--shadow-object); }
+.ro-hint { margin: var(--space-4) 0 0; font: italic 400 17px/1.4 var(--font-display); color: var(--ink-muted); }
+@media (pointer: coarse) { .ro-hint { display: none; } }
+
+/* III · El mosaico */
+.ro-lab { max-width: min(100%, 480px, calc(58svh * 0.8 + 2px)); justify-self: center; width: 100%; }
+.mo-stage { position: relative; overflow: hidden; touch-action: manipulation; cursor: zoom-in; user-select: none; }
+.mo-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.mo-original { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; opacity: 0; transition: opacity 200ms ease-out; pointer-events: none; }
+.mo-original.is-on { opacity: 1; }
+.mo-count { font: 500 14px/1.2 var(--font-sans); color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+.ro-ref { margin: var(--space-6) 0 0; display: grid; grid-template-columns: 130px 1fr; gap: var(--space-4); align-items: start; }
+.ro-ref .mm-media { box-shadow: var(--shadow-object); }
+.ro-ref figcaption p { margin: 0; font-size: 16px; line-height: 1.55; color: var(--ink-muted); }
+.ro-ref figcaption .mm-credit { margin-top: var(--space-2); font-size: 13px; }
+
+/* IV · El Fayum: tres rostros que suben y se aclaran uno tras otro. */
+.ro-fayum__head { display: grid; gap: var(--space-4) var(--grid-gutter); align-items: start; margin-bottom: var(--space-8); }
+.ro-fayum__head .mm-l { margin: 0; }
+.ro-fayum__paras p { font-size: 18px; line-height: 1.6; max-width: 50ch; text-wrap: pretty; }
+@container (min-width: 1024px) {
+  .ro-fayum__head { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .ro-fayum__head > :first-child { grid-column: 1 / span 5; }
+  .ro-fayum__paras { grid-column: 7 / -1; }
+}
+.ro-fayum__row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--grid-gutter); align-items: start; }
+.ro-face {
+  --f: clamp(0, calc((var(--p, 1) - 0.12 - var(--i) * 0.08) / 0.2), 1);
+  opacity: calc(0.15 + var(--f) * 0.85); translate: 0 calc((1 - var(--f)) * 60px);
+  filter: grayscale(calc(1 - var(--f))) brightness(calc(0.6 + var(--f) * 0.4));
+}
+.ro-face:nth-child(2) { margin-top: var(--space-8); }
+.ro-face .mm-media { box-shadow: var(--shadow-object); }
+
+@media (max-width: 767px) {
+  .ro-fayum__row { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 62%; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .ro-face { scroll-snap-align: center; }
+  .ro-face:nth-child(2) { margin-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ro-hero__art .mm-media > img { animation: none; scale: 1; }
+  .ro-bust { translate: none; }
+  .ro-face { --f: 1; }
+}

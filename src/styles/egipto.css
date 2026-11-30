@@ -1,0 +1,119 @@
+/* ═════════════════ Sala del Antiguo Egipto ═════════════════ */
+html:has(.cap[data-theme="egipto"]) { background: #efe4cc; }
+
+/* Entrada: la pintura se descubre desde el centro hacia los lados, como una pared que se limpia. */
+@container (min-width: 1024px) {
+  .eg-hero .cap-hero__text { grid-column: 1 / span 5; }
+  .eg-hero__art.cap-hero__art { grid-column: 6 / -1; width: 100%; }
+}
+.eg-hero__art::before { display: none; }
+.eg-hero__art .mm-media { animation: eg-open 1600ms var(--ease-curtain) 200ms both; }
+.eg-hero__art .mm-media > img { animation: none; }
+@keyframes eg-open { from { clip-path: inset(0 50% 0 50%); } to { clip-path: inset(0 0 0 0); } }
+
+/* I · Hatshepsut: la estatua, más estrecha. */
+.eg-statue { justify-self: center; width: min(100%, 380px); }
+
+/* II · El boceto con cuadrícula, junto al texto del laboratorio. */
+.eg-sketch { margin: var(--space-6) 0 0; display: grid; grid-template-columns: 120px 1fr; gap: var(--space-4); align-items: start; }
+.eg-sketch .mm-media { box-shadow: var(--shadow-object); }
+.eg-sketch figcaption p { margin: 0; font-size: 16px; line-height: 1.55; color: var(--ink-muted); }
+.eg-sketch figcaption .mm-credit { margin-top: var(--space-2); font-size: 13px; }
+
+/* El laboratorio del canon */
+.cn-stage { position: relative; overflow: hidden; background: var(--media); }
+.cn-over { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.cn-grid line { stroke: #a8442a; stroke-width: 1; vector-effect: non-scaling-stroke; opacity: 0; transition: opacity 400ms ease-out; }
+.cn-grid line.is-key { stroke-width: 2; }
+.cn-grid.is-on line { opacity: 0.55; }
+.cn-grid.is-on line.is-key { opacity: 0.95; }
+.cn-part { fill: #1f4e8c1f; stroke: #1f4e8c; stroke-width: 2.5; vector-effect: non-scaling-stroke; opacity: 0; transform-box: fill-box; transform-origin: center; scale: 0.85; transition: opacity 300ms ease-out, scale 400ms cubic-bezier(0.23, 1, 0.32, 1); }
+.cn-part.is-on { opacity: 1; scale: 1; }
+.cn-marks { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity 400ms ease-out; }
+.cn-marks.is-on { opacity: 1; }
+.cn-marks span { position: absolute; translate: 8px -50%; font: 600 13px/1 var(--font-sans); color: #a8442a; background: color-mix(in srgb, var(--paper) 85%, transparent); padding: 2px 5px; }
+.cn-foot { align-items: center; }
+.cn-parts { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--border-strong); }
+.cn-chip { all: unset; cursor: pointer; min-height: 40px; display: inline-flex; align-items: center; padding: 0 14px; font: 500 14px/1 var(--font-sans); color: var(--ink); transition: background-color 120ms ease-out, color 120ms ease-out; }
+.cn-chip + .cn-chip { border-left: 1px solid var(--border-strong); }
+.cn-chip[aria-checked="true"] { background: var(--accent); color: var(--on-accent); }
+.cn-chip:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.cn-toggle { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; font: 500 15px/1.2 var(--font-sans); cursor: pointer; }
+.cn-toggle input { width: 18px; height: 18px; accent-color: #a8442a; }
+.cn-text { flex-basis: 100%; min-height: 3em; }
+@media (prefers-reduced-motion: reduce) { .cn-part, .cn-grid line, .cn-marks { transition: none; } }
+
+/* III · El papiro: la fila se desplaza de lado con el scroll. */
+.cap section.eg-papyrus { position: relative; height: calc(100svh + var(--overflow, 0px)); padding: 0; }
+.eg-papyrus__sticky { position: sticky; top: 0; height: 100svh; min-height: 640px; overflow: hidden; display: grid; grid-template-rows: auto 1fr auto; padding-block: calc(72px + var(--space-6)) var(--space-6); gap: var(--space-5); }
+.eg-papyrus__head { display: grid; gap: var(--space-4) var(--grid-gutter); align-items: end; }
+.eg-papyrus__head .mm-l { margin: 0; }
+.eg-papyrus__paras p { margin: 0 0 var(--space-3); font-size: 17px; line-height: 1.6; color: var(--ink-muted); max-width: 52ch; text-wrap: pretty; }
+@container (min-width: 1024px) {
+  .eg-papyrus__head { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .eg-papyrus__head > :first-child { grid-column: 1 / span 5; }
+  .eg-papyrus__paras { grid-column: 7 / -1; }
+}
+.eg-papyrus__track { overflow: hidden; align-self: center; }
+.eg-papyrus__roll { --h: min(50svh, 500px); height: var(--h); width: calc(var(--h) * var(--r)); margin-inline: var(--page-margin); background: var(--media); box-shadow: var(--shadow-object); translate: calc(var(--p, 0) * -1 * var(--overflow, 0px)) 0; will-change: translate; }
+.eg-papyrus__roll img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.eg-papyrus__credit { margin-block: 0; color: var(--ink-muted); }
+
+/* IV · La vida cotidiana: la cosecha a lo ancho y la maqueta a su lado. */
+.eg-life__head { display: grid; gap: var(--space-4) var(--grid-gutter); align-items: start; margin-bottom: var(--space-8); }
+.eg-life__head .mm-l { margin: 0; }
+.eg-life__paras p { font-size: 18px; line-height: 1.6; max-width: 52ch; text-wrap: pretty; }
+.eg-life__works { display: grid; gap: var(--space-7) var(--grid-gutter); align-items: end; }
+.eg-life__works .mm-media { box-shadow: var(--shadow-object); }
+@container (min-width: 1024px) {
+  .eg-life__head { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .eg-life__head > :first-child { grid-column: 1 / span 5; }
+  .eg-life__paras { grid-column: 7 / -1; }
+  .eg-life__works { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .eg-life__works > :first-child { grid-column: 1 / span 8; }
+  .eg-life__works > :last-child { grid-column: 9 / -1; }
+}
+
+/* Pantallas pequeñas y movimiento reducido: el papiro se desliza con el dedo. */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .cap section.eg-papyrus { height: auto; padding-block: var(--space-9); }
+  .eg-papyrus__sticky { position: static; height: auto; min-height: 0; padding: 0; overflow: visible; }
+  .eg-papyrus__track { overflow-x: auto; }
+  .eg-papyrus__roll { --h: 46svh; translate: none; }
+}
+@media (prefers-reduced-motion: reduce) { .eg-hero__art .mm-media { animation: none; } }
+
+/* I · Hatshepsut se recompone: 35 fragmentos vuelven a su sitio mientras lees (--k de 0 a 1). */
+.eg-statue { justify-self: center; width: min(100%, 380px); --k: clamp(0, calc((var(--p, 1) - 0.08) / 0.55), 1); }
+.eg-shards { position: relative; overflow: visible; background: transparent; }
+.eg-shards > img { opacity: clamp(0, calc((var(--k) - 0.97) * 40), 1); }
+.eg-shards__set { position: absolute; inset: 0; opacity: calc(1 - clamp(0, calc((var(--k) - 0.97) * 40), 1)); }
+.eg-shards__set span {
+  --ki: clamp(0, calc((var(--k) - var(--d)) / 0.75), 1);
+  position: absolute; left: var(--l); top: var(--t);
+  width: calc(100% / var(--cols) + 0.5px); height: calc(100% / var(--rows) + 0.5px);
+  background-image: var(--src); background-size: calc(var(--cols) * 100%) calc(var(--rows) * 100%); background-position: var(--x) var(--y);
+  translate: calc((1 - var(--ki)) * var(--dx)) calc((1 - var(--ki)) * var(--dy));
+  rotate: calc((1 - var(--ki)) * var(--rot));
+  opacity: calc(0.15 + var(--ki) * 0.85);
+  will-change: translate, rotate;
+}
+
+/* IV · Los registros se leen como renglones: primero el de arriba, luego el de abajo. */
+.eg-registers {
+  --a: clamp(0, calc((var(--p, 0) - 0.3) * 10), 1);
+  --b: clamp(0, calc((var(--p, 0) - 0.5) * 10), 1);
+  --c: clamp(0, calc((var(--p, 0) - 0.72) * 10), 1);
+}
+.eg-registers__band { position: absolute; left: 0; right: 0; height: 50%; background: #efe4cc; pointer-events: none; transition: opacity 300ms ease-out; }
+.eg-registers__band--top { top: 0; opacity: calc((var(--b) - var(--c)) * 0.7); }
+.eg-registers__band--bottom { bottom: 0; opacity: calc((var(--a) - var(--b)) * 0.7); }
+.eg-registers__labels { list-style: none; margin: var(--space-4) 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
+.eg-registers__labels li { padding-top: var(--space-2); border-top: 2px solid var(--border); font-size: 16px; line-height: 1.45; color: var(--ink-muted); transition: border-color 300ms ease-out, color 300ms ease-out; }
+.eg-registers__labels li:nth-child(1) { border-top-color: color-mix(in srgb, var(--accent) calc((var(--a) - var(--b)) * 100%), var(--border)); }
+.eg-registers__labels li:nth-child(2) { border-top-color: color-mix(in srgb, var(--accent) calc((var(--b) - var(--c)) * 100%), var(--border)); }
+
+@media (prefers-reduced-motion: reduce) {
+  .eg-statue { --k: 1; }
+  .eg-registers { --a: 0; --b: 0; --c: 0; }
+}

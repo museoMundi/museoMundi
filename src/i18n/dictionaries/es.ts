@@ -157,6 +157,7 @@ export const es = {
     visited: "Visitada el",
     route2: {
       kicker: "Próxima ruta",
+      kickerOpen: "Segunda ruta",
       name: "De la cueva a la <em>catedral</em>.",
       lead: "Cinco salas antes del Renacimiento: las manos de la Patagonia, el canon egipcio, el cuerpo griego, los frescos romanos y la luz de las vidrieras.",
       soon: "En preparación",

@@ -2,7 +2,8 @@ import Link from "next/link";
 import type { CSSProperties } from "react";
 import { href, type Locale } from "@/i18n/config";
 import { impresionismo as c, haystacks } from "@/content/capsules/impresionismo";
-import { movementByTheme, movements } from "@/content/movements";
+import { movementByTheme } from "@/content/movements";
+import { route1 } from "@/content/routes";
 import { getWork, labPainting } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
@@ -48,7 +49,7 @@ export function ImpressionismCapsule({ lang }: { lang: Locale }) {
   const before = getWork(c.before.work);
   const sunrise = getWork("monet-impresion");
   const lilies = getWork("monet-nenufares");
-  const stop = movements.filter((m) => m.status === "open").indexOf(self) + 1;
+  const stop = route1.indexOf(self.id) + 1;
   const roman = ["I", "II", "III", "IV", "V"][stop - 1];
 
   return (

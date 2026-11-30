@@ -2,7 +2,8 @@ import Link from "next/link";
 import type { CSSProperties } from "react";
 import { href, type Locale } from "@/i18n/config";
 import { bauhaus as c } from "@/content/capsules/bauhaus";
-import { movementByTheme, movements } from "@/content/movements";
+import { movementByTheme } from "@/content/movements";
+import { route1 } from "@/content/routes";
 import { getWork } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 import { Split } from "@/components/Split";
@@ -52,7 +53,7 @@ const credit = (slug: string, lang: Locale) => {
 /** La sala de Abstracción y Bauhaus: de las casas de Murnau a una escuela que diseñó el siglo XX. */
 export function BauhausCapsule({ lang }: { lang: Locale }) {
   const self = movementByTheme("bauhaus")!;
-  const stop = movements.filter((m) => m.status === "open").indexOf(self) + 1;
+  const stop = route1.indexOf(self.id) + 1;
   const roman = ["I", "II", "III", "IV", "V"][stop - 1];
   const murnau = getWork(c.before.from);
 

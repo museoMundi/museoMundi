@@ -1,0 +1,89 @@
+/* ═════════════════ Sala de la Grecia clásica ═════════════════ */
+html:has(.cap[data-theme="grecia"]) { background: #f3f1eb; }
+
+/* Entrada: el Diadúmeno, iluminado por la luz que sigue al puntero (WebGL; sin él, la foto). */
+.gr-hero__art { width: min(100%, 420px); }
+.gr-hero__art::before { background: radial-gradient(closest-side, #b24e2614, transparent); }
+.gr-hero__hint { margin: var(--space-3) 0 0; font: italic 400 17px/1.4 var(--font-display); color: var(--ink-muted); }
+@media (pointer: coarse), (prefers-reduced-motion: reduce) { .gr-hero__hint { display: none; } }
+
+/* I · El kurós sube despacio con el scroll, como si se separase del bloque. */
+.gr-kouros__art { justify-self: center; width: min(100%, 340px); translate: 0 calc((0.5 - var(--p, 0.5)) * 90px); }
+.gr-kouros__art .mm-media { box-shadow: var(--shadow-object); }
+
+/* II · Laboratorio del contrapposto */
+.cp-stage { aspect-ratio: auto; display: grid; grid-template-columns: 1fr 1.25fr 1fr; align-items: end; gap: var(--space-4); padding: var(--space-6) var(--space-5) var(--space-4); background: var(--surface-raised); }
+.cp-ref { margin: 0; display: grid; gap: var(--space-2); transition: opacity 200ms ease-out; }
+.cp-ref img { width: 100%; aspect-ratio: 2 / 3; object-fit: contain; object-position: 50% 100%; display: block; background: transparent; mix-blend-mode: multiply; }
+.cp-ref figcaption { font: italic 400 15px/1.3 var(--font-display); color: var(--ink-muted); text-align: center; }
+.cp-fig { width: 100%; height: auto; overflow: visible; }
+.cp-limb { fill: none; stroke: var(--ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.cp-limb--leg { stroke-width: 4.5; }
+.cp-torso { fill: color-mix(in srgb, var(--ink) 6%, transparent); stroke: var(--ink); stroke-width: 4; stroke-linejoin: round; }
+.cp-head { fill: color-mix(in srgb, var(--ink) 6%, transparent); stroke: var(--ink); stroke-width: 4; }
+.cp-guide { stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; }
+.cp-guide--axis { stroke-dasharray: 5 6; stroke-width: 1.5; opacity: 0.7; }
+.cp-note { font: 600 13px/1 var(--font-sans); fill: var(--accent-ink); }
+.cp-range input { width: min(260px, 60vw); }
+
+/* III · Las vasijas: figuras negras y figuras rojas se relevan con el scroll */
+.cap section.gr-vases { position: relative; height: 260svh; padding: 0; background: var(--surface); }
+.gr-vases__sticky { position: sticky; top: 0; height: 100svh; display: grid; align-items: center; padding-top: 72px; overflow: hidden; }
+.gr-vases__grid { display: grid; gap: var(--space-7) var(--grid-gutter); align-items: center; }
+@container (min-width: 1024px) {
+  .gr-vases__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .gr-vases__text { grid-column: 1 / span 5; }
+  .gr-vases__art { grid-column: 7 / -1; }
+}
+.gr-vases__intro { margin: 0 0 var(--space-6); font-size: 18px; line-height: 1.6; color: var(--ink-muted); max-width: 42ch; text-wrap: pretty; }
+.gr-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-4); }
+.gr-steps li { padding-top: var(--space-3); border-top: 1px solid var(--border); opacity: 0.32; transition: opacity var(--duration-slow) var(--ease-museum), border-color var(--duration-slow); }
+.gr-steps h3 { margin: 0 0 var(--space-1); font: 600 clamp(1.4rem, 1.1rem + 0.8cqi, 1.9rem)/1.15 var(--font-epoch); }
+.gr-steps p { margin: 0; font-size: 17px; line-height: 1.55; color: var(--ink-muted); max-width: 44ch; text-wrap: pretty; }
+.gr-vases[data-step="0"] .gr-steps li:nth-child(1), .gr-vases[data-step="1"] .gr-steps li:nth-child(2), .gr-vases:not([data-step]) .gr-steps li:nth-child(1) { opacity: 1; border-top-color: var(--accent-edge); }
+.gr-vases__art { display: grid; place-items: center; }
+.gr-vase { grid-area: 1 / 1; margin: 0; width: min(100%, calc((100svh - 72px - 8rem) * 0.95)); opacity: 0; scale: 0.94; rotate: -2deg; transition: opacity 700ms var(--ease-museum), scale 900ms var(--ease-museum), rotate 900ms var(--ease-museum); }
+.gr-vase .mm-media { background: transparent; }
+.gr-vase .mm-media > img { width: 100%; height: 100%; object-fit: contain; display: block; mix-blend-mode: multiply; }
+.gr-vases[data-step="0"] .gr-vase:nth-child(1), .gr-vases[data-step="1"] .gr-vase:nth-child(2), .gr-vases:not([data-step]) .gr-vase:nth-child(1) { opacity: 1; scale: 1; rotate: 0deg; }
+
+/* IV · Lo helenístico: el Eros dormido a lo ancho, la Amazona de pie a su lado */
+.gr-hell__head { margin-bottom: var(--space-7); }
+.gr-hell__head .mm-l { margin: 0; }
+.gr-hell__grid { display: grid; gap: var(--space-7) var(--grid-gutter); align-items: start; }
+.gr-hell__grid .mm-media { box-shadow: var(--shadow-object); }
+.gr-hell__text p { font-size: 18px; line-height: 1.6; max-width: 46ch; text-wrap: pretty; }
+.gr-hell__eros { translate: 0 calc((0.5 - var(--p, 0.5)) * 40px); }
+.gr-hell__amazon { translate: 0 calc((0.5 - var(--p, 0.5)) * -60px); }
+@container (min-width: 1024px) {
+  .gr-hell__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .gr-hell__eros { grid-column: 1 / span 8; grid-row: 1; }
+  .gr-hell__amazon { grid-column: 10 / -1; grid-row: 1 / span 2; margin-top: var(--space-9); }
+  .gr-hell__text { grid-column: 1 / span 7; grid-row: 2; }
+}
+/* El Eros respira despacio mientras duerme. */
+@keyframes gr-breathe { 0%, 100% { scale: 1; } 50% { scale: 1.012; } }
+.gr-hell__eros .mm-media > img { animation: gr-breathe 6s ease-in-out infinite; transform-origin: 60% 70%; }
+
+/* Pantallas pequeñas y movimiento reducido */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .cap section.gr-vases { height: auto; padding-block: var(--space-9); }
+  .gr-vases__sticky { position: static; height: auto; padding-top: 0; overflow: visible; }
+  .gr-vases__art { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
+  .gr-vase { grid-area: auto; width: auto; opacity: 1; scale: 1; rotate: 0deg; }
+  .gr-steps li { opacity: 1; }
+  .cp-stage { grid-template-columns: 1fr 1.4fr 1fr; gap: var(--space-2); padding-inline: var(--space-3); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gr-kouros__art, .gr-hell__eros, .gr-hell__amazon { translate: none; }
+  .gr-hell__eros .mm-media > img { animation: none; }
+}
+
+/* Brillo del mármol en la entrada: luz cálida donde está el puntero, sombra suave en el lado opuesto. */
+.sheen {
+  position: absolute; inset: 0; pointer-events: none;
+  background:
+    radial-gradient(circle at var(--sx, 32%) var(--sy, 22%), #fff7e8cc 0%, #fff7e800 42%),
+    radial-gradient(circle at calc(100% - var(--sx, 32%)) calc(100% - var(--sy, 22%)), #1b1c1e55 0%, #1b1c1e00 55%);
+  mix-blend-mode: soft-light;
+}

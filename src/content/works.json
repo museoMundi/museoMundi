@@ -3330,5 +3330,1917 @@
         }
       ]
     }
+  },
+  "lascaux-uros": {
+    "slug": "lascaux-uros",
+    "title": {
+      "es": "Lascaux: caballos y uros (réplica)",
+      "en": "Lascaux: horses and aurochs (replica)"
+    },
+    "artist": {
+      "es": "Pintores del Paleolítico, Dordoña (Francia)",
+      "en": "Palaeolithic painters, Dordogne (France)"
+    },
+    "date": {
+      "es": "hace unos 17 000 años",
+      "en": "about 17,000 years ago"
+    },
+    "museum": "Réplica del Museo Anthropos, Brno (foto: Wikimedia Commons)",
+    "photographer": "HTO",
+    "url": "https://commons.wikimedia.org/wiki/File:Lascaux,_replica_03.JPG",
+    "license": "Dominio público",
+    "color": "#a8a8a8",
+    "ratio": 1.3333,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/lascaux-uros-640.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/works/lascaux-uros-1280.webp",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "/works/lascaux-uros-2000.webp",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "/works/lascaux-uros-2800.webp",
+        "width": 2800,
+        "height": 2100
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Lascaux,_replica_03.JPG",
+      "license": "Dominio público",
+      "photographer": "HTO",
+      "color": "#a8a8a8",
+      "ratio": 1.3333,
+      "sizes": [
+        {
+          "src": "/works/lascaux-uros-640.webp",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "src": "/works/lascaux-uros-1280.webp",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/works/lascaux-uros-2000.webp",
+          "width": 2000,
+          "height": 1500
+        },
+        {
+          "src": "/works/lascaux-uros-2800.webp",
+          "width": 2800,
+          "height": 2100
+        }
+      ]
+    }
+  },
+  "lascaux-caballo": {
+    "slug": "lascaux-caballo",
+    "title": {
+      "es": "Lascaux: el «caballo chino» (réplica)",
+      "en": "Lascaux: the “Chinese horse” (replica)"
+    },
+    "artist": {
+      "es": "Pintores del Paleolítico, Dordoña (Francia)",
+      "en": "Palaeolithic painters, Dordogne (France)"
+    },
+    "date": {
+      "es": "hace unos 17 000 años",
+      "en": "about 17,000 years ago"
+    },
+    "museum": "Réplica del Museo Anthropos, Brno (foto: Wikimedia Commons)",
+    "photographer": "HTO",
+    "url": "https://commons.wikimedia.org/wiki/File:Lascaux,_horse.JPG",
+    "license": "Dominio público",
+    "color": "#787878",
+    "ratio": 1.0451,
+    "focus": "55% 50%",
+    "sizes": [
+      {
+        "src": "/works/lascaux-caballo-640.webp",
+        "width": 640,
+        "height": 612
+      },
+      {
+        "src": "/works/lascaux-caballo-1280.webp",
+        "width": 1280,
+        "height": 1225
+      },
+      {
+        "src": "/works/lascaux-caballo-1924.webp",
+        "width": 1924,
+        "height": 1841
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Lascaux,_horse.JPG",
+      "license": "Dominio público",
+      "photographer": "HTO",
+      "color": "#787878",
+      "ratio": 1.0451,
+      "sizes": [
+        {
+          "src": "/works/lascaux-caballo-640.webp",
+          "width": 640,
+          "height": 612
+        },
+        {
+          "src": "/works/lascaux-caballo-1280.webp",
+          "width": 1280,
+          "height": 1225
+        },
+        {
+          "src": "/works/lascaux-caballo-1924.webp",
+          "width": 1924,
+          "height": 1841
+        }
+      ]
+    }
+  },
+  "altamira-bisonte": {
+    "slug": "altamira-bisonte",
+    "title": {
+      "es": "Altamira: bisonte del techo de los policromos (réplica)",
+      "en": "Altamira: bison from the polychrome ceiling (replica)"
+    },
+    "artist": {
+      "es": "Pintores del Paleolítico, Cantabria (España)",
+      "en": "Palaeolithic painters, Cantabria (Spain)"
+    },
+    "date": {
+      "es": "hace unos 15 000 años",
+      "en": "about 15,000 years ago"
+    },
+    "museum": "Réplica del Museo Anthropos, Brno (foto: Wikimedia Commons)",
+    "photographer": "HTO",
+    "url": "https://commons.wikimedia.org/wiki/File:Altamira,_bison,_museum.JPG",
+    "license": "Dominio público",
+    "color": "#a8b8b8",
+    "ratio": 1.3333,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/altamira-bisonte-640.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/works/altamira-bisonte-1280.webp",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "/works/altamira-bisonte-2000.webp",
+        "width": 2000,
+        "height": 1500
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Altamira,_bison,_museum.JPG",
+      "license": "Dominio público",
+      "photographer": "HTO",
+      "color": "#a8b8b8",
+      "ratio": 1.3333,
+      "sizes": [
+        {
+          "src": "/works/altamira-bisonte-640.webp",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "src": "/works/altamira-bisonte-1280.webp",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/works/altamira-bisonte-2000.webp",
+          "width": 2000,
+          "height": 1500
+        }
+      ]
+    }
+  },
+  "chauvet-leones": {
+    "slug": "chauvet-leones",
+    "title": {
+      "es": "Chauvet: la manada de leones (réplica)",
+      "en": "Chauvet: the pride of lions (replica)"
+    },
+    "artist": {
+      "es": "Pintores del Paleolítico, Ardèche (Francia)",
+      "en": "Palaeolithic painters, Ardèche (France)"
+    },
+    "date": {
+      "es": "hace más de 30 000 años",
+      "en": "more than 30,000 years ago"
+    },
+    "museum": "Réplica del Museo Anthropos, Brno (foto: Wikimedia Commons)",
+    "photographer": "HTO",
+    "url": "https://commons.wikimedia.org/wiki/File:Lions_painting,_Chauvet_Cave_(museum_replica).jpg",
+    "license": "Dominio público",
+    "color": "#b8b8a8",
+    "ratio": 1.1708,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/chauvet-leones-640.webp",
+        "width": 640,
+        "height": 547
+      },
+      {
+        "src": "/works/chauvet-leones-1280.webp",
+        "width": 1280,
+        "height": 1093
+      },
+      {
+        "src": "/works/chauvet-leones-2000.webp",
+        "width": 2000,
+        "height": 1708
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Lions_painting,_Chauvet_Cave_(museum_replica).jpg",
+      "license": "Dominio público",
+      "photographer": "HTO",
+      "color": "#b8b8a8",
+      "ratio": 1.1708,
+      "sizes": [
+        {
+          "src": "/works/chauvet-leones-640.webp",
+          "width": 640,
+          "height": 547
+        },
+        {
+          "src": "/works/chauvet-leones-1280.webp",
+          "width": 1280,
+          "height": 1093
+        },
+        {
+          "src": "/works/chauvet-leones-2000.webp",
+          "width": 2000,
+          "height": 1708
+        }
+      ]
+    }
+  },
+  "chauvet-caballos": {
+    "slug": "chauvet-caballos",
+    "title": {
+      "es": "Chauvet: el panel de los caballos (réplica)",
+      "en": "Chauvet: the panel of horses (replica)"
+    },
+    "artist": {
+      "es": "Pintores del Paleolítico, Ardèche (Francia)",
+      "en": "Palaeolithic painters, Ardèche (France)"
+    },
+    "date": {
+      "es": "hace más de 30 000 años",
+      "en": "more than 30,000 years ago"
+    },
+    "museum": "Réplica del Museo Anthropos, Brno (foto: Wikimedia Commons)",
+    "photographer": "HTO",
+    "url": "https://commons.wikimedia.org/wiki/File:Paintings_from_the_Chauvet_cave_(museum_replica).jpg",
+    "license": "Dominio público",
+    "color": "#282828",
+    "ratio": 0.9913,
+    "focus": "50% 40%",
+    "sizes": [
+      {
+        "src": "/works/chauvet-caballos-640.webp",
+        "width": 640,
+        "height": 646
+      },
+      {
+        "src": "/works/chauvet-caballos-1280.webp",
+        "width": 1280,
+        "height": 1291
+      },
+      {
+        "src": "/works/chauvet-caballos-1824.webp",
+        "width": 1824,
+        "height": 1840
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Paintings_from_the_Chauvet_cave_(museum_replica).jpg",
+      "license": "Dominio público",
+      "photographer": "HTO",
+      "color": "#282828",
+      "ratio": 0.9913,
+      "sizes": [
+        {
+          "src": "/works/chauvet-caballos-640.webp",
+          "width": 640,
+          "height": 646
+        },
+        {
+          "src": "/works/chauvet-caballos-1280.webp",
+          "width": 1280,
+          "height": 1291
+        },
+        {
+          "src": "/works/chauvet-caballos-1824.webp",
+          "width": 1824,
+          "height": 1840
+        }
+      ]
+    }
+  },
+  "menna-caza": {
+    "slug": "menna-caza",
+    "title": {
+      "es": "Menna y su familia cazan en los pantanos (copia de la tumba de Menna)",
+      "en": "Menna and Family Hunting in the Marshes (copy from the Tomb of Menna)"
+    },
+    "artist": {
+      "es": "Nina de Garis Davies",
+      "en": "Nina de Garis Davies"
+    },
+    "date": {
+      "es": "copia de 1924; original c. 1396–1347 a. C.",
+      "en": "copy 1924; original c. 1396–1347 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/548437",
+    "license": "CC0",
+    "color": "#d8c8a8",
+    "ratio": 1.8165,
+    "focus": "30% 45%",
+    "sizes": [
+      {
+        "src": "/works/menna-caza-640.webp",
+        "width": 640,
+        "height": 352
+      },
+      {
+        "src": "/works/menna-caza-1280.webp",
+        "width": 1280,
+        "height": 705
+      },
+      {
+        "src": "/works/menna-caza-2000.webp",
+        "width": 2000,
+        "height": 1101
+      },
+      {
+        "src": "/works/menna-caza-2800.webp",
+        "width": 2800,
+        "height": 1541
+      }
+    ],
+    "raw": {
+      "artist": "Nina de Garis Davies",
+      "date": "1924; original ca. 1396–1347 BCE",
+      "medium": "Tempera on paper",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/548437",
+      "license": "CC0",
+      "color": "#d8c8a8",
+      "ratio": 1.8165,
+      "sizes": [
+        {
+          "src": "/works/menna-caza-640.webp",
+          "width": 640,
+          "height": 352
+        },
+        {
+          "src": "/works/menna-caza-1280.webp",
+          "width": 1280,
+          "height": 705
+        },
+        {
+          "src": "/works/menna-caza-2000.webp",
+          "width": 2000,
+          "height": 1101
+        },
+        {
+          "src": "/works/menna-caza-2800.webp",
+          "width": 2800,
+          "height": 1541
+        }
+      ]
+    }
+  },
+  "menna-cosecha": {
+    "slug": "menna-cosecha",
+    "title": {
+      "es": "Escenas de cosecha (copia de la tumba de Menna)",
+      "en": "Harvest Scenes (copy from the Tomb of Menna)"
+    },
+    "artist": {
+      "es": "Charles K. Wilkinson",
+      "en": "Charles K. Wilkinson"
+    },
+    "date": {
+      "es": "original c. 1396–1347 a. C.",
+      "en": "original c. 1396–1347 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/548574",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 2.3774,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/menna-cosecha-640.webp",
+        "width": 640,
+        "height": 269
+      },
+      {
+        "src": "/works/menna-cosecha-1280.webp",
+        "width": 1280,
+        "height": 538
+      },
+      {
+        "src": "/works/menna-cosecha-2000.webp",
+        "width": 2000,
+        "height": 841
+      }
+    ],
+    "raw": {
+      "artist": "Charles K. Wilkinson",
+      "date": "original ca. 1396–1347 BCE",
+      "medium": "Tempera on paper",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/548574",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 2.3774,
+      "sizes": [
+        {
+          "src": "/works/menna-cosecha-640.webp",
+          "width": 640,
+          "height": 269
+        },
+        {
+          "src": "/works/menna-cosecha-1280.webp",
+          "width": 1280,
+          "height": 538
+        },
+        {
+          "src": "/works/menna-cosecha-2000.webp",
+          "width": 2000,
+          "height": 841
+        }
+      ]
+    }
+  },
+  "nakht-banquete": {
+    "slug": "nakht-banquete",
+    "title": {
+      "es": "Banquete con músicas (copia de la tumba de Nakht)",
+      "en": "Banquet Scene with Musicians (copy from the Tomb of Nakht)"
+    },
+    "artist": {
+      "es": "Norman de Garis Davies",
+      "en": "Norman de Garis Davies"
+    },
+    "date": {
+      "es": "copia de 1908–1914; original c. 1410–1370 a. C.",
+      "en": "copy 1908–1914; original c. 1410–1370 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/548576",
+    "license": "CC0",
+    "color": "#c8b8a8",
+    "ratio": 1.2539,
+    "focus": "40% 45%",
+    "sizes": [
+      {
+        "src": "/works/nakht-banquete-640.webp",
+        "width": 640,
+        "height": 510
+      },
+      {
+        "src": "/works/nakht-banquete-1280.webp",
+        "width": 1280,
+        "height": 1021
+      },
+      {
+        "src": "/works/nakht-banquete-2000.webp",
+        "width": 2000,
+        "height": 1595
+      },
+      {
+        "src": "/works/nakht-banquete-2800.webp",
+        "width": 2800,
+        "height": 2233
+      }
+    ],
+    "raw": {
+      "artist": "Norman de Garis Davies",
+      "date": "1908–1914; original ca. 1410–1370 BCE",
+      "medium": "Tempera on paper",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/548576",
+      "license": "CC0",
+      "color": "#c8b8a8",
+      "ratio": 1.2539,
+      "sizes": [
+        {
+          "src": "/works/nakht-banquete-640.webp",
+          "width": 640,
+          "height": 510
+        },
+        {
+          "src": "/works/nakht-banquete-1280.webp",
+          "width": 1280,
+          "height": 1021
+        },
+        {
+          "src": "/works/nakht-banquete-2000.webp",
+          "width": 2000,
+          "height": 1595
+        },
+        {
+          "src": "/works/nakht-banquete-2800.webp",
+          "width": 2800,
+          "height": 2233
+        }
+      ]
+    }
+  },
+  "senenmut-boceto": {
+    "slug": "senenmut-boceto",
+    "title": {
+      "es": "Boceto con cuadrícula de Senenmut",
+      "en": "Artist’s Gridded Sketch of Senenmut"
+    },
+    "artist": {
+      "es": "Dibujante de Tebas",
+      "en": "Theban draughtsman"
+    },
+    "date": {
+      "es": "c. 1473–1458 a. C.",
+      "en": "c. 1473–1458 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/547684",
+    "license": "CC0",
+    "color": "#181818",
+    "ratio": 0.812,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/senenmut-boceto-640.webp",
+        "width": 640,
+        "height": 788
+      },
+      {
+        "src": "/works/senenmut-boceto-1280.webp",
+        "width": 1280,
+        "height": 1576
+      },
+      {
+        "src": "/works/senenmut-boceto-2000.webp",
+        "width": 2000,
+        "height": 2463
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 1473–1458 BCE",
+      "medium": "Limestone, ink",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/547684",
+      "license": "CC0",
+      "color": "#181818",
+      "ratio": 0.812,
+      "sizes": [
+        {
+          "src": "/works/senenmut-boceto-640.webp",
+          "width": 640,
+          "height": 788
+        },
+        {
+          "src": "/works/senenmut-boceto-1280.webp",
+          "width": 1280,
+          "height": 1576
+        },
+        {
+          "src": "/works/senenmut-boceto-2000.webp",
+          "width": 2000,
+          "height": 2463
+        }
+      ]
+    }
+  },
+  "ramses-boceto": {
+    "slug": "ramses-boceto",
+    "title": {
+      "es": "Boceto de Ramsés IV",
+      "en": "Artist’s Sketch of Ramesses IV"
+    },
+    "artist": {
+      "es": "Dibujante de Tebas",
+      "en": "Theban draughtsman"
+    },
+    "date": {
+      "es": "c. 1166–1158 a. C.",
+      "en": "c. 1166–1158 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/548356",
+    "license": "CC0",
+    "color": "#e8e8e8",
+    "ratio": 0.8731,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/ramses-boceto-640.webp",
+        "width": 640,
+        "height": 733
+      },
+      {
+        "src": "/works/ramses-boceto-1280.webp",
+        "width": 1280,
+        "height": 1466
+      },
+      {
+        "src": "/works/ramses-boceto-2000.webp",
+        "width": 2000,
+        "height": 2291
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 1166–1158 BCE",
+      "medium": "Limestone, ink",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/548356",
+      "license": "CC0",
+      "color": "#e8e8e8",
+      "ratio": 0.8731,
+      "sizes": [
+        {
+          "src": "/works/ramses-boceto-640.webp",
+          "width": 640,
+          "height": 733
+        },
+        {
+          "src": "/works/ramses-boceto-1280.webp",
+          "width": 1280,
+          "height": 1466
+        },
+        {
+          "src": "/works/ramses-boceto-2000.webp",
+          "width": 2000,
+          "height": 2291
+        }
+      ]
+    }
+  },
+  "meketre-panaderia": {
+    "slug": "meketre-panaderia",
+    "title": {
+      "es": "Maqueta de panadería y cervecería de la tumba de Meketre",
+      "en": "Model Bakery and Brewery from the Tomb of Meketre"
+    },
+    "artist": {
+      "es": "Antiguo Egipto, Reino Medio",
+      "en": "Ancient Egypt, Middle Kingdom"
+    },
+    "date": {
+      "es": "c. 1981–1975 a. C.",
+      "en": "c. 1981–1975 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/544258",
+    "license": "CC0",
+    "color": "#989898",
+    "ratio": 0.798,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/meketre-panaderia-640.webp",
+        "width": 640,
+        "height": 802
+      },
+      {
+        "src": "/works/meketre-panaderia-1280.webp",
+        "width": 1280,
+        "height": 1604
+      },
+      {
+        "src": "/works/meketre-panaderia-2000.webp",
+        "width": 2000,
+        "height": 2506
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 1981–1975 B.C.",
+      "medium": "Wood, gesso, paint, linen",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/544258",
+      "license": "CC0",
+      "color": "#989898",
+      "ratio": 0.798,
+      "sizes": [
+        {
+          "src": "/works/meketre-panaderia-640.webp",
+          "width": 640,
+          "height": 802
+        },
+        {
+          "src": "/works/meketre-panaderia-1280.webp",
+          "width": 1280,
+          "height": 1604
+        },
+        {
+          "src": "/works/meketre-panaderia-2000.webp",
+          "width": 2000,
+          "height": 2506
+        }
+      ]
+    }
+  },
+  "nesiamun-libro": {
+    "slug": "nesiamun-libro",
+    "title": {
+      "es": "Libro de los Muertos de Nesiamun",
+      "en": "Nesiamun’s Book of the Dead"
+    },
+    "artist": {
+      "es": "Antiguo Egipto, Tercer Período Intermedio",
+      "en": "Ancient Egypt, Third Intermediate Period"
+    },
+    "date": {
+      "es": "c. 1080–945 a. C.",
+      "en": "c. 1080–945 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/550820",
+    "license": "CC0",
+    "color": "#c8a878",
+    "ratio": 4.4494,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/nesiamun-libro-640.webp",
+        "width": 640,
+        "height": 143
+      },
+      {
+        "src": "/works/nesiamun-libro-1280.webp",
+        "width": 1280,
+        "height": 287
+      },
+      {
+        "src": "/works/nesiamun-libro-2000.webp",
+        "width": 2000,
+        "height": 450
+      },
+      {
+        "src": "/works/nesiamun-libro-2800.webp",
+        "width": 2800,
+        "height": 629
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 1080–945 BCE",
+      "medium": "Papyrus, ink",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/550820",
+      "license": "CC0",
+      "color": "#c8a878",
+      "ratio": 4.4494,
+      "sizes": [
+        {
+          "src": "/works/nesiamun-libro-640.webp",
+          "width": 640,
+          "height": 143
+        },
+        {
+          "src": "/works/nesiamun-libro-1280.webp",
+          "width": 1280,
+          "height": 287
+        },
+        {
+          "src": "/works/nesiamun-libro-2000.webp",
+          "width": 2000,
+          "height": 450
+        },
+        {
+          "src": "/works/nesiamun-libro-2800.webp",
+          "width": 2800,
+          "height": 629
+        }
+      ]
+    }
+  },
+  "diadumeno": {
+    "slug": "diadumeno",
+    "title": {
+      "es": "Diadúmeno (joven que se ciñe una cinta)",
+      "en": "Diadoumenos (youth tying a fillet around his head)"
+    },
+    "artist": {
+      "es": "Copia romana de un bronce de Policleto",
+      "en": "Roman copy of a bronze by Polykleitos"
+    },
+    "date": {
+      "es": "s. I–II d. C.; original c. 430 a. C.",
+      "en": "1st–2nd century AD; original c. 430 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/246991",
+    "license": "CC0",
+    "color": "#888888",
+    "ratio": 0.7388,
+    "focus": "50% 35%",
+    "sizes": [
+      {
+        "src": "/works/diadumeno-640.webp",
+        "width": 640,
+        "height": 866
+      },
+      {
+        "src": "/works/diadumeno-1280.webp",
+        "width": 1280,
+        "height": 1732
+      },
+      {
+        "src": "/works/diadumeno-2000.webp",
+        "width": 2000,
+        "height": 2707
+      },
+      {
+        "src": "/works/diadumeno-2800.webp",
+        "width": 2800,
+        "height": 3790
+      }
+    ],
+    "raw": {
+      "artist": "Polykleitos",
+      "date": "1st–2nd century CE",
+      "medium": "Marble",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/246991",
+      "license": "CC0",
+      "color": "#888888",
+      "ratio": 0.7388,
+      "sizes": [
+        {
+          "src": "/works/diadumeno-640.webp",
+          "width": 640,
+          "height": 866
+        },
+        {
+          "src": "/works/diadumeno-1280.webp",
+          "width": 1280,
+          "height": 1732
+        },
+        {
+          "src": "/works/diadumeno-2000.webp",
+          "width": 2000,
+          "height": 2707
+        },
+        {
+          "src": "/works/diadumeno-2800.webp",
+          "width": 2800,
+          "height": 3790
+        }
+      ]
+    }
+  },
+  "amazona-herida": {
+    "slug": "amazona-herida",
+    "title": {
+      "es": "Amazona herida",
+      "en": "Wounded Amazon"
+    },
+    "artist": {
+      "es": "Copia romana de un bronce griego",
+      "en": "Roman copy of a Greek bronze"
+    },
+    "date": {
+      "es": "s. I–II d. C.; original c. 450–425 a. C.",
+      "en": "1st–2nd century AD; original c. 450–425 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/253373",
+    "license": "CC0",
+    "color": "#b8b8b8",
+    "ratio": 0.6457,
+    "focus": "50% 30%",
+    "sizes": [
+      {
+        "src": "/works/amazona-herida-640.webp",
+        "width": 640,
+        "height": 991
+      },
+      {
+        "src": "/works/amazona-herida-1280.webp",
+        "width": 1280,
+        "height": 1982
+      },
+      {
+        "src": "/works/amazona-herida-2000.webp",
+        "width": 2000,
+        "height": 3097
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "1st–2nd century CE",
+      "medium": "Marble",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/253373",
+      "license": "CC0",
+      "color": "#b8b8b8",
+      "ratio": 0.6457,
+      "sizes": [
+        {
+          "src": "/works/amazona-herida-640.webp",
+          "width": 640,
+          "height": 991
+        },
+        {
+          "src": "/works/amazona-herida-1280.webp",
+          "width": 1280,
+          "height": 1982
+        },
+        {
+          "src": "/works/amazona-herida-2000.webp",
+          "width": 2000,
+          "height": 3097
+        }
+      ]
+    }
+  },
+  "eros-dormido": {
+    "slug": "eros-dormido",
+    "title": {
+      "es": "Eros dormido",
+      "en": "Eros Sleeping"
+    },
+    "artist": {
+      "es": "Escultor helenístico",
+      "en": "Hellenistic sculptor"
+    },
+    "date": {
+      "es": "s. III–II a. C.",
+      "en": "3rd–2nd century BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/254502",
+    "license": "CC0",
+    "color": "#d8d8d8",
+    "ratio": 1.3333,
+    "focus": "55% 50%",
+    "sizes": [
+      {
+        "src": "/works/eros-dormido-640.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/works/eros-dormido-1280.webp",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "/works/eros-dormido-2000.webp",
+        "width": 2000,
+        "height": 1500
+      },
+      {
+        "src": "/works/eros-dormido-2800.webp",
+        "width": 2800,
+        "height": 2100
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "3rd–2nd century BCE",
+      "medium": "Bronze",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/254502",
+      "license": "CC0",
+      "color": "#d8d8d8",
+      "ratio": 1.3333,
+      "sizes": [
+        {
+          "src": "/works/eros-dormido-640.webp",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "src": "/works/eros-dormido-1280.webp",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/works/eros-dormido-2000.webp",
+          "width": 2000,
+          "height": 1500
+        },
+        {
+          "src": "/works/eros-dormido-2800.webp",
+          "width": 2800,
+          "height": 2100
+        }
+      ]
+    }
+  },
+  "exekias-anfora": {
+    "slug": "exekias-anfora",
+    "title": {
+      "es": "Ánfora de figuras negras",
+      "en": "Black-figure neck-amphora"
+    },
+    "artist": {
+      "es": "Exequias",
+      "en": "Exekias"
+    },
+    "date": {
+      "es": "c. 540 a. C.",
+      "en": "c. 540 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/250551",
+    "license": "CC0",
+    "color": "#c8c8c8",
+    "ratio": 0.802,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/exekias-anfora-640.webp",
+        "width": 640,
+        "height": 798
+      },
+      {
+        "src": "/works/exekias-anfora-1280.webp",
+        "width": 1280,
+        "height": 1596
+      },
+      {
+        "src": "/works/exekias-anfora-2000.webp",
+        "width": 2000,
+        "height": 2494
+      }
+    ],
+    "raw": {
+      "artist": "Exekias",
+      "date": "ca. 540 BCE",
+      "medium": "Terracotta",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/250551",
+      "license": "CC0",
+      "color": "#c8c8c8",
+      "ratio": 0.802,
+      "sizes": [
+        {
+          "src": "/works/exekias-anfora-640.webp",
+          "width": 640,
+          "height": 798
+        },
+        {
+          "src": "/works/exekias-anfora-1280.webp",
+          "width": 1280,
+          "height": 1596
+        },
+        {
+          "src": "/works/exekias-anfora-2000.webp",
+          "width": 2000,
+          "height": 2494
+        }
+      ]
+    }
+  },
+  "berlin-hidria": {
+    "slug": "berlin-hidria",
+    "title": {
+      "es": "Hidria de figuras rojas",
+      "en": "Red-figure hydria"
+    },
+    "artist": {
+      "es": "Pintor de Berlín",
+      "en": "Berlin Painter"
+    },
+    "date": {
+      "es": "c. 500 a. C.",
+      "en": "c. 500 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/248307",
+    "license": "CC0",
+    "color": "#c8c8c8",
+    "ratio": 1.0583,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/berlin-hidria-640.webp",
+        "width": 640,
+        "height": 605
+      },
+      {
+        "src": "/works/berlin-hidria-1280.webp",
+        "width": 1280,
+        "height": 1210
+      },
+      {
+        "src": "/works/berlin-hidria-2000.webp",
+        "width": 2000,
+        "height": 1890
+      }
+    ],
+    "raw": {
+      "artist": "Berlin Painter",
+      "date": "ca. 500 BCE",
+      "medium": "Terracotta",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/248307",
+      "license": "CC0",
+      "color": "#c8c8c8",
+      "ratio": 1.0583,
+      "sizes": [
+        {
+          "src": "/works/berlin-hidria-640.webp",
+          "width": 640,
+          "height": 605
+        },
+        {
+          "src": "/works/berlin-hidria-1280.webp",
+          "width": 1280,
+          "height": 1210
+        },
+        {
+          "src": "/works/berlin-hidria-2000.webp",
+          "width": 2000,
+          "height": 1890
+        }
+      ]
+    }
+  },
+  "boscoreale-cubiculo": {
+    "slug": "boscoreale-cubiculo",
+    "title": {
+      "es": "Dormitorio (cubiculum) de la villa de P. Fannius Synistor en Boscoreale",
+      "en": "Cubiculum (bedroom) from the Villa of P. Fannius Synistor at Boscoreale"
+    },
+    "artist": {
+      "es": "Pintores romanos",
+      "en": "Roman painters"
+    },
+    "date": {
+      "es": "c. 50–40 a. C.",
+      "en": "c. 50–40 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/247017",
+    "license": "CC0",
+    "color": "#584838",
+    "ratio": 1.0382,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/boscoreale-cubiculo-640.webp",
+        "width": 640,
+        "height": 617
+      },
+      {
+        "src": "/works/boscoreale-cubiculo-1280.webp",
+        "width": 1280,
+        "height": 1233
+      },
+      {
+        "src": "/works/boscoreale-cubiculo-2000.webp",
+        "width": 2000,
+        "height": 1926
+      },
+      {
+        "src": "/works/boscoreale-cubiculo-2800.webp",
+        "width": 2800,
+        "height": 2697
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 50–40 BCE",
+      "medium": "Fresco",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/247017",
+      "license": "CC0",
+      "color": "#584838",
+      "ratio": 1.0382,
+      "sizes": [
+        {
+          "src": "/works/boscoreale-cubiculo-640.webp",
+          "width": 640,
+          "height": 617
+        },
+        {
+          "src": "/works/boscoreale-cubiculo-1280.webp",
+          "width": 1280,
+          "height": 1233
+        },
+        {
+          "src": "/works/boscoreale-cubiculo-2000.webp",
+          "width": 2000,
+          "height": 1926
+        },
+        {
+          "src": "/works/boscoreale-cubiculo-2800.webp",
+          "width": 2800,
+          "height": 2697
+        }
+      ]
+    }
+  },
+  "retrato-romano": {
+    "slug": "retrato-romano",
+    "title": {
+      "es": "Retrato de un hombre",
+      "en": "Portrait of a man"
+    },
+    "artist": {
+      "es": "Escultor romano",
+      "en": "Roman sculptor"
+    },
+    "date": {
+      "es": "finales del s. I a. C.",
+      "en": "late 1st century BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/251040",
+    "license": "CC0",
+    "color": "#181818",
+    "ratio": 0.7503,
+    "focus": "50% 40%",
+    "sizes": [
+      {
+        "src": "/works/retrato-romano-640.webp",
+        "width": 640,
+        "height": 853
+      },
+      {
+        "src": "/works/retrato-romano-1280.webp",
+        "width": 1280,
+        "height": 1706
+      },
+      {
+        "src": "/works/retrato-romano-2000.webp",
+        "width": 2000,
+        "height": 2666
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "late 1st century BCE",
+      "medium": "Marble",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/251040",
+      "license": "CC0",
+      "color": "#181818",
+      "ratio": 0.7503,
+      "sizes": [
+        {
+          "src": "/works/retrato-romano-640.webp",
+          "width": 640,
+          "height": 853
+        },
+        {
+          "src": "/works/retrato-romano-1280.webp",
+          "width": 1280,
+          "height": 1706
+        },
+        {
+          "src": "/works/retrato-romano-2000.webp",
+          "width": 2000,
+          "height": 2666
+        }
+      ]
+    }
+  },
+  "caracalla": {
+    "slug": "caracalla",
+    "title": {
+      "es": "Retrato del emperador Caracalla",
+      "en": "Portrait of the emperor Caracalla"
+    },
+    "artist": {
+      "es": "Escultor romano",
+      "en": "Roman sculptor"
+    },
+    "date": {
+      "es": "212–217 d. C.",
+      "en": "AD 212–217"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/253592",
+    "license": "CC0",
+    "color": "#282828",
+    "ratio": 0.7503,
+    "focus": "50% 40%",
+    "sizes": [
+      {
+        "src": "/works/caracalla-640.webp",
+        "width": 640,
+        "height": 853
+      },
+      {
+        "src": "/works/caracalla-1280.webp",
+        "width": 1280,
+        "height": 1706
+      },
+      {
+        "src": "/works/caracalla-2000.webp",
+        "width": 2000,
+        "height": 2666
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "212–217 CE",
+      "medium": "Marble",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/253592",
+      "license": "CC0",
+      "color": "#282828",
+      "ratio": 0.7503,
+      "sizes": [
+        {
+          "src": "/works/caracalla-640.webp",
+          "width": 640,
+          "height": 853
+        },
+        {
+          "src": "/works/caracalla-1280.webp",
+          "width": 1280,
+          "height": 1706
+        },
+        {
+          "src": "/works/caracalla-2000.webp",
+          "width": 2000,
+          "height": 2666
+        }
+      ]
+    }
+  },
+  "fayum-mujer": {
+    "slug": "fayum-mujer",
+    "title": {
+      "es": "Retrato de una joven vestida de rojo",
+      "en": "Portrait of a young woman in red"
+    },
+    "artist": {
+      "es": "Pintor del Egipto romano",
+      "en": "Painter in Roman Egypt"
+    },
+    "date": {
+      "es": "90–120 d. C.",
+      "en": "AD 90–120"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/547860",
+    "license": "CC0",
+    "color": "#b8b8b8",
+    "ratio": 0.5567,
+    "focus": "50% 35%",
+    "sizes": [
+      {
+        "src": "/works/fayum-mujer-640.webp",
+        "width": 640,
+        "height": 1150
+      },
+      {
+        "src": "/works/fayum-mujer-1280.webp",
+        "width": 1280,
+        "height": 2299
+      },
+      {
+        "src": "/works/fayum-mujer-2000.webp",
+        "width": 2000,
+        "height": 3592
+      },
+      {
+        "src": "/works/fayum-mujer-2227.webp",
+        "width": 2227,
+        "height": 4000
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "90–120 CE",
+      "medium": "Encaustic on limewood with gold leaf",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/547860",
+      "license": "CC0",
+      "color": "#b8b8b8",
+      "ratio": 0.5567,
+      "sizes": [
+        {
+          "src": "/works/fayum-mujer-640.webp",
+          "width": 640,
+          "height": 1150
+        },
+        {
+          "src": "/works/fayum-mujer-1280.webp",
+          "width": 1280,
+          "height": 2299
+        },
+        {
+          "src": "/works/fayum-mujer-2000.webp",
+          "width": 2000,
+          "height": 3592
+        },
+        {
+          "src": "/works/fayum-mujer-2227.webp",
+          "width": 2227,
+          "height": 4000
+        }
+      ]
+    }
+  },
+  "fayum-eutiques": {
+    "slug": "fayum-eutiques",
+    "title": {
+      "es": "Retrato del niño Eutiques",
+      "en": "Portrait of the Boy Eutyches"
+    },
+    "artist": {
+      "es": "Pintor del Egipto romano",
+      "en": "Painter in Roman Egypt"
+    },
+    "date": {
+      "es": "100–150 d. C.",
+      "en": "AD 100–150"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/547951",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 0.5495,
+    "focus": "50% 35%",
+    "sizes": [
+      {
+        "src": "/works/fayum-eutiques-640.webp",
+        "width": 640,
+        "height": 1165
+      },
+      {
+        "src": "/works/fayum-eutiques-1280.webp",
+        "width": 1280,
+        "height": 2329
+      },
+      {
+        "src": "/works/fayum-eutiques-2000.webp",
+        "width": 2000,
+        "height": 3640
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "100–150 CE",
+      "medium": "Encaustic on wood",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/547951",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 0.5495,
+      "sizes": [
+        {
+          "src": "/works/fayum-eutiques-640.webp",
+          "width": 640,
+          "height": 1165
+        },
+        {
+          "src": "/works/fayum-eutiques-1280.webp",
+          "width": 1280,
+          "height": 2329
+        },
+        {
+          "src": "/works/fayum-eutiques-2000.webp",
+          "width": 2000,
+          "height": 3640
+        }
+      ]
+    }
+  },
+  "fayum-hombre": {
+    "slug": "fayum-hombre",
+    "title": {
+      "es": "Retrato de un hombre con un lunar en la nariz",
+      "en": "Portrait of a man with a mole on his nose"
+    },
+    "artist": {
+      "es": "Pintor del Egipto romano",
+      "en": "Painter in Roman Egypt"
+    },
+    "date": {
+      "es": "130–150 d. C.",
+      "en": "AD 130–150"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/547857",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 0.5121,
+    "focus": "50% 35%",
+    "sizes": [
+      {
+        "src": "/works/fayum-hombre-640.webp",
+        "width": 640,
+        "height": 1250
+      },
+      {
+        "src": "/works/fayum-hombre-953.webp",
+        "width": 953,
+        "height": 1861
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "130–150 CE",
+      "medium": "Encaustic on limewood",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/547857",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 0.5121,
+      "sizes": [
+        {
+          "src": "/works/fayum-hombre-640.webp",
+          "width": 640,
+          "height": 1250
+        },
+        {
+          "src": "/works/fayum-hombre-953.webp",
+          "width": 953,
+          "height": 1861
+        }
+      ]
+    }
+  },
+  "mosaico-romano": {
+    "slug": "mosaico-romano",
+    "title": {
+      "es": "Panel de un suelo de mosaico",
+      "en": "Mosaic floor panel"
+    },
+    "artist": {
+      "es": "Mosaístas romanos",
+      "en": "Roman mosaicists"
+    },
+    "date": {
+      "es": "s. II d. C.",
+      "en": "2nd century AD"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/253565",
+    "license": "CC0",
+    "color": "#786848",
+    "ratio": 0.9122,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/mosaico-romano-640.webp",
+        "width": 640,
+        "height": 701
+      },
+      {
+        "src": "/works/mosaico-romano-1280.webp",
+        "width": 1280,
+        "height": 1403
+      },
+      {
+        "src": "/works/mosaico-romano-2000.webp",
+        "width": 2000,
+        "height": 2193
+      },
+      {
+        "src": "/works/mosaico-romano-2800.webp",
+        "width": 2800,
+        "height": 3070
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "2nd century CE",
+      "medium": "Stone, tile, and glass",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/253565",
+      "license": "CC0",
+      "color": "#786848",
+      "ratio": 0.9122,
+      "sizes": [
+        {
+          "src": "/works/mosaico-romano-640.webp",
+          "width": 640,
+          "height": 701
+        },
+        {
+          "src": "/works/mosaico-romano-1280.webp",
+          "width": 1280,
+          "height": 1403
+        },
+        {
+          "src": "/works/mosaico-romano-2000.webp",
+          "width": 2000,
+          "height": 2193
+        },
+        {
+          "src": "/works/mosaico-romano-2800.webp",
+          "width": 2800,
+          "height": 3070
+        }
+      ]
+    }
+  },
+  "rosa-chartres": {
+    "slug": "rosa-chartres",
+    "title": {
+      "es": "Rosetón norte de la catedral de Chartres",
+      "en": "North rose window, Chartres Cathedral"
+    },
+    "artist": {
+      "es": "Vidrieros de Chartres",
+      "en": "Chartres glaziers"
+    },
+    "date": {
+      "es": "c. 1230",
+      "en": "c. 1230"
+    },
+    "museum": "Catedral de Chartres (foto: Wikimedia Commons)",
+    "photographer": "Eusebius",
+    "url": "https://commons.wikimedia.org/wiki/File:Chartres_-_cath%C3%A9drale_-_rosace_nord.jpg",
+    "license": "Dominio público",
+    "color": "#080808",
+    "ratio": 0.7223,
+    "focus": "50% 32%",
+    "sizes": [
+      {
+        "src": "/works/rosa-chartres-640.webp",
+        "width": 640,
+        "height": 886
+      },
+      {
+        "src": "/works/rosa-chartres-1280.webp",
+        "width": 1280,
+        "height": 1772
+      },
+      {
+        "src": "/works/rosa-chartres-2000.webp",
+        "width": 2000,
+        "height": 2769
+      },
+      {
+        "src": "/works/rosa-chartres-2167.webp",
+        "width": 2167,
+        "height": 3000
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Chartres_-_cath%C3%A9drale_-_rosace_nord.jpg",
+      "license": "Dominio público",
+      "photographer": "Eusebius",
+      "color": "#080808",
+      "ratio": 0.7223,
+      "sizes": [
+        {
+          "src": "/works/rosa-chartres-640.webp",
+          "width": 640,
+          "height": 886
+        },
+        {
+          "src": "/works/rosa-chartres-1280.webp",
+          "width": 1280,
+          "height": 1772
+        },
+        {
+          "src": "/works/rosa-chartres-2000.webp",
+          "width": 2000,
+          "height": 2769
+        },
+        {
+          "src": "/works/rosa-chartres-2167.webp",
+          "width": 2167,
+          "height": 3000
+        }
+      ]
+    }
+  },
+  "giotto-adoracion": {
+    "slug": "giotto-adoracion",
+    "title": {
+      "es": "La Adoración de los Magos",
+      "en": "The Adoration of the Magi"
+    },
+    "artist": {
+      "es": "Giotto di Bondone",
+      "en": "Giotto di Bondone"
+    },
+    "date": {
+      "es": "posiblemente c. 1320",
+      "en": "possibly c. 1320"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/436504",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 0.9712,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/giotto-adoracion-640.webp",
+        "width": 640,
+        "height": 659
+      },
+      {
+        "src": "/works/giotto-adoracion-1280.webp",
+        "width": 1280,
+        "height": 1318
+      },
+      {
+        "src": "/works/giotto-adoracion-2000.webp",
+        "width": 2000,
+        "height": 2059
+      }
+    ],
+    "raw": {
+      "artist": "Giotto di Bondone",
+      "date": "possibly ca. 1320",
+      "medium": "Tempera on wood, gold ground",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/436504",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 0.9712,
+      "sizes": [
+        {
+          "src": "/works/giotto-adoracion-640.webp",
+          "width": 640,
+          "height": 659
+        },
+        {
+          "src": "/works/giotto-adoracion-1280.webp",
+          "width": 1280,
+          "height": 1318
+        },
+        {
+          "src": "/works/giotto-adoracion-2000.webp",
+          "width": 2000,
+          "height": 2059
+        }
+      ]
+    }
+  },
+  "simone-virgen": {
+    "slug": "simone-virgen",
+    "title": {
+      "es": "Virgen con el Niño",
+      "en": "Madonna and Child"
+    },
+    "artist": {
+      "es": "Simone Martini",
+      "en": "Simone Martini"
+    },
+    "date": {
+      "es": "c. 1326",
+      "en": "c. 1326"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/459136",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 0.7325,
+    "focus": "50% 40%",
+    "sizes": [
+      {
+        "src": "/works/simone-virgen-640.webp",
+        "width": 640,
+        "height": 874
+      },
+      {
+        "src": "/works/simone-virgen-1280.webp",
+        "width": 1280,
+        "height": 1747
+      },
+      {
+        "src": "/works/simone-virgen-2000.webp",
+        "width": 2000,
+        "height": 2730
+      }
+    ],
+    "raw": {
+      "artist": "Simone Martini",
+      "date": "ca. 1326",
+      "medium": "Tempera on wood, gold ground",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/459136",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 0.7325,
+      "sizes": [
+        {
+          "src": "/works/simone-virgen-640.webp",
+          "width": 640,
+          "height": 874
+        },
+        {
+          "src": "/works/simone-virgen-1280.webp",
+          "width": 1280,
+          "height": 1747
+        },
+        {
+          "src": "/works/simone-virgen-2000.webp",
+          "width": 2000,
+          "height": 2730
+        }
+      ]
+    }
+  },
+  "vidriera-cabeza": {
+    "slug": "vidriera-cabeza",
+    "title": {
+      "es": "Fragmento de vidriera: cabeza",
+      "en": "Stained glass fragment: head"
+    },
+    "artist": {
+      "es": "Vidriero francés",
+      "en": "French glazier"
+    },
+    "date": {
+      "es": "1200–1215",
+      "en": "1200–1215"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/467269",
+    "license": "CC0",
+    "color": "#f8f8f8",
+    "ratio": 0.7142,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/vidriera-cabeza-640.webp",
+        "width": 640,
+        "height": 896
+      },
+      {
+        "src": "/works/vidriera-cabeza-1162.webp",
+        "width": 1162,
+        "height": 1627
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "1200–1215",
+      "medium": "Stained glass, lead",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/467269",
+      "license": "CC0",
+      "color": "#f8f8f8",
+      "ratio": 0.7142,
+      "sizes": [
+        {
+          "src": "/works/vidriera-cabeza-640.webp",
+          "width": 640,
+          "height": 896
+        },
+        {
+          "src": "/works/vidriera-cabeza-1162.webp",
+          "width": 1162,
+          "height": 1627
+        }
+      ]
+    }
   }
 }
