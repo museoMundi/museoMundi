@@ -24,12 +24,9 @@ export function Footer({ lang, mark }: { lang: Locale; mark: FooterMark }) {
             {t.support}
           </p>
           <div className="lp-hero__ctas">
-            <a className="mm-btn mm-btn--primary" href="#">
-              {t.donate}
+            <a className="mm-btn mm-btn--secondary" href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
+              {t.contribute}
             </a>
-            <span className="mm-btn mm-btn--secondary" aria-disabled="true">
-              {t.patrons}
-            </span>
           </div>
         </div>
         <div className="mm-footer__cols">

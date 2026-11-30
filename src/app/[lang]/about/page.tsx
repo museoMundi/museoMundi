@@ -148,7 +148,7 @@ export default async function AboutPage({ params }: PageProps<"/[lang]/about">) 
 
         {/* ── El museo hoy: las cifras, dichas como una frase ── */}
         <section className="mm-wrap ab-today">
-          <Split html={t.today.line(open, movements.length, workCount, artists.length)} className="mm-epoch-title ab-today__line" />
+          <Split html={t.today.line(open, workCount, artists.length)} className="mm-epoch-title ab-today__line" />
           <p className="ab-today__zero mm-reveal">{t.today.zero}</p>
         </section>
 

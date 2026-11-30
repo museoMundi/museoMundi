@@ -101,9 +101,9 @@ export const en: Dictionary = {
   },
   movementsPage: {
     title: "Movements · Museo Mundi",
-    description: "Every movement in art history, in chronological order: from the cave to the Bauhaus.",
+    description: "Every movement in art history, in chronological order: from the cave to Surrealism.",
     heading: "All of art history, <em>in order</em>.",
-    lead: "From the cave to the Bauhaus. Each movement answers the one before: walk them in order or step straight into one of the open rooms.",
+    lead: "From the cave to Surrealism. Each movement answers the one before: walk them in order or step straight into one of the open rooms.",
     openRooms: "Open rooms",
     progress: (open: number, total: number) => `${open} of ${total} rooms open`,
     room: "Open room",
@@ -115,6 +115,8 @@ export const en: Dictionary = {
     noImage: "Its works are still under copyright",
     closeTitle: "<em>21 rooms</em> still to open.",
     closeText: "Every new movement is a capsule written, translated and reviewed in the open. You can help open the next one.",
+    closeTitleDone: "Next, beyond <em>Europe</em>.",
+    closeTextDone: "Every room on this timeline is now open. Next comes telling the story of Islamic, African, pre-Columbian and Asian art with the people who know it best. You can help.",
     closeCta: "Contribute on GitHub",
     closeBack: "Back to the cover",
   },
@@ -123,12 +125,11 @@ export const en: Dictionary = {
     kicker: "Free and open",
     title: "A museum with no <em>ticket office</em>.",
     items: [
-      { title: "Public domain", text: "Every artwork comes from open collections, such as The Met and the Art Institute of Chicago." },
+      { title: "Public domain", text: "Every artwork comes from open collections, such as The Met, the Art Institute of Chicago and Wikimedia Commons." },
       { title: "Open source", text: "Anyone can read it, improve it or translate it." },
       { title: "No sign-up", text: "Your progress lives in your browser. We never ask for your email." },
-      { title: "Free, always", text: "Kept alive by voluntary donations. Coming soon: the Patrons’ Wall." },
+      { title: "Free, always", text: "No ads and no paywall. Nobody makes money from it." },
     ],
-    support: "Support the museum",
     github: "Contribute on GitHub",
   },
   close: {
@@ -236,8 +237,8 @@ export const en: Dictionary = {
       ],
     },
     today: {
-      line: (rooms: number, total: number, works: number, artists: number) =>
-        `Today there are <em>${rooms}</em> open rooms out of ${total} movements, <em>${works}</em> public-domain works and <em>${artists}</em> artists.`,
+      line: (rooms: number, works: number, artists: number) =>
+        `Today the museum has <em>${rooms}</em> rooms, from the cave to Surrealism, with <em>${works}</em> public-domain works and <em>${artists}</em> artists.`,
       zero: "Zero ads. Zero accounts. Zero tickets to pay for.",
     },
     works: {
@@ -253,7 +254,7 @@ export const en: Dictionary = {
       title: "Who <em>makes</em> it.",
       body: [
         "Museo Mundi started as one person’s project and grows in the open, with anyone who wants to join. You don’t need to know how to code.",
-        "It will be funded by voluntary donations, never by advertising. Soon you will be able to support it and leave your name on the Patrons’ Wall.",
+        "It will never carry advertising. If it ever receives donations, they will pay specialists to write and review the rooms.",
       ],
       waysTitle: "Ways to help",
       ways: [
@@ -273,13 +274,12 @@ export const en: Dictionary = {
     },
   },
   footer: {
-    support: "Museo Mundi is free because its visitors keep it going. If it helped you, help keep the doors open.",
-    donate: "Make a donation",
-    patrons: "Patrons’ Wall · soon",
+    support: "Museo Mundi is free and made in the open. If it helped you, help make it better: fix a fact, suggest a work or write a room.",
+    contribute: "Contribute on GitHub",
     museum: "Museum",
     community: "Community",
     translate: "Translate",
-    base: "Public-domain works · The Met, Art Institute of Chicago",
+    base: "Public-domain works · The Met, Art Institute of Chicago, Wikimedia Commons and other museums",
   },
   artwork: {
     publicDomain: "Public domain",

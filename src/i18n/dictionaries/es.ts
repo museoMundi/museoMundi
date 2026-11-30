@@ -104,9 +104,9 @@ export const es = {
   },
   movementsPage: {
     title: "Movimientos · Museo Mundi",
-    description: "Todos los movimientos de la historia del arte, en orden cronológico: de la cueva a la Bauhaus.",
+    description: "Todos los movimientos de la historia del arte, en orden cronológico: de la cueva al Surrealismo.",
     heading: "Toda la historia del arte, <em>en orden</em>.",
-    lead: "De la cueva a la Bauhaus. Cada movimiento le responde al anterior: recórrelos en orden o entra directo en una de las salas abiertas.",
+    lead: "De la cueva al Surrealismo. Cada movimiento le responde al anterior: recórrelos en orden o entra directo en una de las salas abiertas.",
     openRooms: "Salas abiertas",
     progress: (open: number, total: number) => `${open} de ${total} salas abiertas`,
     room: "Sala abierta",
@@ -118,6 +118,8 @@ export const es = {
     noImage: "Sus obras aún tienen derechos de autor",
     closeTitle: "Quedan <em>21 salas</em> por abrir.",
     closeText: "Cada movimiento nuevo es una cápsula escrita, traducida y revisada en abierto. Puedes ayudar a abrir la próxima.",
+    closeTitleDone: "Ahora, más allá de <em>Europa</em>.",
+    closeTextDone: "Las salas de este recorrido ya están abiertas. Lo siguiente es contar el arte islámico, africano, precolombino y asiático con quienes mejor lo conocen. Puedes ayudar.",
     closeCta: "Contribuir en GitHub",
     closeBack: "Volver a la portada",
   },
@@ -126,12 +128,11 @@ export const es = {
     kicker: "Gratis y abierto",
     title: "Un museo sin <em>taquilla</em>.",
     items: [
-      { title: "Dominio público", text: "Todas las obras vienen de colecciones abiertas, como The Met y el Art Institute of Chicago." },
+      { title: "Dominio público", text: "Todas las obras vienen de colecciones abiertas, como The Met, el Art Institute of Chicago y Wikimedia Commons." },
       { title: "Código abierto", text: "Cualquiera puede leerlo, mejorarlo o traducirlo." },
       { title: "Sin registro", text: "Tu progreso vive en tu navegador. No pedimos correo." },
-      { title: "Gratis, siempre", text: "Lo sostienen donaciones voluntarias. Pronto: el Muro de Mecenas." },
+      { title: "Gratis, siempre", text: "Sin anuncios ni muro de pago. Nadie gana dinero con él." },
     ],
-    support: "Apoyar el museo",
     github: "Contribuir en GitHub",
   },
   close: {
@@ -239,8 +240,8 @@ export const es = {
       ],
     },
     today: {
-      line: (rooms: number, total: number, works: number, artists: number) =>
-        `Hoy hay <em>${rooms}</em> salas abiertas de ${total} movimientos, <em>${works}</em> obras de dominio público y <em>${artists}</em> artistas.`,
+      line: (rooms: number, works: number, artists: number) =>
+        `Hoy el museo tiene <em>${rooms}</em> salas, de la cueva al Surrealismo, con <em>${works}</em> obras de dominio público y <em>${artists}</em> artistas.`,
       zero: "Cero anuncios. Cero cuentas. Cero entradas que pagar.",
     },
     works: {
@@ -256,7 +257,7 @@ export const es = {
       title: "Quién lo <em>hace</em>.",
       body: [
         "Museo Mundi empezó como el proyecto de una persona y crece en abierto, con quien quiera sumarse. No hace falta saber programar.",
-        "Se sostendrá con donaciones voluntarias, nunca con publicidad. Pronto podrás apoyarlo y dejar tu nombre en el Muro de Mecenas.",
+        "Nunca tendrá publicidad. Si algún día recibe donaciones, servirán para pagar a especialistas que escriban y revisen las salas.",
       ],
       waysTitle: "Formas de ayudar",
       ways: [
@@ -276,13 +277,12 @@ export const es = {
     },
   },
   footer: {
-    support: "Museo Mundi es gratuito porque lo sostienen sus visitantes. Si te sirvió, ayuda a que siga abierto.",
-    donate: "Hacer una donación",
-    patrons: "Muro de Mecenas · pronto",
+    support: "Museo Mundi es gratuito y se hace en abierto. Si te sirvió, ayuda a mejorarlo: corrige un dato, propone una obra o escribe una sala.",
+    contribute: "Colaborar en GitHub",
     museum: "Museo",
     community: "Comunidad",
     translate: "Traducir",
-    base: "Obras en dominio público · The Met, Art Institute of Chicago",
+    base: "Obras en dominio público · The Met, Art Institute of Chicago, Wikimedia Commons y otros museos",
   },
   artwork: {
     publicDomain: "Dominio público",

@@ -1,0 +1,27 @@
+/* Museo Mundi · 404 (app/global-not-found.tsx): una sala vacía, con la cartela en los dos idiomas. */
+
+.nf { min-height: 100svh; display: grid; grid-template-rows: auto 1fr; background: var(--bg); }
+.nf-bar { display: flex; align-items: center; min-height: 72px; border-bottom: 1px solid var(--border); }
+.nf-main { display: grid; gap: var(--space-8) var(--grid-gutter); align-content: center; padding-block: var(--space-8); }
+.nf-copy { display: grid; gap: var(--space-4); justify-items: start; }
+.nf-code { margin: 0; font: italic 400 clamp(1.2rem, 1.05rem + 0.5cqi, 1.5rem)/1 var(--font-display); color: var(--accent-ink); font-variant-numeric: oldstyle-nums; }
+.nf-title { margin: 0; font-size: var(--fs-display-xl); line-height: 0.98; max-width: 10ch; }
+.nf-title em { font-style: italic; color: var(--accent-ink); }
+.nf-en { margin: 0; font: italic 400 clamp(1.5rem, 1.2rem + 1cqi, 2.2rem)/1.15 var(--font-display); color: var(--ink-muted); }
+.nf-side { display: grid; gap: var(--space-4); justify-items: start; }
+.nf-lead { max-width: 44ch; margin: 0; }
+.nf-lead span { display: block; margin-top: var(--space-3); }
+.nf-links { display: flex; flex-wrap: wrap; gap: var(--space-4); margin-top: var(--space-2); }
+/* La ciudad ideal es muy apaisada: en escritorio, un friso que cabe en la primera pantalla. */
+@media (min-width: 1024px) { .nf-art .mm-media { aspect-ratio: auto !important; height: clamp(260px, 38svh, 420px); } }
+.nf-art { margin: 0; width: 100%; }
+.nf-art .mm-media { box-shadow: var(--shadow-object); }
+.nf-art img { animation: nf-in 1800ms var(--ease-museum) both; }
+@keyframes nf-in { from { scale: 1.12; opacity: 0; } }
+@container (min-width: 1024px) {
+  .nf-main { grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: end; }
+  .nf-copy { grid-column: 1 / span 6; }
+  .nf-side { grid-column: 8 / -1; padding-bottom: var(--space-2); }
+  .nf-art { grid-column: 1 / -1; }
+}
+@media (prefers-reduced-motion: reduce) { .nf-art img { animation: none; } }

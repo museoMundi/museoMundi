@@ -144,8 +144,8 @@ export default async function MovementsPage({ params }: PageProps<"/[lang]/movem
         })}
 
         <section className="mm-wrap mv-close" aria-labelledby="mv-close">
-          <Split as="h2" id="mv-close" html={t.closeTitle.replace("21", String(soonCount))} className="mm-epoch-title mm-l" />
-          <p className="mm-lead mm-reveal">{t.closeText}</p>
+          <Split as="h2" id="mv-close" html={soonCount ? t.closeTitle.replace("21", String(soonCount)) : t.closeTitleDone} className="mm-epoch-title mm-l" />
+          <p className="mm-lead mm-reveal">{soonCount ? t.closeText : t.closeTextDone}</p>
           <div className="mv-close__ctas mm-reveal">
             <a className="mm-btn mm-btn--primary" href={GITHUB_URL}>
               {t.closeCta}

@@ -20,7 +20,16 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     title: t.title,
     description: t.description,
     alternates: { canonical: `/${lang}`, languages: { es: "/es", en: "/en" } },
-    openGraph: { title: t.title, description: t.description, siteName: "Museo Mundi", locale: lang === "es" ? "es_ES" : "en_US", type: "website" },
+    openGraph: {
+      title: t.title,
+      description: t.description,
+      siteName: "Museo Mundi",
+      locale: lang === "es" ? "es_ES" : "en_US",
+      type: "website",
+      // Imagen para compartir: la Cueva de las Manos con el titular de la portada (public/og/<idioma>.jpg).
+      images: [{ url: `/og/${lang}.jpg`, width: 1200, height: 630, alt: t.title }],
+    },
+    twitter: { card: "summary_large_image", title: t.title, description: t.description, images: [`/og/${lang}.jpg`] },
   };
 }
 
@@ -41,7 +50,8 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         {/* Con JS, las entradas con scroll empiezan ocultas; sin JS, todo se ve. */}
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
       </head>
-      <body>
+      {/* Extensiones como Grammarly añaden atributos al <body> antes de React: no es un error nuestro. */}
+      <body suppressHydrationWarning>
         {children}
         <SmoothScroll />
         <Analytics />

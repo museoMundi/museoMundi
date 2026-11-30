@@ -356,11 +356,8 @@ export function OpenSection({ lang }: P) {
             ))}
           </ul>
           <div className="lp-hero__ctas mm-reveal">
-            <a className="mm-btn mm-btn--secondary" href="#">
-              {t.support}
-            </a>
-            <a className="mm-btn mm-btn--text" href="https://github.com/museoMundi/museoMundi">
-              {t.github} <Arrow />
+            <a className="mm-btn mm-btn--secondary" href="https://github.com/museoMundi/museoMundi" target="_blank" rel="noopener noreferrer">
+              {t.github}
             </a>
           </div>
         </div>

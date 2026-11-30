@@ -36,7 +36,6 @@ La receta para abrir una sala está en [`04-crear-una-sala.md`](04-crear-una-sal
 - **Portada**: la sección «Empieza aquí» solo presenta la ruta 1; podría presentar las dos rutas.
 - **Compartir el ticket**: el componente `Ticket` está pensado para poder exportarse como imagen (mide todo en `cqi`), pero no hay botón de compartir.
 - **Más idiomas**: la arquitectura lo permite (añadir el idioma a `locales`, `routes`, diccionarios y cápsulas), pero cada cápsula tendría que traducirse.
-- **Página 404** propia, con el estilo del museo.
 
 ## Calidad y mantenimiento
 
