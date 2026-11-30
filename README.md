@@ -31,7 +31,7 @@ Museo Mundi is meant to be the opposite:
 - **Real works, not illustrations**: every image is a public-domain or CC0 photograph of the actual artwork, with its source credited.
 - **Explained by showing**: each animation and lab exists to make one idea visible, such as perspective, chiaroscuro, optical mixing or balance.
 - **Bilingual from day one**: every text exists in Spanish and English.
-- **Open source**: the code, the texts and the list of works are all here, so anyone can learn from them, fix them or add a room.
+- **Open source**: the code (MIT), the texts (CC BY 4.0) and the list of works are all here, so anyone can learn from them, fix them or add a room.
 
 ## How to contribute
 
@@ -103,6 +103,15 @@ To add a room:
 ### Stack
 
 Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS 4 with per-era design tokens, [Lenis](https://lenis.darkroom.engineering/) for smooth scrolling, and plain WebGL2 (no libraries) for the light and dot labs.
+
+## License
+
+- **Code**: [MIT](LICENSE).
+- **Texts** (room texts, site copy, movement descriptions, in both languages): [CC BY 4.0](LICENSE-CONTENT.md). You can reuse and adapt them anywhere, as long as you credit Museo Mundi.
+- **Artwork images**: public domain or CC0, as stated by each source (see Credits).
+- **Fonts**: SIL Open Font License 1.1.
+
+By opening a pull request, you agree that your code is released under MIT and your texts under CC BY 4.0.
 
 ## Credits
 
