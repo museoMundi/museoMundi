@@ -6,7 +6,7 @@ import type { Locale } from "@/i18n/config";
  * Para abrir un movimiento nuevo: cambia su status, dale un theme (tokens en styles/tokens.css) y su contenido.
  */
 
-export type Epoch = "rupestre" | "egipto" | "grecia" | "roma" | "bizantino" | "romanico" | "gotico" | "renacimiento" | "manierismo" | "barroco" | "ukiyoe" | "rococo" | "neoclasicismo" | "romanticismo" | "realismo" | "impresionismo" | "simbolismo" | "postimpresionismo" | "artnouveau" | "fauvismo" | "expresionismo" | "cubismo" | "futurismo" | "dada" | "bauhaus";
+export type Epoch = "rupestre" | "egipto" | "grecia" | "roma" | "bizantino" | "romanico" | "gotico" | "renacimiento" | "manierismo" | "barroco" | "ukiyoe" | "rococo" | "neoclasicismo" | "romanticismo" | "realismo" | "impresionismo" | "simbolismo" | "postimpresionismo" | "artnouveau" | "fauvismo" | "expresionismo" | "cubismo" | "futurismo" | "dada" | "surrealismo" | "bauhaus";
 export type EraId = "prehistoria" | "antiguedad" | "medieval" | "moderna" | "xix" | "xx";
 type L = Record<Locale, string>;
 
@@ -164,10 +164,11 @@ export const movements: Movement[] = [
     dates: { es: "1916 – 1924", en: "1916 – 1924" },
     line: { es: "Contra todo, incluso contra el arte.", en: "Against everything, even art." },
     lab: { es: "el sombrero de Tzara", en: "Tzara’s hat" } }),
-  m({ id: "surrealismo", era: "xx", start: 1924, status: "soon",
+  m({ id: "surrealismo", era: "xx", start: 1924, status: "open", theme: "surrealismo", work: "klee-magia",
     slug: { es: "surrealismo", en: "surrealism" }, name: { es: "Surrealismo", en: "Surrealism" },
     dates: { es: "1924 – c. 1945", en: "1924 – c. 1945" },
-    line: { es: "El sueño y el inconsciente, pintados.", en: "Dreams and the unconscious, painted." } }),
+    line: { es: "El sueño y el inconsciente, pintados.", en: "Dreams and the unconscious, painted." },
+    lab: { es: "el cadáver exquisito", en: "exquisite corpse" } }),
 ].sort((a, b) => a.start - b.start);
 
 export const movementByTheme = (theme: string) => movements.find((x) => x.theme === theme);

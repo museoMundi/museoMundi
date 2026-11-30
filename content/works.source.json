@@ -2838,5 +2838,97 @@
       "en": "1920"
     },
     "focus": "50% 50%"
+  },
+  {
+    "slug": "klee-magia",
+    "source": "commons",
+    "id": "Paul Klee, Swiss - Fish Magic - Google Art Project.jpg",
+    "title": {
+      "es": "Magia de los peces",
+      "en": "Fish Magic"
+    },
+    "artist": {
+      "es": "Paul Klee",
+      "en": "Paul Klee"
+    },
+    "date": {
+      "es": "1925",
+      "en": "1925"
+    },
+    "focus": "50% 50%",
+    "large": true
+  },
+  {
+    "slug": "rousseau-gitana",
+    "source": "commons",
+    "id": "Henri Rousseau - La Bohémienne endormie - Google Art Project.jpg",
+    "title": {
+      "es": "La gitana dormida",
+      "en": "The Sleeping Gypsy"
+    },
+    "artist": {
+      "es": "Henri Rousseau",
+      "en": "Henri Rousseau"
+    },
+    "date": {
+      "es": "1897",
+      "en": "1897"
+    },
+    "focus": "52% 48%",
+    "large": true
+  },
+  {
+    "slug": "klee-maquina",
+    "source": "commons",
+    "id": "Paul-klee-twittering-machine-1.jpg",
+    "title": {
+      "es": "La máquina de gorjear",
+      "en": "Twittering Machine"
+    },
+    "artist": {
+      "es": "Paul Klee",
+      "en": "Paul Klee"
+    },
+    "date": {
+      "es": "1922",
+      "en": "1922"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "rousseau-sueno",
+    "source": "commons",
+    "id": "Henri Rousseau - Il sogno.jpg",
+    "title": {
+      "es": "El sueño",
+      "en": "The Dream"
+    },
+    "artist": {
+      "es": "Henri Rousseau",
+      "en": "Henri Rousseau"
+    },
+    "date": {
+      "es": "1910",
+      "en": "1910"
+    },
+    "focus": "48% 52%"
+  },
+  {
+    "slug": "klee-senecio",
+    "source": "commons",
+    "id": "Paul Klee, 1922, Senecio, oil on gauze, 40.3 × 37.4 cm, Kunstmuseum Basel.jpg",
+    "title": {
+      "es": "Senecio",
+      "en": "Senecio"
+    },
+    "artist": {
+      "es": "Paul Klee",
+      "en": "Paul Klee"
+    },
+    "date": {
+      "es": "1922",
+      "en": "1922"
+    },
+    "focus": "50% 45%"
   }
 ]

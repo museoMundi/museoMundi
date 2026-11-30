@@ -426,6 +426,27 @@
   --scrim: #141311d4;
   --paper: #faf6eb;
 }
+[data-theme="surrealismo"] {
+  --bg: #0f1224;
+  --surface: #181c36;
+  --surface-raised: #212647;
+  --ink: #f2ebda;
+  --ink-muted: #a9aec9;
+  --border: #313860;
+  --border-strong: #747ca8;
+  --accent: #e0a943;
+  --accent-edge: #e0a943;
+  --on-accent: #0f1224;
+  --accent-ink: #f0be5e;
+  --highlight: #d65b73;
+  --highlight-2: #4aa3a1;
+  --stone: #5d648c;
+  --media: #161a30;
+  --focus: #f0be5e;
+  --scrim: #0f1224d9;
+  --paper: #f2ebda;
+  --shadow-object: 0 2px 6px #00000088, 0 22px 48px -16px #000000d9;
+}
 [data-theme="romanticismo"] {
   --bg: #111519;
   --surface: #181e24;

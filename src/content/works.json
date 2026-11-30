@@ -10432,5 +10432,360 @@
         }
       ]
     }
+  },
+  "klee-magia": {
+    "slug": "klee-magia",
+    "title": {
+      "es": "Magia de los peces",
+      "en": "Fish Magic"
+    },
+    "artist": {
+      "es": "Paul Klee",
+      "en": "Paul Klee"
+    },
+    "date": {
+      "es": "1925",
+      "en": "1925"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Paul Klee",
+    "url": "https://commons.wikimedia.org/wiki/File:Paul_Klee,_Swiss_-_Fish_Magic_-_Google_Art_Project.jpg",
+    "license": "Dominio público",
+    "color": "#182818",
+    "ratio": 1.2742,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/klee-magia-640.webp",
+        "width": 640,
+        "height": 502
+      },
+      {
+        "src": "/works/klee-magia-1280.webp",
+        "width": 1280,
+        "height": 1005
+      },
+      {
+        "src": "/works/klee-magia-2000.webp",
+        "width": 2000,
+        "height": 1570
+      },
+      {
+        "src": "/works/klee-magia-2800.webp",
+        "width": 2800,
+        "height": 2197
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Paul_Klee,_Swiss_-_Fish_Magic_-_Google_Art_Project.jpg",
+      "license": "Dominio público",
+      "photographer": "Paul Klee",
+      "color": "#182818",
+      "ratio": 1.2742,
+      "sizes": [
+        {
+          "src": "/works/klee-magia-640.webp",
+          "width": 640,
+          "height": 502
+        },
+        {
+          "src": "/works/klee-magia-1280.webp",
+          "width": 1280,
+          "height": 1005
+        },
+        {
+          "src": "/works/klee-magia-2000.webp",
+          "width": 2000,
+          "height": 1570
+        },
+        {
+          "src": "/works/klee-magia-2800.webp",
+          "width": 2800,
+          "height": 2197
+        }
+      ]
+    }
+  },
+  "rousseau-gitana": {
+    "slug": "rousseau-gitana",
+    "title": {
+      "es": "La gitana dormida",
+      "en": "The Sleeping Gypsy"
+    },
+    "artist": {
+      "es": "Henri Rousseau",
+      "en": "Henri Rousseau"
+    },
+    "date": {
+      "es": "1897",
+      "en": "1897"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Henri Rousseau",
+    "url": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_La_Boh%C3%A9mienne_endormie_-_Google_Art_Project.jpg",
+    "license": "Dominio público",
+    "color": "#485858",
+    "ratio": 1.5392,
+    "focus": "52% 48%",
+    "sizes": [
+      {
+        "src": "/works/rousseau-gitana-640.webp",
+        "width": 640,
+        "height": 416
+      },
+      {
+        "src": "/works/rousseau-gitana-1280.webp",
+        "width": 1280,
+        "height": 832
+      },
+      {
+        "src": "/works/rousseau-gitana-2000.webp",
+        "width": 2000,
+        "height": 1300
+      },
+      {
+        "src": "/works/rousseau-gitana-2800.webp",
+        "width": 2800,
+        "height": 1819
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_La_Boh%C3%A9mienne_endormie_-_Google_Art_Project.jpg",
+      "license": "Dominio público",
+      "photographer": "Henri Rousseau",
+      "color": "#485858",
+      "ratio": 1.5392,
+      "sizes": [
+        {
+          "src": "/works/rousseau-gitana-640.webp",
+          "width": 640,
+          "height": 416
+        },
+        {
+          "src": "/works/rousseau-gitana-1280.webp",
+          "width": 1280,
+          "height": 832
+        },
+        {
+          "src": "/works/rousseau-gitana-2000.webp",
+          "width": 2000,
+          "height": 1300
+        },
+        {
+          "src": "/works/rousseau-gitana-2800.webp",
+          "width": 2800,
+          "height": 1819
+        }
+      ]
+    }
+  },
+  "klee-maquina": {
+    "slug": "klee-maquina",
+    "title": {
+      "es": "La máquina de gorjear",
+      "en": "Twittering Machine"
+    },
+    "artist": {
+      "es": "Paul Klee",
+      "en": "Paul Klee"
+    },
+    "date": {
+      "es": "1922",
+      "en": "1922"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Multiple Painters",
+    "url": "https://commons.wikimedia.org/wiki/File:Paul-klee-twittering-machine-1.jpg",
+    "license": "CC0",
+    "color": "#98a8a8",
+    "ratio": 0.7456,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/klee-maquina-640.webp",
+        "width": 640,
+        "height": 859
+      },
+      {
+        "src": "/works/klee-maquina-1280.webp",
+        "width": 1280,
+        "height": 1717
+      },
+      {
+        "src": "/works/klee-maquina-2000.webp",
+        "width": 2000,
+        "height": 2682
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Paul-klee-twittering-machine-1.jpg",
+      "license": "CC0",
+      "photographer": "Multiple Painters",
+      "color": "#98a8a8",
+      "ratio": 0.7456,
+      "sizes": [
+        {
+          "src": "/works/klee-maquina-640.webp",
+          "width": 640,
+          "height": 859
+        },
+        {
+          "src": "/works/klee-maquina-1280.webp",
+          "width": 1280,
+          "height": 1717
+        },
+        {
+          "src": "/works/klee-maquina-2000.webp",
+          "width": 2000,
+          "height": 2682
+        }
+      ]
+    }
+  },
+  "rousseau-sueno": {
+    "slug": "rousseau-sueno",
+    "title": {
+      "es": "El sueño",
+      "en": "The Dream"
+    },
+    "artist": {
+      "es": "Henri Rousseau",
+      "en": "Henri Rousseau"
+    },
+    "date": {
+      "es": "1910",
+      "en": "1910"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Henri Rousseau",
+    "url": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Il_sogno.jpg",
+    "license": "Dominio público",
+    "color": "#080808",
+    "ratio": 1.4805,
+    "focus": "48% 52%",
+    "sizes": [
+      {
+        "src": "/works/rousseau-sueno-640.webp",
+        "width": 640,
+        "height": 433
+      },
+      {
+        "src": "/works/rousseau-sueno-1280.webp",
+        "width": 1280,
+        "height": 865
+      },
+      {
+        "src": "/works/rousseau-sueno-2000.webp",
+        "width": 2000,
+        "height": 1351
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Il_sogno.jpg",
+      "license": "Dominio público",
+      "photographer": "Henri Rousseau",
+      "color": "#080808",
+      "ratio": 1.4805,
+      "sizes": [
+        {
+          "src": "/works/rousseau-sueno-640.webp",
+          "width": 640,
+          "height": 433
+        },
+        {
+          "src": "/works/rousseau-sueno-1280.webp",
+          "width": 1280,
+          "height": 865
+        },
+        {
+          "src": "/works/rousseau-sueno-2000.webp",
+          "width": 2000,
+          "height": 1351
+        }
+      ]
+    }
+  },
+  "klee-senecio": {
+    "slug": "klee-senecio",
+    "title": {
+      "es": "Senecio",
+      "en": "Senecio"
+    },
+    "artist": {
+      "es": "Paul Klee",
+      "en": "Paul Klee"
+    },
+    "date": {
+      "es": "1922",
+      "en": "1922"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Paul Klee",
+    "url": "https://commons.wikimedia.org/wiki/File:Paul_Klee,_1922,_Senecio,_oil_on_gauze,_40.3_%C3%97_37.4_cm,_Kunstmuseum_Basel.jpg",
+    "license": "Dominio público",
+    "color": "#b87848",
+    "ratio": 0.9174,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/klee-senecio-640.webp",
+        "width": 640,
+        "height": 697
+      },
+      {
+        "src": "/works/klee-senecio-1280.webp",
+        "width": 1280,
+        "height": 1395
+      },
+      {
+        "src": "/works/klee-senecio-2000.webp",
+        "width": 2000,
+        "height": 2180
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Paul_Klee,_1922,_Senecio,_oil_on_gauze,_40.3_%C3%97_37.4_cm,_Kunstmuseum_Basel.jpg",
+      "license": "Dominio público",
+      "photographer": "Paul Klee",
+      "color": "#b87848",
+      "ratio": 0.9174,
+      "sizes": [
+        {
+          "src": "/works/klee-senecio-640.webp",
+          "width": 640,
+          "height": 697
+        },
+        {
+          "src": "/works/klee-senecio-1280.webp",
+          "width": 1280,
+          "height": 1395
+        },
+        {
+          "src": "/works/klee-senecio-2000.webp",
+          "width": 2000,
+          "height": 2180
+        }
+      ]
+    }
   }
 }

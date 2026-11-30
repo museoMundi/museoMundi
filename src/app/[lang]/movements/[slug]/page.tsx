@@ -58,7 +58,10 @@ import { FuturismCapsule } from "@/components/capsule/FuturismCapsule";
 import { futurismo } from "@/content/capsules/futurismo";
 import { DadaCapsule } from "@/components/capsule/DadaCapsule";
 import { dada } from "@/content/capsules/dada";
+import { SurrealismCapsule } from "@/components/capsule/SurrealismCapsule";
+import { surrealismo } from "@/content/capsules/surrealismo";
 import "@/styles/capsule.css";
+import "@/styles/surrealismo.css";
 import "@/styles/dada.css";
 import "@/styles/futurismo.css";
 import "@/styles/cubismo.css";
@@ -109,6 +112,7 @@ const capsules: Record<string, { Component: ComponentType<{ lang: Locale }>; lin
   cubismo: { Component: CubismCapsule, line: cubismo.hero.line, footer: { work: "fresnaye-aire", focus: "50% 45%" } },
   futurismo: { Component: FuturismCapsule, line: futurismo.hero.line, footer: { work: "stella-coney", focus: "50% 50%" } },
   dada: { Component: DadaCapsule, line: dada.hero.line, footer: { work: "taeuber-tapiz", focus: "50% 50%" } },
+  surrealismo: { Component: SurrealismCapsule, line: surrealismo.hero.line, footer: { work: "klee-senecio", focus: "50% 45%" } },
   bauhaus: { Component: BauhausCapsule, line: bauhaus.hero.line, footer: { work: "kandinsky-verde", focus: "50% 45%" } },
 };
 
