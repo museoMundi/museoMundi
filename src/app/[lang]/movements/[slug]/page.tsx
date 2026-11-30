@@ -50,7 +50,19 @@ import { ArtNouveauCapsule } from "@/components/capsule/ArtNouveauCapsule";
 import { artnouveau } from "@/content/capsules/artnouveau";
 import { FauvismCapsule } from "@/components/capsule/FauvismCapsule";
 import { fauvismo } from "@/content/capsules/fauvismo";
+import { ExpressionismCapsule } from "@/components/capsule/ExpressionismCapsule";
+import { expresionismo } from "@/content/capsules/expresionismo";
+import { CubismCapsule } from "@/components/capsule/CubismCapsule";
+import { cubismo } from "@/content/capsules/cubismo";
+import { FuturismCapsule } from "@/components/capsule/FuturismCapsule";
+import { futurismo } from "@/content/capsules/futurismo";
+import { DadaCapsule } from "@/components/capsule/DadaCapsule";
+import { dada } from "@/content/capsules/dada";
 import "@/styles/capsule.css";
+import "@/styles/dada.css";
+import "@/styles/futurismo.css";
+import "@/styles/cubismo.css";
+import "@/styles/expresionismo.css";
 import "@/styles/fauvismo.css";
 import "@/styles/artnouveau.css";
 import "@/styles/ukiyoe.css";
@@ -93,6 +105,10 @@ const capsules: Record<string, { Component: ComponentType<{ lang: Locale }>; lin
   postimpresionismo: { Component: PostImpCapsule, line: postimpresionismo.hero.line, footer: { work: "gauguin-mahana", focus: "50% 55%" } },
   artnouveau: { Component: ArtNouveauCapsule, line: artnouveau.hero.line, footer: { work: "klimt-serena", focus: "50% 30%" } },
   fauvismo: { Component: FauvismCapsule, line: fauvismo.hero.line, footer: { work: "marquet-midi", focus: "50% 50%" } },
+  expresionismo: { Component: ExpressionismCapsule, line: expresionismo.hero.line, footer: { work: "munch-orilla", focus: "50% 48%" } },
+  cubismo: { Component: CubismCapsule, line: cubismo.hero.line, footer: { work: "fresnaye-aire", focus: "50% 45%" } },
+  futurismo: { Component: FuturismCapsule, line: futurismo.hero.line, footer: { work: "stella-coney", focus: "50% 50%" } },
+  dada: { Component: DadaCapsule, line: dada.hero.line, footer: { work: "taeuber-tapiz", focus: "50% 50%" } },
   bauhaus: { Component: BauhausCapsule, line: bauhaus.hero.line, footer: { work: "kandinsky-verde", focus: "50% 45%" } },
 };
 

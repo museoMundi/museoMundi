@@ -6,7 +6,7 @@ import type { Locale } from "@/i18n/config";
  * Para abrir un movimiento nuevo: cambia su status, dale un theme (tokens en styles/tokens.css) y su contenido.
  */
 
-export type Epoch = "rupestre" | "egipto" | "grecia" | "roma" | "bizantino" | "romanico" | "gotico" | "renacimiento" | "manierismo" | "barroco" | "ukiyoe" | "rococo" | "neoclasicismo" | "romanticismo" | "realismo" | "impresionismo" | "simbolismo" | "postimpresionismo" | "artnouveau" | "fauvismo" | "bauhaus";
+export type Epoch = "rupestre" | "egipto" | "grecia" | "roma" | "bizantino" | "romanico" | "gotico" | "renacimiento" | "manierismo" | "barroco" | "ukiyoe" | "rococo" | "neoclasicismo" | "romanticismo" | "realismo" | "impresionismo" | "simbolismo" | "postimpresionismo" | "artnouveau" | "fauvismo" | "expresionismo" | "cubismo" | "futurismo" | "dada" | "bauhaus";
 export type EraId = "prehistoria" | "antiguedad" | "medieval" | "moderna" | "xix" | "xx";
 type L = Record<Locale, string>;
 
@@ -139,27 +139,31 @@ export const movements: Movement[] = [
     dates: { es: "1905 – 1908", en: "1905 – 1908" },
     line: { es: "El color, salvaje y sin pedir permiso.", en: "Colour gone wild, without asking permission." },
     lab: { es: "el tubo sin mezclar", en: "straight from the tube" } }),
-  m({ id: "expresionismo", era: "xx", start: 1905, status: "soon", work: "marc-molino",
+  m({ id: "expresionismo", era: "xx", start: 1905, status: "open", theme: "expresionismo", work: "marc-molino",
     slug: { es: "expresionismo", en: "expressionism" }, name: { es: "Expresionismo", en: "Expressionism" },
     dates: { es: "c. 1905 – 1930", en: "c. 1905 – 1930" },
-    line: { es: "Deformar el mundo para sentirlo.", en: "Distorting the world to feel it." } }),
-  m({ id: "cubismo", era: "xx", start: 1907, status: "soon",
+    line: { es: "Deformar el mundo para sentirlo.", en: "Distorting the world to feel it." },
+    lab: { es: "la mirada que deforma", en: "the eye that distorts" } }),
+  m({ id: "cubismo", era: "xx", start: 1907, status: "open", theme: "cubismo", work: "gris-picasso",
     slug: { es: "cubismo", en: "cubism" }, name: { es: "Cubismo", en: "Cubism" },
     dates: { es: "1907 – c. 1925", en: "1907 – c. 1925" },
-    line: { es: "Ver un objeto desde todos los lados a la vez.", en: "Seeing an object from every side at once." } }),
-  m({ id: "futurismo", era: "xx", start: 1909, status: "soon",
+    line: { es: "Ver un objeto desde todos los lados a la vez.", en: "Seeing an object from every side at once." },
+    lab: { es: "los planos simultáneos", en: "simultaneous planes" } }),
+  m({ id: "futurismo", era: "xx", start: 1909, status: "open", theme: "futurismo", work: "boccioni-ciclista",
     slug: { es: "futurismo", en: "futurism" }, name: { es: "Futurismo", en: "Futurism" },
     dates: { es: "1909 – 1916", en: "1909 – 1916" },
-    line: { es: "Velocidad, máquinas y ruido.", en: "Speed, machines and noise." } }),
+    line: { es: "Velocidad, máquinas y ruido.", en: "Speed, machines and noise." },
+    lab: { es: "el rastro del movimiento", en: "the trail of motion" } }),
   m({ id: "bauhaus", era: "xx", start: 1910, status: "open", theme: "bauhaus", work: "kandinsky-improvisacion-30",
     slug: { es: "abstraccion-bauhaus", en: "abstraction-bauhaus" }, name: { es: "Abstracción y Bauhaus", en: "Abstraction & Bauhaus" },
     dates: { es: "1910 – 1933", en: "1910 – 1933" },
     line: { es: "Forma, color y nada más.", en: "Form, colour and nothing else." },
     lab: { es: "la retícula", en: "the grid" } }),
-  m({ id: "dada", era: "xx", start: 1916, status: "soon",
+  m({ id: "dada", era: "xx", start: 1916, status: "open", theme: "dada", work: "doesburg-dada",
     slug: { es: "dada", en: "dada" }, name: { es: "Dadá", en: "Dada" },
     dates: { es: "1916 – 1924", en: "1916 – 1924" },
-    line: { es: "Contra todo, incluso contra el arte.", en: "Against everything, even art." } }),
+    line: { es: "Contra todo, incluso contra el arte.", en: "Against everything, even art." },
+    lab: { es: "el sombrero de Tzara", en: "Tzara’s hat" } }),
   m({ id: "surrealismo", era: "xx", start: 1924, status: "soon",
     slug: { es: "surrealismo", en: "surrealism" }, name: { es: "Surrealismo", en: "Surrealism" },
     dates: { es: "1924 – c. 1945", en: "1924 – c. 1945" },

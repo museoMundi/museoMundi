@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
+import { Analytics } from "@vercel/analytics/next";
 import { hasLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { SmoothScroll } from "@/components/client/SmoothScroll";
@@ -43,6 +44,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
       <body>
         {children}
         <SmoothScroll />
+        <Analytics />
       </body>
     </html>
   );

@@ -106,6 +106,26 @@
   --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.03 0.04' numOctaves='3' seed='103' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.72  0 0 0 0 0.28  0 0 0 0 0.14  0 0 0 0.16 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .18; --texture-blend: multiply;
   --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='6.5' fill='%23cf341c' stroke='%230f7a5a' stroke-width='2'/%3E%3C/svg%3E") 12 12, auto;
 }
+[data-theme="expresionismo"] {
+  --font-epoch: var(--font-postimpresionismo); --epoch-weight: 700; --epoch-opsz: 144; --epoch-style: normal; --epoch-tracking: -0.025em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.06 0.25' numOctaves='3' seed='109' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.85  0 0 0 0 0.65  0 0 0 0 0.25  0 0 0 0.22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .12; --texture-blend: screen;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpolygon points='12,2 20,12 12,22 4,12' fill='%23d63b2f' stroke='%23e8b923' stroke-width='1.8'/%3E%3C/svg%3E") 12 12, auto;
+}
+[data-theme="cubismo"] {
+  --font-epoch: var(--font-bauhaus); --epoch-weight: 600; --epoch-style: normal; --epoch-tracking: -0.02em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.55 0.04' numOctaves='2' seed='113' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.34  0 0 0 0 0.28  0 0 0 0 0.2  0 0 0 0.24 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .24; --texture-blend: multiply;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpolygon points='12,3 20,7.5 20,16.5 12,21 4,16.5 4,7.5' fill='none' stroke='%232f4b63' stroke-width='2'/%3E%3Cpath d='M12 3v9m0 0l8 4.5M12 12L4 16.5' stroke='%239a5b2c' stroke-width='1.4'/%3E%3C/svg%3E") 12 12, auto;
+}
+[data-theme="futurismo"] {
+  --font-epoch: var(--font-bauhaus); --epoch-weight: 700; --epoch-style: italic; --epoch-tracking: -0.025em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath d='M0 24 L24 0' stroke='%23f0b323' stroke-opacity='.09' stroke-width='1'/%3E%3C/svg%3E"); --texture-opacity: .75; --texture-blend: screen;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpolygon points='4,4 21,12 4,20 9,12' fill='%23e84a1f' stroke='%23f0b323' stroke-width='1.4'/%3E%3C/svg%3E") 12 12, auto;
+}
+[data-theme="dada"] {
+  --font-epoch: var(--font-bauhaus); --epoch-weight: 700; --epoch-style: normal; --epoch-tracking: -0.02em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='280'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8 0.12' numOctaves='2' seed='127' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.25  0 0 0 0 0.21  0 0 0 0 0.16  0 0 0 0.25 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .26; --texture-blend: multiply;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M5 5 L19 19 M19 5 L5 19' stroke='%23c9221d' stroke-width='2.6' stroke-linecap='square'/%3E%3C/svg%3E") 12 12, auto;
+}
 [data-theme="impresionismo"] {
   --font-epoch: var(--font-impresionismo); --epoch-weight: 400; --epoch-opsz: 96; --epoch-style: italic; --epoch-tracking: -0.02em;
   --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='360'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.035' numOctaves='3' seed='5' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1  0 0 0 0 0.08  0 0 0 0 0.06  0 0 0 0.6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .14; --texture-blend: multiply;

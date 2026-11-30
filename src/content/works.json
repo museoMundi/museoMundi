@@ -9052,5 +9052,1385 @@
         }
       ]
     }
+  },
+  "munch-ventana": {
+    "slug": "munch-ventana",
+    "title": {
+      "es": "La muchacha junto a la ventana",
+      "en": "The Girl by the Window"
+    },
+    "artist": {
+      "es": "Edvard Munch",
+      "en": "Edvard Munch"
+    },
+    "date": {
+      "es": "1893",
+      "en": "1893"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/154235",
+    "license": "CC0",
+    "color": "#483838",
+    "ratio": 0.6766,
+    "focus": "50% 42%",
+    "sizes": [
+      {
+        "src": "/works/munch-ventana-640.webp",
+        "width": 640,
+        "height": 946
+      },
+      {
+        "src": "/works/munch-ventana-1280.webp",
+        "width": 1280,
+        "height": 1892
+      },
+      {
+        "src": "/works/munch-ventana-1686.webp",
+        "width": 1686,
+        "height": 2492
+      }
+    ],
+    "raw": {
+      "artist": "Edvard Munch",
+      "date": "1893",
+      "medium": "Oil on canvas",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/154235",
+      "license": "CC0",
+      "color": "#483838",
+      "ratio": 0.6766,
+      "sizes": [
+        {
+          "src": "/works/munch-ventana-640.webp",
+          "width": 640,
+          "height": 946
+        },
+        {
+          "src": "/works/munch-ventana-1280.webp",
+          "width": 1280,
+          "height": 1892
+        },
+        {
+          "src": "/works/munch-ventana-1686.webp",
+          "width": 1686,
+          "height": 2492
+        }
+      ]
+    }
+  },
+  "munch-grito": {
+    "slug": "munch-grito",
+    "title": {
+      "es": "El grito (litografía)",
+      "en": "The Scream (lithograph)"
+    },
+    "artist": {
+      "es": "Edvard Munch",
+      "en": "Edvard Munch"
+    },
+    "date": {
+      "es": "1895",
+      "en": "1895"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/17229",
+    "license": "CC0",
+    "color": "#e8d8c8",
+    "ratio": 0.7327,
+    "focus": "50% 48%",
+    "sizes": [
+      {
+        "src": "/works/munch-grito-640.webp",
+        "width": 640,
+        "height": 873
+      },
+      {
+        "src": "/works/munch-grito-1280.webp",
+        "width": 1280,
+        "height": 1747
+      },
+      {
+        "src": "/works/munch-grito-1686.webp",
+        "width": 1686,
+        "height": 2301
+      }
+    ],
+    "raw": {
+      "artist": "Edvard Munch",
+      "date": "1895",
+      "medium": "Lithograph in black ink on cream card",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/17229",
+      "license": "CC0",
+      "color": "#e8d8c8",
+      "ratio": 0.7327,
+      "sizes": [
+        {
+          "src": "/works/munch-grito-640.webp",
+          "width": 640,
+          "height": 873
+        },
+        {
+          "src": "/works/munch-grito-1280.webp",
+          "width": 1280,
+          "height": 1747
+        },
+        {
+          "src": "/works/munch-grito-1686.webp",
+          "width": 1686,
+          "height": 2301
+        }
+      ]
+    }
+  },
+  "kirchner-brucke": {
+    "slug": "kirchner-brucke",
+    "title": {
+      "es": "Cartel para Die Brücke",
+      "en": "Poster for Die Brücke"
+    },
+    "artist": {
+      "es": "Ernst Ludwig Kirchner",
+      "en": "Ernst Ludwig Kirchner"
+    },
+    "date": {
+      "es": "1907",
+      "en": "1907"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/29979",
+    "license": "CC0",
+    "color": "#486808",
+    "ratio": 0.7211,
+    "focus": "50% 44%",
+    "sizes": [
+      {
+        "src": "/works/kirchner-brucke-640.webp",
+        "width": 640,
+        "height": 887
+      },
+      {
+        "src": "/works/kirchner-brucke-843.webp",
+        "width": 843,
+        "height": 1169
+      }
+    ],
+    "raw": {
+      "artist": "Ernst Ludwig Kirchner",
+      "date": "1907",
+      "medium": "Lithograph in green and gold on paper",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/29979",
+      "license": "CC0",
+      "color": "#486808",
+      "ratio": 0.7211,
+      "sizes": [
+        {
+          "src": "/works/kirchner-brucke-640.webp",
+          "width": 640,
+          "height": 887
+        },
+        {
+          "src": "/works/kirchner-brucke-843.webp",
+          "width": 843,
+          "height": 1169
+        }
+      ]
+    }
+  },
+  "modersohn-florero": {
+    "slug": "modersohn-florero",
+    "title": {
+      "es": "Naturaleza muerta con florero verde",
+      "en": "Still-Life with a Green Flower Vase"
+    },
+    "artist": {
+      "es": "Paula Modersohn-Becker",
+      "en": "Paula Modersohn-Becker"
+    },
+    "date": {
+      "es": "c. 1902",
+      "en": "c. 1902"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/14310",
+    "license": "CC0",
+    "color": "#684838",
+    "ratio": 0.7875,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/modersohn-florero-640.webp",
+        "width": 640,
+        "height": 813
+      },
+      {
+        "src": "/works/modersohn-florero-1280.webp",
+        "width": 1280,
+        "height": 1625
+      },
+      {
+        "src": "/works/modersohn-florero-1686.webp",
+        "width": 1686,
+        "height": 2141
+      }
+    ],
+    "raw": {
+      "artist": "Paula Modersohn-Becker",
+      "date": "c. 1902",
+      "medium": "Oil on brown wood pulp board, varnished",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/14310",
+      "license": "CC0",
+      "color": "#684838",
+      "ratio": 0.7875,
+      "sizes": [
+        {
+          "src": "/works/modersohn-florero-640.webp",
+          "width": 640,
+          "height": 813
+        },
+        {
+          "src": "/works/modersohn-florero-1280.webp",
+          "width": 1280,
+          "height": 1625
+        },
+        {
+          "src": "/works/modersohn-florero-1686.webp",
+          "width": 1686,
+          "height": 2141
+        }
+      ]
+    }
+  },
+  "munch-orilla": {
+    "slug": "munch-orilla",
+    "title": {
+      "es": "Dos mujeres en la orilla",
+      "en": "Two Women on the Shore"
+    },
+    "artist": {
+      "es": "Edvard Munch",
+      "en": "Edvard Munch"
+    },
+    "date": {
+      "es": "1898",
+      "en": "1898"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/17257",
+    "license": "CC0",
+    "color": "#78a878",
+    "ratio": 1.1143,
+    "focus": "50% 48%",
+    "sizes": [
+      {
+        "src": "/works/munch-orilla-640.webp",
+        "width": 640,
+        "height": 574
+      },
+      {
+        "src": "/works/munch-orilla-1280.webp",
+        "width": 1280,
+        "height": 1149
+      },
+      {
+        "src": "/works/munch-orilla-1686.webp",
+        "width": 1686,
+        "height": 1513
+      }
+    ],
+    "raw": {
+      "artist": "Edvard Munch",
+      "date": "1898",
+      "medium": "Woodcut printed from one block (sawn into three sections) in dark blue, green, black and red-brown ink with additions in green crayon on cream Japanese paper",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/17257",
+      "license": "CC0",
+      "color": "#78a878",
+      "ratio": 1.1143,
+      "sizes": [
+        {
+          "src": "/works/munch-orilla-640.webp",
+          "width": 640,
+          "height": 574
+        },
+        {
+          "src": "/works/munch-orilla-1280.webp",
+          "width": 1280,
+          "height": 1149
+        },
+        {
+          "src": "/works/munch-orilla-1686.webp",
+          "width": 1686,
+          "height": 1513
+        }
+      ]
+    }
+  },
+  "gris-picasso": {
+    "slug": "gris-picasso",
+    "title": {
+      "es": "Retrato de Pablo Picasso",
+      "en": "Portrait of Pablo Picasso"
+    },
+    "artist": {
+      "es": "Juan Gris",
+      "en": "Juan Gris"
+    },
+    "date": {
+      "es": "1912",
+      "en": "1912"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Juan Gris",
+    "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg",
+    "license": "Dominio público",
+    "color": "#d8c8b8",
+    "ratio": 0.7862,
+    "focus": "50% 35%",
+    "sizes": [
+      {
+        "src": "/works/gris-picasso-640.webp",
+        "width": 640,
+        "height": 815
+      },
+      {
+        "src": "/works/gris-picasso-1280.webp",
+        "width": 1280,
+        "height": 1628
+      },
+      {
+        "src": "/works/gris-picasso-2000.webp",
+        "width": 2000,
+        "height": 2544
+      },
+      {
+        "src": "/works/gris-picasso-2800.webp",
+        "width": 2800,
+        "height": 3562
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg",
+      "license": "Dominio público",
+      "photographer": "Juan Gris",
+      "color": "#d8c8b8",
+      "ratio": 0.7862,
+      "sizes": [
+        {
+          "src": "/works/gris-picasso-640.webp",
+          "width": 640,
+          "height": 815
+        },
+        {
+          "src": "/works/gris-picasso-1280.webp",
+          "width": 1280,
+          "height": 1628
+        },
+        {
+          "src": "/works/gris-picasso-2000.webp",
+          "width": 2000,
+          "height": 2544
+        },
+        {
+          "src": "/works/gris-picasso-2800.webp",
+          "width": 2800,
+          "height": 3562
+        }
+      ]
+    }
+  },
+  "gris-cafe": {
+    "slug": "gris-cafe",
+    "title": {
+      "es": "Hombre en un café",
+      "en": "Man in a Café"
+    },
+    "artist": {
+      "es": "Juan Gris",
+      "en": "Juan Gris"
+    },
+    "date": {
+      "es": "1912",
+      "en": "1912"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Juan Gris",
+    "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Man_in_a_Caf%C3%A9.jpg",
+    "license": "Dominio público",
+    "color": "#181818",
+    "ratio": 0.6953,
+    "focus": "50% 40%",
+    "sizes": [
+      {
+        "src": "/works/gris-cafe-640.webp",
+        "width": 640,
+        "height": 921
+      },
+      {
+        "src": "/works/gris-cafe-1280.webp",
+        "width": 1280,
+        "height": 1841
+      },
+      {
+        "src": "/works/gris-cafe-2000.webp",
+        "width": 2000,
+        "height": 2876
+      },
+      {
+        "src": "/works/gris-cafe-2800.webp",
+        "width": 2800,
+        "height": 4027
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Man_in_a_Caf%C3%A9.jpg",
+      "license": "Dominio público",
+      "photographer": "Juan Gris",
+      "color": "#181818",
+      "ratio": 0.6953,
+      "sizes": [
+        {
+          "src": "/works/gris-cafe-640.webp",
+          "width": 640,
+          "height": 921
+        },
+        {
+          "src": "/works/gris-cafe-1280.webp",
+          "width": 1280,
+          "height": 1841
+        },
+        {
+          "src": "/works/gris-cafe-2000.webp",
+          "width": 2000,
+          "height": 2876
+        },
+        {
+          "src": "/works/gris-cafe-2800.webp",
+          "width": 2800,
+          "height": 4027
+        }
+      ]
+    }
+  },
+  "gris-violin": {
+    "slug": "gris-violin",
+    "title": {
+      "es": "Composición con violín",
+      "en": "Composition with Violin"
+    },
+    "artist": {
+      "es": "Juan Gris",
+      "en": "Juan Gris"
+    },
+    "date": {
+      "es": "1913",
+      "en": "1913"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Juan Gris",
+    "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Komposition_mit_Violine.jpeg",
+    "license": "Dominio público",
+    "color": "#282828",
+    "ratio": 0.6884,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/gris-violin-640.webp",
+        "width": 640,
+        "height": 930
+      },
+      {
+        "src": "/works/gris-violin-1280.webp",
+        "width": 1280,
+        "height": 1859
+      },
+      {
+        "src": "/works/gris-violin-2000.webp",
+        "width": 2000,
+        "height": 2905
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Komposition_mit_Violine.jpeg",
+      "license": "Dominio público",
+      "photographer": "Juan Gris",
+      "color": "#282828",
+      "ratio": 0.6884,
+      "sizes": [
+        {
+          "src": "/works/gris-violin-640.webp",
+          "width": 640,
+          "height": 930
+        },
+        {
+          "src": "/works/gris-violin-1280.webp",
+          "width": 1280,
+          "height": 1859
+        },
+        {
+          "src": "/works/gris-violin-2000.webp",
+          "width": 2000,
+          "height": 2905
+        }
+      ]
+    }
+  },
+  "popova-filosofo": {
+    "slug": "popova-filosofo",
+    "title": {
+      "es": "Retrato de un filósofo",
+      "en": "Portrait of a Philosopher"
+    },
+    "artist": {
+      "es": "Liubov Popova",
+      "en": "Lyubov Popova"
+    },
+    "date": {
+      "es": "1915",
+      "en": "1915"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Lyubov Popova",
+    "url": "https://commons.wikimedia.org/wiki/File:Popova_Philosopher.jpg",
+    "license": "Dominio público",
+    "color": "#181818",
+    "ratio": 0.7034,
+    "focus": "50% 40%",
+    "sizes": [
+      {
+        "src": "/works/popova-filosofo-640.webp",
+        "width": 640,
+        "height": 910
+      },
+      {
+        "src": "/works/popova-filosofo-1280.webp",
+        "width": 1280,
+        "height": 1820
+      },
+      {
+        "src": "/works/popova-filosofo-1570.webp",
+        "width": 1570,
+        "height": 2232
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Popova_Philosopher.jpg",
+      "license": "Dominio público",
+      "photographer": "Lyubov Popova",
+      "color": "#181818",
+      "ratio": 0.7034,
+      "sizes": [
+        {
+          "src": "/works/popova-filosofo-640.webp",
+          "width": 640,
+          "height": 910
+        },
+        {
+          "src": "/works/popova-filosofo-1280.webp",
+          "width": 1280,
+          "height": 1820
+        },
+        {
+          "src": "/works/popova-filosofo-1570.webp",
+          "width": 1570,
+          "height": 2232
+        }
+      ]
+    }
+  },
+  "fresnaye-aire": {
+    "slug": "fresnaye-aire",
+    "title": {
+      "es": "La conquista del aire",
+      "en": "The Conquest of the Air"
+    },
+    "artist": {
+      "es": "Roger de La Fresnaye",
+      "en": "Roger de La Fresnaye"
+    },
+    "date": {
+      "es": "1913",
+      "en": "1913"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Roger de La Fresnaye",
+    "url": "https://commons.wikimedia.org/wiki/File:Fresnaye-la_conquete_de_l_air.png",
+    "license": "Dominio público",
+    "color": "#d8d8c8",
+    "ratio": 0.7631,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/fresnaye-aire-640.webp",
+        "width": 640,
+        "height": 839
+      },
+      {
+        "src": "/works/fresnaye-aire-1280.webp",
+        "width": 1280,
+        "height": 1677
+      },
+      {
+        "src": "/works/fresnaye-aire-2000.webp",
+        "width": 2000,
+        "height": 2621
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Fresnaye-la_conquete_de_l_air.png",
+      "license": "Dominio público",
+      "photographer": "Roger de La Fresnaye",
+      "color": "#d8d8c8",
+      "ratio": 0.7631,
+      "sizes": [
+        {
+          "src": "/works/fresnaye-aire-640.webp",
+          "width": 640,
+          "height": 839
+        },
+        {
+          "src": "/works/fresnaye-aire-1280.webp",
+          "width": 1280,
+          "height": 1677
+        },
+        {
+          "src": "/works/fresnaye-aire-2000.webp",
+          "width": 2000,
+          "height": 2621
+        }
+      ]
+    }
+  },
+  "boccioni-ciclista": {
+    "slug": "boccioni-ciclista",
+    "title": {
+      "es": "Dinamismo de un ciclista",
+      "en": "Dynamism of a Cyclist"
+    },
+    "artist": {
+      "es": "Umberto Boccioni",
+      "en": "Umberto Boccioni"
+    },
+    "date": {
+      "es": "1913",
+      "en": "1913"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Umberto Boccioni",
+    "url": "https://commons.wikimedia.org/wiki/File:Umberto_Boccioni,_1913,_Dynamism_of_a_Cyclist_(Dinamismo_di_un_ciclista),_oil_on_canvas,_70_x_95_cm,_Gianni_Mattioli_Collection,_on_long-term_loan_to_the_Peggy_Guggenheim_Collection,_Venice.jpg",
+    "license": "Dominio público",
+    "color": "#b8b8a8",
+    "ratio": 1.3798,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/boccioni-ciclista-640.webp",
+        "width": 640,
+        "height": 464
+      },
+      {
+        "src": "/works/boccioni-ciclista-1280.webp",
+        "width": 1280,
+        "height": 928
+      },
+      {
+        "src": "/works/boccioni-ciclista-2000.webp",
+        "width": 2000,
+        "height": 1450
+      },
+      {
+        "src": "/works/boccioni-ciclista-2800.webp",
+        "width": 2800,
+        "height": 2029
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Umberto_Boccioni,_1913,_Dynamism_of_a_Cyclist_(Dinamismo_di_un_ciclista),_oil_on_canvas,_70_x_95_cm,_Gianni_Mattioli_Collection,_on_long-term_loan_to_the_Peggy_Guggenheim_Collection,_Venice.jpg",
+      "license": "Dominio público",
+      "photographer": "Umberto Boccioni",
+      "color": "#b8b8a8",
+      "ratio": 1.3798,
+      "sizes": [
+        {
+          "src": "/works/boccioni-ciclista-640.webp",
+          "width": 640,
+          "height": 464
+        },
+        {
+          "src": "/works/boccioni-ciclista-1280.webp",
+          "width": 1280,
+          "height": 928
+        },
+        {
+          "src": "/works/boccioni-ciclista-2000.webp",
+          "width": 2000,
+          "height": 1450
+        },
+        {
+          "src": "/works/boccioni-ciclista-2800.webp",
+          "width": 2800,
+          "height": 2029
+        }
+      ]
+    }
+  },
+  "boccioni-ciudad": {
+    "slug": "boccioni-ciudad",
+    "title": {
+      "es": "La ciudad se levanta",
+      "en": "The City Rises"
+    },
+    "artist": {
+      "es": "Umberto Boccioni",
+      "en": "Umberto Boccioni"
+    },
+    "date": {
+      "es": "1910",
+      "en": "1910"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Umberto Boccioni",
+    "url": "https://commons.wikimedia.org/wiki/File:The_City_Rises_by_Umberto_Boccioni_1910.jpg",
+    "license": "Dominio público",
+    "color": "#d8c8b8",
+    "ratio": 1.5061,
+    "focus": "52% 48%",
+    "sizes": [
+      {
+        "src": "/works/boccioni-ciudad-640.webp",
+        "width": 640,
+        "height": 425
+      },
+      {
+        "src": "/works/boccioni-ciudad-1280.webp",
+        "width": 1280,
+        "height": 850
+      },
+      {
+        "src": "/works/boccioni-ciudad-2000.webp",
+        "width": 2000,
+        "height": 1328
+      },
+      {
+        "src": "/works/boccioni-ciudad-2583.webp",
+        "width": 2583,
+        "height": 1715
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:The_City_Rises_by_Umberto_Boccioni_1910.jpg",
+      "license": "Dominio público",
+      "photographer": "Umberto Boccioni",
+      "color": "#d8c8b8",
+      "ratio": 1.5061,
+      "sizes": [
+        {
+          "src": "/works/boccioni-ciudad-640.webp",
+          "width": 640,
+          "height": 425
+        },
+        {
+          "src": "/works/boccioni-ciudad-1280.webp",
+          "width": 1280,
+          "height": 850
+        },
+        {
+          "src": "/works/boccioni-ciudad-2000.webp",
+          "width": 2000,
+          "height": 1328
+        },
+        {
+          "src": "/works/boccioni-ciudad-2583.webp",
+          "width": 2583,
+          "height": 1715
+        }
+      ]
+    }
+  },
+  "boccioni-calle": {
+    "slug": "boccioni-calle",
+    "title": {
+      "es": "La calle entra en la casa",
+      "en": "The Street Enters the House"
+    },
+    "artist": {
+      "es": "Umberto Boccioni",
+      "en": "Umberto Boccioni"
+    },
+    "date": {
+      "es": "1911",
+      "en": "1911"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Umberto Boccioni",
+    "url": "https://commons.wikimedia.org/wiki/File:Boccioni_Noise.jpg",
+    "license": "Dominio público",
+    "color": "#080808",
+    "ratio": 0.9776,
+    "focus": "50% 48%",
+    "sizes": [
+      {
+        "src": "/works/boccioni-calle-640.webp",
+        "width": 640,
+        "height": 655
+      },
+      {
+        "src": "/works/boccioni-calle-1280.webp",
+        "width": 1280,
+        "height": 1310
+      },
+      {
+        "src": "/works/boccioni-calle-2000.webp",
+        "width": 2000,
+        "height": 2046
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Boccioni_Noise.jpg",
+      "license": "Dominio público",
+      "photographer": "Umberto Boccioni",
+      "color": "#080808",
+      "ratio": 0.9776,
+      "sizes": [
+        {
+          "src": "/works/boccioni-calle-640.webp",
+          "width": 640,
+          "height": 655
+        },
+        {
+          "src": "/works/boccioni-calle-1280.webp",
+          "width": 1280,
+          "height": 1310
+        },
+        {
+          "src": "/works/boccioni-calle-2000.webp",
+          "width": 2000,
+          "height": 2046
+        }
+      ]
+    }
+  },
+  "santelia-estacion": {
+    "slug": "santelia-estacion",
+    "title": {
+      "es": "Estación de aviones y trenes (La Città Nuova)",
+      "en": "Station for Airplanes and Trains (La Città Nuova)"
+    },
+    "artist": {
+      "es": "Antonio Sant'Elia",
+      "en": "Antonio Sant'Elia"
+    },
+    "date": {
+      "es": "1914",
+      "en": "1914"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Antonio Sant'Elia",
+    "url": "https://commons.wikimedia.org/wiki/File:Stazione_Sant%27Elia.jpg",
+    "license": "Dominio público",
+    "color": "#a88848",
+    "ratio": 0.8114,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/santelia-estacion-640.webp",
+        "width": 640,
+        "height": 789
+      },
+      {
+        "src": "/works/santelia-estacion-1280.webp",
+        "width": 1280,
+        "height": 1578
+      },
+      {
+        "src": "/works/santelia-estacion-2000.webp",
+        "width": 2000,
+        "height": 2465
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Stazione_Sant%27Elia.jpg",
+      "license": "Dominio público",
+      "photographer": "Antonio Sant'Elia",
+      "color": "#a88848",
+      "ratio": 0.8114,
+      "sizes": [
+        {
+          "src": "/works/santelia-estacion-640.webp",
+          "width": 640,
+          "height": 789
+        },
+        {
+          "src": "/works/santelia-estacion-1280.webp",
+          "width": 1280,
+          "height": 1578
+        },
+        {
+          "src": "/works/santelia-estacion-2000.webp",
+          "width": 2000,
+          "height": 2465
+        }
+      ]
+    }
+  },
+  "stella-coney": {
+    "slug": "stella-coney",
+    "title": {
+      "es": "Batalla de luces, Coney Island",
+      "en": "Battle of Lights, Coney Island"
+    },
+    "artist": {
+      "es": "Joseph Stella",
+      "en": "Joseph Stella"
+    },
+    "date": {
+      "es": "1913–14",
+      "en": "1913–14"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Joseph Stella",
+    "url": "https://commons.wikimedia.org/wiki/File:Joseph_Stella_-_Battle_of_Lights,_Coney_Island,_Mardi_Gra_-_1941.689_-_Yale_University_Art_Gallery.jpg",
+    "license": "Dominio público",
+    "color": "#383838",
+    "ratio": 1.1085,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/stella-coney-640.webp",
+        "width": 640,
+        "height": 577
+      },
+      {
+        "src": "/works/stella-coney-1280.webp",
+        "width": 1280,
+        "height": 1155
+      },
+      {
+        "src": "/works/stella-coney-1920.webp",
+        "width": 1920,
+        "height": 1732
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Joseph_Stella_-_Battle_of_Lights,_Coney_Island,_Mardi_Gra_-_1941.689_-_Yale_University_Art_Gallery.jpg",
+      "license": "Dominio público",
+      "photographer": "Joseph Stella",
+      "color": "#383838",
+      "ratio": 1.1085,
+      "sizes": [
+        {
+          "src": "/works/stella-coney-640.webp",
+          "width": 640,
+          "height": 577
+        },
+        {
+          "src": "/works/stella-coney-1280.webp",
+          "width": 1280,
+          "height": 1155
+        },
+        {
+          "src": "/works/stella-coney-1920.webp",
+          "width": 1920,
+          "height": 1732
+        }
+      ]
+    }
+  },
+  "doesburg-dada": {
+    "slug": "doesburg-dada",
+    "title": {
+      "es": "Kleine Dada Soirée (Pequeña velada dadá)",
+      "en": "Kleine Dada Soirée (Small Dada Evening)"
+    },
+    "artist": {
+      "es": "Theo van Doesburg y Kurt Schwitters",
+      "en": "Theo van Doesburg & Kurt Schwitters"
+    },
+    "date": {
+      "es": "1922",
+      "en": "1922"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Theo van Doesburg / Kurt Schwitters",
+    "url": "https://commons.wikimedia.org/wiki/File:Theo_van_Doesburg_and_Kurt_Schwitters,_Kleine_Dada_Soir%C3%A9e_(Small_Dada_Evening),_1922,_NGA_154076.jpg",
+    "license": "CC0",
+    "color": "#e8d8b8",
+    "ratio": 0.9938,
+    "focus": "50% 48%",
+    "sizes": [
+      {
+        "src": "/works/doesburg-dada-640.webp",
+        "width": 640,
+        "height": 645
+      },
+      {
+        "src": "/works/doesburg-dada-1280.webp",
+        "width": 1280,
+        "height": 1288
+      },
+      {
+        "src": "/works/doesburg-dada-2000.webp",
+        "width": 2000,
+        "height": 2013
+      },
+      {
+        "src": "/works/doesburg-dada-2800.webp",
+        "width": 2800,
+        "height": 2818
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Theo_van_Doesburg_and_Kurt_Schwitters,_Kleine_Dada_Soir%C3%A9e_(Small_Dada_Evening),_1922,_NGA_154076.jpg",
+      "license": "CC0",
+      "photographer": "Theo van Doesburg / Kurt Schwitters",
+      "color": "#e8d8b8",
+      "ratio": 0.9938,
+      "sizes": [
+        {
+          "src": "/works/doesburg-dada-640.webp",
+          "width": 640,
+          "height": 645
+        },
+        {
+          "src": "/works/doesburg-dada-1280.webp",
+          "width": 1280,
+          "height": 1288
+        },
+        {
+          "src": "/works/doesburg-dada-2000.webp",
+          "width": 2000,
+          "height": 2013
+        },
+        {
+          "src": "/works/doesburg-dada-2800.webp",
+          "width": 2800,
+          "height": 2818
+        }
+      ]
+    }
+  },
+  "duchamp-fuente": {
+    "slug": "duchamp-fuente",
+    "title": {
+      "es": "Fuente (fotografía de Alfred Stieglitz)",
+      "en": "Fountain (photograph by Alfred Stieglitz)"
+    },
+    "artist": {
+      "es": "Marcel Duchamp",
+      "en": "Marcel Duchamp"
+    },
+    "date": {
+      "es": "1917",
+      "en": "1917"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Marcel Duchamp",
+    "url": "https://commons.wikimedia.org/wiki/File:Duchamp_Fountaine.jpg",
+    "license": "Dominio público",
+    "color": "#282828",
+    "ratio": 0.9484,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/duchamp-fuente-640.webp",
+        "width": 640,
+        "height": 675
+      },
+      {
+        "src": "/works/duchamp-fuente-1280.webp",
+        "width": 1280,
+        "height": 1350
+      },
+      {
+        "src": "/works/duchamp-fuente-2000.webp",
+        "width": 2000,
+        "height": 2109
+      },
+      {
+        "src": "/works/duchamp-fuente-2370.webp",
+        "width": 2370,
+        "height": 2499
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Duchamp_Fountaine.jpg",
+      "license": "Dominio público",
+      "photographer": "Marcel Duchamp",
+      "color": "#282828",
+      "ratio": 0.9484,
+      "sizes": [
+        {
+          "src": "/works/duchamp-fuente-640.webp",
+          "width": 640,
+          "height": 675
+        },
+        {
+          "src": "/works/duchamp-fuente-1280.webp",
+          "width": 1280,
+          "height": 1350
+        },
+        {
+          "src": "/works/duchamp-fuente-2000.webp",
+          "width": 2000,
+          "height": 2109
+        },
+        {
+          "src": "/works/duchamp-fuente-2370.webp",
+          "width": 2370,
+          "height": 2499
+        }
+      ]
+    }
+  },
+  "taeuber-cabeza": {
+    "slug": "taeuber-cabeza",
+    "title": {
+      "es": "Composición dadá (Cabeza con plato)",
+      "en": "Dada Composition (Head with Plate)"
+    },
+    "artist": {
+      "es": "Sophie Taeuber-Arp",
+      "en": "Sophie Taeuber-Arp"
+    },
+    "date": {
+      "es": "1920",
+      "en": "1920"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Sailko",
+    "url": "https://commons.wikimedia.org/wiki/File:Sophie_taeuber-arp,_composizione_dada_(tsta_con_piatto),_1920.JPG",
+    "license": "Dominio público",
+    "color": "#381828",
+    "ratio": 1.2731,
+    "focus": "50% 48%",
+    "sizes": [
+      {
+        "src": "/works/taeuber-cabeza-640.webp",
+        "width": 640,
+        "height": 503
+      },
+      {
+        "src": "/works/taeuber-cabeza-1280.webp",
+        "width": 1280,
+        "height": 1005
+      },
+      {
+        "src": "/works/taeuber-cabeza-2000.webp",
+        "width": 2000,
+        "height": 1571
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sophie_taeuber-arp,_composizione_dada_(tsta_con_piatto),_1920.JPG",
+      "license": "Dominio público",
+      "photographer": "Sailko",
+      "color": "#381828",
+      "ratio": 1.2731,
+      "sizes": [
+        {
+          "src": "/works/taeuber-cabeza-640.webp",
+          "width": 640,
+          "height": 503
+        },
+        {
+          "src": "/works/taeuber-cabeza-1280.webp",
+          "width": 1280,
+          "height": 1005
+        },
+        {
+          "src": "/works/taeuber-cabeza-2000.webp",
+          "width": 2000,
+          "height": 1571
+        }
+      ]
+    }
+  },
+  "picabia-udnie": {
+    "slug": "picabia-udnie",
+    "title": {
+      "es": "Vuelvo a ver en el recuerdo a mi querida Udnie",
+      "en": "I See Again in Memory My Dear Udnie"
+    },
+    "artist": {
+      "es": "Francis Picabia",
+      "en": "Francis Picabia"
+    },
+    "date": {
+      "es": "1914",
+      "en": "1914"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Francis Picabia",
+    "url": "https://commons.wikimedia.org/wiki/File:Francis_Picabia,_I_See_Again_in_Memory_My_Dear_Udnie_(50393141408).jpg",
+    "license": "Dominio público",
+    "color": "#281818",
+    "ratio": 1.5,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/picabia-udnie-640.webp",
+        "width": 640,
+        "height": 960
+      },
+      {
+        "src": "/works/picabia-udnie-1280.webp",
+        "width": 1280,
+        "height": 1920
+      },
+      {
+        "src": "/works/picabia-udnie-2000.webp",
+        "width": 2000,
+        "height": 3000
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Francis_Picabia,_I_See_Again_in_Memory_My_Dear_Udnie_(50393141408).jpg",
+      "license": "Dominio público",
+      "photographer": "Francis Picabia",
+      "color": "#281818",
+      "ratio": 1.5,
+      "sizes": [
+        {
+          "src": "/works/picabia-udnie-640.webp",
+          "width": 640,
+          "height": 960
+        },
+        {
+          "src": "/works/picabia-udnie-1280.webp",
+          "width": 1280,
+          "height": 1920
+        },
+        {
+          "src": "/works/picabia-udnie-2000.webp",
+          "width": 2000,
+          "height": 3000
+        }
+      ]
+    }
+  },
+  "taeuber-tapiz": {
+    "slug": "taeuber-tapiz",
+    "title": {
+      "es": "Tapiz dadá (Composición geométrica)",
+      "en": "Dada Tapestry (Geometric Composition)"
+    },
+    "artist": {
+      "es": "Sophie Taeuber-Arp",
+      "en": "Sophie Taeuber-Arp"
+    },
+    "date": {
+      "es": "1920",
+      "en": "1920"
+    },
+    "museum": "Wikimedia Commons",
+    "photographer": "Sophie Taeuber-Arp",
+    "url": "https://commons.wikimedia.org/wiki/File:Sophie_taeuber-arp,_tappezzeria_dada,_composizione_con_triangoli,_rettangoli_e_parti_di_anelli,_1920.JPG",
+    "license": "Dominio público",
+    "color": "#786838",
+    "ratio": 0.9982,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/taeuber-tapiz-640.webp",
+        "width": 640,
+        "height": 641
+      },
+      {
+        "src": "/works/taeuber-tapiz-1280.webp",
+        "width": 1280,
+        "height": 1282
+      },
+      {
+        "src": "/works/taeuber-tapiz-2000.webp",
+        "width": 2000,
+        "height": 2004
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": null,
+      "medium": null,
+      "museum": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Sophie_taeuber-arp,_tappezzeria_dada,_composizione_con_triangoli,_rettangoli_e_parti_di_anelli,_1920.JPG",
+      "license": "Dominio público",
+      "photographer": "Sophie Taeuber-Arp",
+      "color": "#786838",
+      "ratio": 0.9982,
+      "sizes": [
+        {
+          "src": "/works/taeuber-tapiz-640.webp",
+          "width": 640,
+          "height": 641
+        },
+        {
+          "src": "/works/taeuber-tapiz-1280.webp",
+          "width": 1280,
+          "height": 1282
+        },
+        {
+          "src": "/works/taeuber-tapiz-2000.webp",
+          "width": 2000,
+          "height": 2004
+        }
+      ]
+    }
   }
 }

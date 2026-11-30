@@ -344,6 +344,88 @@
   --scrim: #1a1733cc;
   --paper: #fffdf8;
 }
+[data-theme="expresionismo"] {
+  --bg: #12141a;
+  --surface: #1a1d26;
+  --surface-raised: #222633;
+  --ink: #f2ede0;
+  --ink-muted: #aba8b8;
+  --border: #333748;
+  --border-strong: #767b94;
+  --accent: #d63b2f;
+  --accent-edge: #e8b923;
+  --on-accent: #12141a;
+  --accent-ink: #f2c438;
+  --highlight: #e8b923;
+  --highlight-2: #2f9a8c;
+  --stone: #5e6275;
+  --media: #1b1e29;
+  --focus: #e8b923;
+  --scrim: #12141ad9;
+  --paper: #f2ede0;
+  --shadow-object: 0 2px 4px #00000080, 0 20px 44px -16px #000000cc;
+}
+[data-theme="cubismo"] {
+  --bg: #ece6d9;
+  --surface: #e0d7c4;
+  --surface-raised: #f5f1e7;
+  --ink: #1f1c18;
+  --ink-muted: #575046;
+  --border: #cbc0ab;
+  --border-strong: #6e6558;
+  --accent: #2f4b63;
+  --accent-edge: #2f4b63;
+  --on-accent: #f5f1e7;
+  --accent-ink: #243e54;
+  --highlight: #9a5b2c;
+  --highlight-2: #4f6356;
+  --stone: #8a8173;
+  --media: #d7cebc;
+  --focus: #243e54;
+  --scrim: #1f1c18cc;
+  --paper: #f5f1e7;
+}
+[data-theme="futurismo"] {
+  --bg: #15181e;
+  --surface: #1e232c;
+  --surface-raised: #262d38;
+  --ink: #f3efe6;
+  --ink-muted: #a8b0be;
+  --border: #343c4a;
+  --border-strong: #737f94;
+  --accent: #e84a1f;
+  --accent-edge: #f0b323;
+  --on-accent: #15181e;
+  --accent-ink: #ff7a4d;
+  --highlight: #f0b323;
+  --highlight-2: #42a5c5;
+  --stone: #5e6778;
+  --media: #1b2029;
+  --focus: #f0b323;
+  --scrim: #15181ed9;
+  --paper: #f3efe6;
+  --shadow-object: 0 2px 4px #00000080, 0 20px 44px -16px #000000cc;
+}
+[data-theme="dada"] {
+  --bg: #f2ecde;
+  --surface: #e6decb;
+  --surface-raised: #faf6eb;
+  --ink: #141311;
+  --ink-muted: #524d43;
+  --border: #ccc2ac;
+  --border-strong: #696254;
+  --accent: #c9221d;
+  --accent-edge: #c9221d;
+  --on-accent: #faf6eb;
+  --accent-ink: #b01b17;
+  --highlight: #1e4578;
+  --highlight-2: #b58b28;
+  --stone: #8a8272;
+  --media: #ded5c0;
+  --focus: #b01b17;
+  --scrim: #141311d4;
+  --paper: #faf6eb;
+}
 [data-theme="romanticismo"] {
   --bg: #111519;
   --surface: #181e24;

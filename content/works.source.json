@@ -2472,5 +2472,371 @@
       "en": "1906"
     },
     "focus": "50% 50%"
+  },
+  {
+    "slug": "munch-ventana",
+    "source": "aic",
+    "id": 154235,
+    "title": {
+      "es": "La muchacha junto a la ventana",
+      "en": "The Girl by the Window"
+    },
+    "artist": {
+      "es": "Edvard Munch",
+      "en": "Edvard Munch"
+    },
+    "date": {
+      "es": "1893",
+      "en": "1893"
+    },
+    "focus": "50% 42%"
+  },
+  {
+    "slug": "munch-grito",
+    "source": "aic",
+    "id": 17229,
+    "title": {
+      "es": "El grito (litografía)",
+      "en": "The Scream (lithograph)"
+    },
+    "artist": {
+      "es": "Edvard Munch",
+      "en": "Edvard Munch"
+    },
+    "date": {
+      "es": "1895",
+      "en": "1895"
+    },
+    "focus": "50% 48%"
+  },
+  {
+    "slug": "kirchner-brucke",
+    "source": "aic",
+    "id": 29979,
+    "title": {
+      "es": "Cartel para Die Brücke",
+      "en": "Poster for Die Brücke"
+    },
+    "artist": {
+      "es": "Ernst Ludwig Kirchner",
+      "en": "Ernst Ludwig Kirchner"
+    },
+    "date": {
+      "es": "1907",
+      "en": "1907"
+    },
+    "focus": "50% 44%"
+  },
+  {
+    "slug": "modersohn-florero",
+    "source": "aic",
+    "id": 14310,
+    "title": {
+      "es": "Naturaleza muerta con florero verde",
+      "en": "Still-Life with a Green Flower Vase"
+    },
+    "artist": {
+      "es": "Paula Modersohn-Becker",
+      "en": "Paula Modersohn-Becker"
+    },
+    "date": {
+      "es": "c. 1902",
+      "en": "c. 1902"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "munch-orilla",
+    "source": "aic",
+    "id": 17257,
+    "title": {
+      "es": "Dos mujeres en la orilla",
+      "en": "Two Women on the Shore"
+    },
+    "artist": {
+      "es": "Edvard Munch",
+      "en": "Edvard Munch"
+    },
+    "date": {
+      "es": "1898",
+      "en": "1898"
+    },
+    "focus": "50% 48%"
+  },
+  {
+    "slug": "gris-picasso",
+    "source": "commons",
+    "id": "Juan Gris - Portrait of Pablo Picasso - Google Art Project.jpg",
+    "title": {
+      "es": "Retrato de Pablo Picasso",
+      "en": "Portrait of Pablo Picasso"
+    },
+    "artist": {
+      "es": "Juan Gris",
+      "en": "Juan Gris"
+    },
+    "date": {
+      "es": "1912",
+      "en": "1912"
+    },
+    "focus": "50% 35%",
+    "large": true
+  },
+  {
+    "slug": "gris-cafe",
+    "source": "commons",
+    "id": "Juan Gris - Man in a Café.jpg",
+    "title": {
+      "es": "Hombre en un café",
+      "en": "Man in a Café"
+    },
+    "artist": {
+      "es": "Juan Gris",
+      "en": "Juan Gris"
+    },
+    "date": {
+      "es": "1912",
+      "en": "1912"
+    },
+    "focus": "50% 40%",
+    "large": true
+  },
+  {
+    "slug": "gris-violin",
+    "source": "commons",
+    "id": "Juan Gris - Komposition mit Violine.jpeg",
+    "title": {
+      "es": "Composición con violín",
+      "en": "Composition with Violin"
+    },
+    "artist": {
+      "es": "Juan Gris",
+      "en": "Juan Gris"
+    },
+    "date": {
+      "es": "1913",
+      "en": "1913"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "popova-filosofo",
+    "source": "commons",
+    "id": "Popova Philosopher.jpg",
+    "title": {
+      "es": "Retrato de un filósofo",
+      "en": "Portrait of a Philosopher"
+    },
+    "artist": {
+      "es": "Liubov Popova",
+      "en": "Lyubov Popova"
+    },
+    "date": {
+      "es": "1915",
+      "en": "1915"
+    },
+    "focus": "50% 40%"
+  },
+  {
+    "slug": "fresnaye-aire",
+    "source": "commons",
+    "id": "Fresnaye-la conquete de l air.png",
+    "title": {
+      "es": "La conquista del aire",
+      "en": "The Conquest of the Air"
+    },
+    "artist": {
+      "es": "Roger de La Fresnaye",
+      "en": "Roger de La Fresnaye"
+    },
+    "date": {
+      "es": "1913",
+      "en": "1913"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "boccioni-ciclista",
+    "source": "commons",
+    "id": "Umberto Boccioni, 1913, Dynamism of a Cyclist (Dinamismo di un ciclista), oil on canvas, 70 x 95 cm, Gianni Mattioli Collection, on long-term loan to the Peggy Guggenheim Collection, Venice.jpg",
+    "title": {
+      "es": "Dinamismo de un ciclista",
+      "en": "Dynamism of a Cyclist"
+    },
+    "artist": {
+      "es": "Umberto Boccioni",
+      "en": "Umberto Boccioni"
+    },
+    "date": {
+      "es": "1913",
+      "en": "1913"
+    },
+    "focus": "50% 50%",
+    "large": true
+  },
+  {
+    "slug": "boccioni-ciudad",
+    "source": "commons",
+    "id": "The City Rises by Umberto Boccioni 1910.jpg",
+    "title": {
+      "es": "La ciudad se levanta",
+      "en": "The City Rises"
+    },
+    "artist": {
+      "es": "Umberto Boccioni",
+      "en": "Umberto Boccioni"
+    },
+    "date": {
+      "es": "1910",
+      "en": "1910"
+    },
+    "focus": "52% 48%",
+    "large": true
+  },
+  {
+    "slug": "boccioni-calle",
+    "source": "commons",
+    "id": "Boccioni Noise.jpg",
+    "title": {
+      "es": "La calle entra en la casa",
+      "en": "The Street Enters the House"
+    },
+    "artist": {
+      "es": "Umberto Boccioni",
+      "en": "Umberto Boccioni"
+    },
+    "date": {
+      "es": "1911",
+      "en": "1911"
+    },
+    "focus": "50% 48%"
+  },
+  {
+    "slug": "santelia-estacion",
+    "source": "commons",
+    "id": "Stazione Sant'Elia.jpg",
+    "title": {
+      "es": "Estación de aviones y trenes (La Città Nuova)",
+      "en": "Station for Airplanes and Trains (La Città Nuova)"
+    },
+    "artist": {
+      "es": "Antonio Sant'Elia",
+      "en": "Antonio Sant'Elia"
+    },
+    "date": {
+      "es": "1914",
+      "en": "1914"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "stella-coney",
+    "source": "commons",
+    "id": "Joseph Stella - Battle of Lights, Coney Island, Mardi Gra - 1941.689 - Yale University Art Gallery.jpg",
+    "title": {
+      "es": "Batalla de luces, Coney Island",
+      "en": "Battle of Lights, Coney Island"
+    },
+    "artist": {
+      "es": "Joseph Stella",
+      "en": "Joseph Stella"
+    },
+    "date": {
+      "es": "1913–14",
+      "en": "1913–14"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "doesburg-dada",
+    "source": "commons",
+    "id": "Theo van Doesburg and Kurt Schwitters, Kleine Dada Soirée (Small Dada Evening), 1922, NGA 154076.jpg",
+    "title": {
+      "es": "Kleine Dada Soirée (Pequeña velada dadá)",
+      "en": "Kleine Dada Soirée (Small Dada Evening)"
+    },
+    "artist": {
+      "es": "Theo van Doesburg y Kurt Schwitters",
+      "en": "Theo van Doesburg & Kurt Schwitters"
+    },
+    "date": {
+      "es": "1922",
+      "en": "1922"
+    },
+    "focus": "50% 48%",
+    "large": true
+  },
+  {
+    "slug": "duchamp-fuente",
+    "source": "commons",
+    "id": "Duchamp Fountaine.jpg",
+    "title": {
+      "es": "Fuente (fotografía de Alfred Stieglitz)",
+      "en": "Fountain (photograph by Alfred Stieglitz)"
+    },
+    "artist": {
+      "es": "Marcel Duchamp",
+      "en": "Marcel Duchamp"
+    },
+    "date": {
+      "es": "1917",
+      "en": "1917"
+    },
+    "focus": "50% 50%",
+    "large": true
+  },
+  {
+    "slug": "taeuber-cabeza",
+    "source": "commons",
+    "id": "Sophie taeuber-arp, composizione dada (tsta con piatto), 1920.JPG",
+    "title": {
+      "es": "Composición dadá (Cabeza con plato)",
+      "en": "Dada Composition (Head with Plate)"
+    },
+    "artist": {
+      "es": "Sophie Taeuber-Arp",
+      "en": "Sophie Taeuber-Arp"
+    },
+    "date": {
+      "es": "1920",
+      "en": "1920"
+    },
+    "focus": "50% 48%"
+  },
+  {
+    "slug": "picabia-udnie",
+    "source": "commons",
+    "id": "Francis Picabia, I See Again in Memory My Dear Udnie (50393141408).jpg",
+    "title": {
+      "es": "Vuelvo a ver en el recuerdo a mi querida Udnie",
+      "en": "I See Again in Memory My Dear Udnie"
+    },
+    "artist": {
+      "es": "Francis Picabia",
+      "en": "Francis Picabia"
+    },
+    "date": {
+      "es": "1914",
+      "en": "1914"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "taeuber-tapiz",
+    "source": "commons",
+    "id": "Sophie taeuber-arp, tappezzeria dada, composizione con triangoli, rettangoli e parti di anelli, 1920.JPG",
+    "title": {
+      "es": "Tapiz dadá (Composición geométrica)",
+      "en": "Dada Tapestry (Geometric Composition)"
+    },
+    "artist": {
+      "es": "Sophie Taeuber-Arp",
+      "en": "Sophie Taeuber-Arp"
+    },
+    "date": {
+      "es": "1920",
+      "en": "1920"
+    },
+    "focus": "50% 50%"
   }
 ]
