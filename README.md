@@ -9,15 +9,20 @@ Museo Mundi is a museum you can walk through from your browser. Each art movemen
 
 There are no accounts, no ads and no paywall. Your visits are stamped on a museum ticket that stays in your own browser.
 
-The first route has five rooms open:
+Ten rooms are open, in two routes:
 
-| Room | Lab |
-| --- | --- |
-| Renaissance | **Vanishing lines** — build a room in one-point perspective |
-| Baroque | **The candle** — light a still life with a flame (WebGL2) |
-| Impressionism | **The magnifier** — see the loose brushstrokes in Monet’s *Water Lilies* |
-| Post-Impressionism | **The dots** — watch your eye mix Seurat’s colours |
-| Abstraction & Bauhaus | **The grid** — compose like Mondrian and find the balance |
+| Route | Room | Lab |
+| --- | --- | --- |
+| From the cave to the cathedral | Cave art | **The torch** — light the Altamira bison with a flame (WebGL2) |
+| | Ancient Egypt | **The canon** — the views and the 18-square grid of an Egyptian figure |
+| | Classical Greece | **Contrapposto** — shift the weight onto one leg |
+| | Ancient Rome | **The mosaic** — turn a Fayum portrait into tesserae |
+| | Gothic | **The stained glass** — move the sun and watch the coloured light on the floor |
+| Five centuries to learn how to look | Renaissance | **Vanishing lines** — build a room in one-point perspective |
+| | Baroque | **The candle** — light a still life with a flame (WebGL2) |
+| | Impressionism | **The magnifier** — see the loose brushstrokes in Monet’s *Water Lilies* |
+| | Post-Impressionism | **The dots** — watch your eye mix Seurat’s colours |
+| | Abstraction & Bauhaus | **The grid** — compose like Mondrian and find the balance |
 
 The movements index already covers the whole timeline, from cave painting to the twentieth century. The other movements are marked “coming soon” until their rooms are written.
 
@@ -60,6 +65,10 @@ Contributions of every size are welcome, and you don't need to be a developer.
 - **Accessible by default**: readable contrast, visible focus, keyboard support and real alt text.
 - **No tracking, no accounts, no third-party scripts.**
 
+## Documentation
+
+Everything a contributor (or an AI agent) needs is in [`docs/`](docs/README.md), in Spanish: architecture, how artworks are sourced, how to build a room step by step, the motion engine and labs, the design skills, the verification checklist and the roadmap.
+
 ## Run it locally
 
 Requirements: Node 20+ and [pnpm](https://pnpm.io).
@@ -80,6 +89,7 @@ Every work is listed in `content/works.source.json` with its source (`met`, `aic
 ```bash
 pnpm works            # downloads only what is missing
 pnpm works --force    # downloads everything again
+pnpm works:find met "Hokusai" --dept 6   # search public-domain candidates (met | aic | commons)
 ```
 
 The script checks the licence through each source's API (The Met, Art Institute of Chicago, Wikimedia Commons) and rejects anything that is not public domain or CC0. It writes optimised `webp` sizes to `public/works/` and the metadata to `src/content/works.json`.

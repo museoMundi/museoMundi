@@ -1,3 +1,19 @@
+# Museo Mundi · instrucciones para agentes
+
+Museo digital de historia del arte, gratuito y de código abierto, en español e inglés (Next.js 16, React 19, TypeScript, Tailwind 4, Lenis, WebGL2 propio, pnpm).
+
+**Antes de tocar nada, lee `docs/README.md`**: explica el proyecto, la arquitectura, de dónde salen las imágenes, cómo se crea una sala, cómo funcionan las animaciones y los laboratorios, las skills de diseño, cómo verificar y qué falta.
+
+Reglas que no se negocian:
+
+- Solo imágenes **reales de dominio público o CC0**, añadidas con `content/works.source.json` + `pnpm works` (ver `docs/03-obras-e-imagenes.md`). Nunca imágenes generadas.
+- Todo texto visible en **español e inglés**. Datos comprobados.
+- Respeta la identidad visual y evita el «aspecto IA» (lista en `docs/01-proyecto.md`).
+- Cada animación explica algo; todas respetan `prefers-reduced-motion` y tienen versión móvil.
+- Antes de entregar: `pnpm lint`, `pnpm build` y la lista de `docs/07-verificacion.md`.
+- Para una sala nueva, sigue `.claude/skills/nueva-sala/SKILL.md`.
+- Commit o push solo si la persona lo pide.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

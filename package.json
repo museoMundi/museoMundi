@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "works": "node scripts/fetch-works.mjs"
+    "works": "node scripts/fetch-works.mjs",
+    "works:find": "node scripts/find-works.mjs"
   },
   "dependencies": {
     "lenis": "^1.3.29",
