@@ -1,0 +1,107 @@
+/* Museo Mundi · recorrido (/recorrido): las rutas del museo y tu progreso. */
+
+.jr { padding-top: 72px; }
+
+/* Introducción + progreso */
+.jr-intro { padding-block: var(--space-9); display: grid; gap: var(--space-6) var(--grid-gutter); align-items: end; }
+.jr-intro__title { max-width: 10ch; }
+.jr-intro__side { display: grid; gap: var(--space-6); }
+.jr-intro__side .mm-lead { margin: 0; max-width: 46ch; }
+@container (min-width: 1024px) {
+  .jr-intro { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .jr-intro__title { grid-column: 1 / span 6; }
+  .jr-intro__side { grid-column: 8 / -1; }
+}
+.jr-progress { --page-ink: var(--ink); display: grid; gap: var(--space-3); }
+.jr-progress__marks { list-style: none; margin: 0; padding: 0; display: flex; gap: var(--space-2); }
+.jr-progress__marks li {
+  width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+  font: italic 400 16px/1 var(--font-display); color: var(--page-ink);
+  border: 1.5px dashed color-mix(in srgb, var(--page-ink) 40%, transparent);
+  transition: background-color var(--duration-slow) var(--ease-museum), color var(--duration-slow), border-color var(--duration-slow);
+}
+.jr-progress__marks li[data-visited] { background: var(--accent); border: 1.5px solid var(--accent); color: var(--on-accent); }
+.jr-progress__text { margin: 0; font: italic 400 20px/1.3 var(--font-display); color: var(--ink-muted); }
+
+/* Primera ruta */
+.jr-route { background: var(--surface); padding-block: var(--space-10); }
+.jr-route__head { display: grid; gap: var(--space-4) var(--grid-gutter); align-items: end; margin-bottom: var(--space-9); }
+.jr-route__head .mm-l { margin: 0; }
+.jr-route__head p { margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink-muted); max-width: 46ch; }
+@container (min-width: 1024px) {
+  .jr-route__head { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .jr-route__head > :first-child { grid-column: 1 / span 7; }
+  .jr-route__head > :last-child { grid-column: 9 / -1; }
+}
+.jr-stops-wrap { position: relative; }
+.jr-stops-wrap .lp-route { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; overflow: visible; pointer-events: none; }
+.jr-stops-wrap .lp-route__path { fill: none; stroke: var(--accent-ink); stroke-width: 1.5; stroke-dasharray: 1; stroke-dashoffset: calc(1 - clamp(0, (var(--p, 1) - 0.08) * 1.6, 1)); }
+.jr-stops { position: relative; z-index: 1; list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-10); }
+.jr-stop { --page-ink: var(--ink); position: relative; display: grid; gap: var(--space-6) var(--grid-gutter); align-items: center; }
+@container (min-width: 1024px) {
+  .jr-stop { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .jr-stop[data-side="l"] .jr-stop__art { grid-column: 1 / span 6; grid-row: 1; }
+  .jr-stop[data-side="l"] .jr-stop__text { grid-column: 8 / -1; grid-row: 1; }
+  .jr-stop[data-side="r"] .jr-stop__art { grid-column: 7 / -1; grid-row: 1; }
+  .jr-stop[data-side="r"] .jr-stop__text { grid-column: 1 / span 5; grid-row: 1; }
+}
+
+/* El clavo de cada parada: en la esquina interior de la obra, para que el hilo zigzaguee. */
+.jr-stop__pin {
+  position: absolute; z-index: 3; top: -22px; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center;
+  font: italic 400 17px/1 var(--font-display); background: var(--surface); color: var(--accent-ink);
+  border: 1.5px solid var(--accent-ink);
+  transition: background-color var(--duration-slow) var(--ease-museum), color var(--duration-slow);
+}
+.jr-stop[data-side="l"] .jr-stop__pin { left: calc(50% - var(--grid-gutter) / 2 - 22px); }
+.jr-stop[data-side="r"] .jr-stop__pin { left: calc(50% + var(--grid-gutter) / 2 - 22px); }
+.jr-stop[data-visited] .jr-stop__pin { background: var(--accent-ink); color: var(--surface); }
+
+.jr-stop__art { display: block; padding: var(--space-5); background: var(--bg); box-shadow: var(--shadow-object); text-decoration: none; }
+.jr-stop__art .mm-media > img { transition: scale 1400ms var(--ease-museum); }
+@media (hover: hover) and (pointer: fine) { .jr-stop__art:hover .mm-media > img { scale: 1.04; } }
+
+.jr-stop__text { display: grid; gap: var(--space-3); justify-items: start; }
+.jr-stop__meta { margin: 0; font: italic 400 19px/1.3 var(--font-display); color: var(--ink-muted); }
+.jr-stop__meta span { margin-inline: 0.4em; opacity: 0.6; }
+.jr-stop__name { margin: 0; color: var(--page-ink); }
+.jr-stop__name .mm-epoch-title { font-size: clamp(2.4rem, 1.4rem + 3cqi, 4.4rem); line-height: 0.98; color: var(--page-ink); }
+.jr-stop__line { margin: 0; font-size: 19px; line-height: 1.5; max-width: 32ch; text-wrap: pretty; }
+.jr-stop__facts { margin: 0; font: 500 15px/1.4 var(--font-sans); color: var(--ink-muted); }
+.jr-stop__facts span { margin-inline: 0.4em; opacity: 0.6; }
+.jr-stop__facts em { font-family: var(--font-display); font-size: 1.15em; color: var(--accent-ink); }
+.jr-stop__visited { display: none; margin: 0; font: italic 400 17px/1.3 var(--font-display); color: var(--accent-ink); }
+.jr-stop[data-visited] .jr-stop__visited { display: block; }
+.jr-stop__cta { margin-top: var(--space-3); }
+.jr-stop__again { display: none; }
+.jr-stop[data-visited] .jr-stop__enter { display: none; }
+.jr-stop[data-visited] .jr-stop__again { display: inline; }
+
+/* Segunda ruta, en preparación */
+.jr-next { padding-block: var(--space-10); }
+.jr-next__head { display: grid; gap: var(--space-3); max-width: 52ch; margin-bottom: var(--space-8); }
+.jr-next__head .mm-l { margin: 0; }
+.jr-next__head p { margin: 0; font-size: 18px; line-height: 1.6; color: var(--ink-muted); }
+.jr-next__kicker { font: italic 400 20px/1.2 var(--font-display); }
+.jr-next__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--grid-gutter); }
+.jr-next__list li { display: grid; gap: var(--space-2); }
+.jr-next__list .mm-media > img { filter: grayscale(0.85) contrast(0.9); opacity: 0.85; transition: filter 900ms var(--ease-museum), opacity 900ms; }
+@media (hover: hover) and (pointer: fine) { .jr-next__list li:hover .mm-media > img { filter: none; opacity: 1; } }
+.jr-next__name { margin: var(--space-2) 0 0; font: 400 clamp(1.2rem, 1rem + 0.6cqi, 1.6rem)/1.1 var(--font-display); }
+.jr-next__soon { margin: 0; font: 500 14px/1.3 var(--font-sans); color: var(--ink-muted); }
+@container (max-width: 767px) {
+  .jr-next__list { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 44%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: var(--space-3); }
+  .jr-next__list li { scroll-snap-align: start; }
+}
+
+.jr-close { padding-block: var(--space-9) var(--space-10); border-top: 1px solid var(--border); display: grid; gap: var(--space-4); justify-items: start; }
+.jr-close .mm-lead { margin: 0; max-width: 46ch; }
+
+/* Pantallas pequeñas: el clavo va sobre la obra, a la izquierda; sin hilo. */
+@container (max-width: 1023px) {
+  .jr-stops-wrap .lp-route { display: none; }
+  .jr-stop .jr-stop__pin, .jr-stop[data-side] .jr-stop__pin { left: var(--space-3); top: -22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .jr-stops-wrap .lp-route__path { stroke-dashoffset: 0; }
+}

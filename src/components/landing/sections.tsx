@@ -359,7 +359,7 @@ export function OpenSection({ lang }: P) {
             <a className="mm-btn mm-btn--secondary" href="#">
               {t.support}
             </a>
-            <a className="mm-btn mm-btn--text" href="https://github.com/">
+            <a className="mm-btn mm-btn--text" href="https://github.com/museoMundi/museoMundi">
               {t.github} <Arrow />
             </a>
           </div>

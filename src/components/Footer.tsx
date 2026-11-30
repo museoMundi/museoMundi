@@ -4,7 +4,7 @@ import { getDictionary } from "@/i18n/get-dictionary";
 import { getWork } from "@/lib/works";
 import { Artwork } from "@/components/Artwork";
 
-const GITHUB_URL = "https://github.com/";
+const GITHUB_URL = "https://github.com/museoMundi/museoMundi";
 
 /** Pintura que rellena el nombre gigante del pie: una distinta en cada página. */
 export type FooterMark = { work: string; focus?: string };

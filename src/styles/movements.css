@@ -1,6 +1,6 @@
 /* Museo Mundi · índice de movimientos (/movimientos).
    El índice se recorre como un museo: cada época abre con un umbral (una obra suya a lo ancho),
-   las salas en preparación cuelgan a un lado y otro del pasillo, y las cinco salas abiertas
+   las salas en preparación cuelgan a un lado y otro del pasillo, y las salas abiertas
    son bandas iluminadas con la piel de su época. */
 
 .mv { padding-top: 72px; }
@@ -9,25 +9,24 @@
 .mv-intro { padding-block: var(--space-9) var(--space-9); display: grid; gap: var(--space-6) var(--grid-gutter); }
 .mv-intro__title { max-width: 13ch; }
 .mv-intro__lead { max-width: 46ch; }
-.mv-plan { display: grid; gap: var(--space-4); margin-top: var(--space-6); }
-.mv-plan__title { margin: 0; font: italic 400 22px/1.2 var(--font-display); color: var(--ink-muted); }
-.mv-plan ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--grid-gutter); }
-.mv-plan li { background: var(--bg); color: var(--ink); }
-.mv-plan a { display: grid; gap: var(--space-4); padding: var(--space-4) var(--space-4) var(--space-5); color: inherit; text-decoration: none; height: 100%; }
-.mv-plan__art .mm-media { box-shadow: var(--shadow-object); }
-.mv-plan__art .mm-media > img { transition: scale var(--duration-slow) var(--ease-museum); }
-.mv-plan a:hover .mv-plan__art .mm-media > img { scale: 1.04; }
-.mv-plan__name { font-size: clamp(1.25rem, 0.9rem + 0.9cqi, 1.8rem); line-height: 1.05; }
-.mv-plan a:focus-visible { outline: 2px solid var(--focus); outline-offset: -4px; }
+/* La regla de salas: una marca por movimiento, en orden. Las abiertas se encienden con el color de su época y llevan su nombre. */
+.mv-ruler { --page-ink: var(--ink); --page-muted: var(--ink-muted); display: grid; gap: var(--space-4); margin-top: var(--space-5); }
+.mv-ruler__count { margin: 0; font: italic 400 22px/1.2 var(--font-display); color: var(--page-muted); }
+.mv-ruler ol { list-style: none; margin: 0; padding: 0; display: flex; align-items: flex-end; gap: 3px; min-height: 13.5rem; border-bottom: 1px solid var(--border-strong); }
+.mv-ruler li { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+.mv-ruler li::after { content: ""; display: block; width: 100%; height: 14px; background: var(--page-muted); opacity: 0.28; transition: height var(--duration-slow) var(--ease-museum); }
+.mv-ruler li.is-open::after { height: 40px; background: var(--accent); opacity: 1; }
+.mv-ruler li:not(.is-open) .mv-ruler__name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.mv-ruler a { display: flex; flex-direction: column; align-items: center; color: var(--page-ink); text-decoration: none; }
+.mv-ruler .is-open .mv-ruler__name { writing-mode: vertical-rl; rotate: 180deg; margin-bottom: var(--space-3); font: italic 400 clamp(15px, 0.8rem + 0.35cqi, 19px)/1 var(--font-display); white-space: nowrap; color: var(--page-ink); }
+.mv-ruler a:hover .mv-ruler__name { color: var(--accent-ink); }
+@media (hover: hover) and (pointer: fine) { .mv-ruler li.is-open:hover::after { height: 56px; } }
+.mv-ruler a:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
 @container (min-width: 1024px) {
   .mv-intro { grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: end; }
   .mv-intro__title { grid-column: 1 / span 8; }
   .mv-intro__lead { grid-column: 9 / -1; }
-  .mv-plan { grid-column: 1 / -1; }
-}
-@container (max-width: 767px) {
-  .mv-plan ol { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 42%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: var(--space-3); }
-  .mv-plan li { scroll-snap-align: start; }
+  .mv-ruler { grid-column: 1 / -1; }
 }
 
 /* ───────── Barra de épocas: marca dónde estás ───────── */
@@ -130,6 +129,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .mv-door__img .mm-media > img, .mv-room__art { translate: none; }
-  .mv-plan__art .mm-media > img, .mv-room__art .mm-media > img { transition: none; }
+  .mv-room__art .mm-media > img { transition: none; }
 }
 .mv-door__lean { transform-origin: 0 100%; will-change: transform; }

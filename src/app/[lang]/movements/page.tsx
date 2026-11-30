@@ -14,7 +14,7 @@ import { ScrollFX } from "@/components/client/ScrollFX";
 import { EraNav } from "@/components/client/EraNav";
 import "@/styles/movements.css";
 
-const GITHUB_URL = "https://github.com/";
+const GITHUB_URL = "https://github.com/museoMundi/museoMundi";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/movements">): Promise<Metadata> {
   const { lang } = await params;
@@ -92,15 +92,19 @@ export default async function MovementsPage({ params }: PageProps<"/[lang]/movem
         <header className="mm-wrap mv-intro">
           <Split as="h1" html={t.heading} className="mm-epoch-title mm-xl mv-intro__title" />
           <p className="mm-lead mv-intro__lead mm-reveal">{t.lead}</p>
-          <nav className="mv-plan" aria-label={t.openRooms}>
-            <p className="mv-plan__title mm-reveal">{t.openRooms}</p>
+          {/* Todas las salas en orden: las abiertas se encienden y llevan a su sala. Crece sola a medida que se abren. */}
+          <nav className="mv-ruler mm-reveal" aria-label={t.openRooms}>
+            <p className="mv-ruler__count">{t.progress(open.length, movements.length)}</p>
             <ol>
-              {open.map((m, i) => (
-                <li key={m.id} className="mm-reveal" data-theme={m.theme} style={{ "--i": i } as CSSProperties}>
-                  <Link href={roomHref(lang, m)}>
-                    <Artwork slug={m.work!} lang={lang} sizes="160px" ratio="4 / 5" caption="none" className="mv-plan__art" />
-                    <span className="mm-epoch-title mv-plan__name">{m.name[lang]}</span>
-                  </Link>
+              {movements.map((m) => (
+                <li key={m.id} className={m.status === "open" ? "is-open" : undefined} data-theme={m.theme}>
+                  {m.status === "open" ? (
+                    <Link href={roomHref(lang, m)}>
+                      <span className="mv-ruler__name">{m.name[lang]}</span>
+                    </Link>
+                  ) : (
+                    <span className="mv-ruler__name">{m.name[lang]}</span>
+                  )}
                 </li>
               ))}
             </ol>
