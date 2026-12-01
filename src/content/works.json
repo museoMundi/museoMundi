@@ -10787,5 +10787,1785 @@
         }
       ]
     }
+  },
+  "meso-lamassu": {
+    "slug": "meso-lamassu",
+    "title": {
+      "es": "Lamassu: león alado con cabeza humana",
+      "en": "Human-headed winged lion (lamassu)"
+    },
+    "artist": {
+      "es": "Asiria, imperio neoasirio",
+      "en": "Assyria, Neo-Assyrian Empire"
+    },
+    "date": {
+      "es": "c. 883–859 a. C.",
+      "en": "c. 883–859 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/322609",
+    "license": "CC0",
+    "color": "#685838",
+    "ratio": 0.5814,
+    "focus": "40% 30%",
+    "sizes": [
+      {
+        "src": "/works/meso-lamassu-640.webp",
+        "width": 640,
+        "height": 1101
+      },
+      {
+        "src": "/works/meso-lamassu-1082.webp",
+        "width": 1082,
+        "height": 1861
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 883–859 BCE",
+      "medium": "Gypsum alabaster",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/322609",
+      "license": "CC0",
+      "color": "#685838",
+      "ratio": 0.5814,
+      "sizes": [
+        {
+          "src": "/works/meso-lamassu-640.webp",
+          "width": 640,
+          "height": 1101
+        },
+        {
+          "src": "/works/meso-lamassu-1082.webp",
+          "width": 1082,
+          "height": 1861
+        }
+      ]
+    }
+  },
+  "meso-relieve": {
+    "slug": "meso-relieve",
+    "title": {
+      "es": "Relieve del palacio de Asurnasirpal II en Nimrud",
+      "en": "Relief from the palace of Ashurnasirpal II at Nimrud"
+    },
+    "artist": {
+      "es": "Asiria, imperio neoasirio",
+      "en": "Assyria, Neo-Assyrian Empire"
+    },
+    "date": {
+      "es": "c. 883–859 a. C.",
+      "en": "c. 883–859 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/322611",
+    "license": "CC0",
+    "color": "#a89888",
+    "ratio": 0.9847,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/meso-relieve-640.webp",
+        "width": 640,
+        "height": 649
+      },
+      {
+        "src": "/works/meso-relieve-1280.webp",
+        "width": 1280,
+        "height": 1300
+      },
+      {
+        "src": "/works/meso-relieve-2000.webp",
+        "width": 2000,
+        "height": 2031
+      },
+      {
+        "src": "/works/meso-relieve-2800.webp",
+        "width": 2800,
+        "height": 2844
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 883–859 BCE",
+      "medium": "Gypsum alabaster",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/322611",
+      "license": "CC0",
+      "color": "#a89888",
+      "ratio": 0.9847,
+      "sizes": [
+        {
+          "src": "/works/meso-relieve-640.webp",
+          "width": 640,
+          "height": 649
+        },
+        {
+          "src": "/works/meso-relieve-1280.webp",
+          "width": 1280,
+          "height": 1300
+        },
+        {
+          "src": "/works/meso-relieve-2000.webp",
+          "width": 2000,
+          "height": 2031
+        },
+        {
+          "src": "/works/meso-relieve-2800.webp",
+          "width": 2800,
+          "height": 2844
+        }
+      ]
+    }
+  },
+  "meso-genio": {
+    "slug": "meso-genio",
+    "title": {
+      "es": "Relieve con un genio alado",
+      "en": "Relief panel with a winged genie"
+    },
+    "artist": {
+      "es": "Asiria, imperio neoasirio",
+      "en": "Assyria, Neo-Assyrian Empire"
+    },
+    "date": {
+      "es": "c. 883–859 a. C.",
+      "en": "c. 883–859 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/322621",
+    "license": "CC0",
+    "color": "#888888",
+    "ratio": 0.9124,
+    "focus": "50% 40%",
+    "sizes": [
+      {
+        "src": "/works/meso-genio-640.webp",
+        "width": 640,
+        "height": 702
+      },
+      {
+        "src": "/works/meso-genio-1280.webp",
+        "width": 1280,
+        "height": 1403
+      },
+      {
+        "src": "/works/meso-genio-2000.webp",
+        "width": 2000,
+        "height": 2192
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 883–859 BCE",
+      "medium": "Gypsum alabaster",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/322621",
+      "license": "CC0",
+      "color": "#888888",
+      "ratio": 0.9124,
+      "sizes": [
+        {
+          "src": "/works/meso-genio-640.webp",
+          "width": 640,
+          "height": 702
+        },
+        {
+          "src": "/works/meso-genio-1280.webp",
+          "width": 1280,
+          "height": 1403
+        },
+        {
+          "src": "/works/meso-genio-2000.webp",
+          "width": 2000,
+          "height": 2192
+        }
+      ]
+    }
+  },
+  "meso-orante": {
+    "slug": "meso-orante",
+    "title": {
+      "es": "Orante de pie",
+      "en": "Standing male worshiper"
+    },
+    "artist": {
+      "es": "Sumer, período Dinástico Arcaico",
+      "en": "Sumer, Early Dynastic period"
+    },
+    "date": {
+      "es": "c. 2900–2600 a. C.",
+      "en": "c. 2900–2600 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/323735",
+    "license": "CC0",
+    "color": "#686868",
+    "ratio": 0.75,
+    "focus": "50% 25%",
+    "sizes": [
+      {
+        "src": "/works/meso-orante-640.webp",
+        "width": 640,
+        "height": 853
+      },
+      {
+        "src": "/works/meso-orante-1280.webp",
+        "width": 1280,
+        "height": 1707
+      },
+      {
+        "src": "/works/meso-orante-2000.webp",
+        "width": 2000,
+        "height": 2667
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 2900–2600 BCE",
+      "medium": "Gypsum alabaster, shell, black limestone, bitumen",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/323735",
+      "license": "CC0",
+      "color": "#686868",
+      "ratio": 0.75,
+      "sizes": [
+        {
+          "src": "/works/meso-orante-640.webp",
+          "width": 640,
+          "height": 853
+        },
+        {
+          "src": "/works/meso-orante-1280.webp",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "src": "/works/meso-orante-2000.webp",
+          "width": 2000,
+          "height": 2667
+        }
+      ]
+    }
+  },
+  "meso-gudea": {
+    "slug": "meso-gudea",
+    "title": {
+      "es": "Estatua de Gudea",
+      "en": "Statue of Gudea"
+    },
+    "artist": {
+      "es": "Sumer, período neosumerio",
+      "en": "Sumer, Neo-Sumerian period"
+    },
+    "date": {
+      "es": "c. 2090 a. C.",
+      "en": "c. 2090 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/329072",
+    "license": "CC0",
+    "color": "#989898",
+    "ratio": 0.782,
+    "focus": "50% 30%",
+    "sizes": [
+      {
+        "src": "/works/meso-gudea-640.webp",
+        "width": 640,
+        "height": 818
+      },
+      {
+        "src": "/works/meso-gudea-1280.webp",
+        "width": 1280,
+        "height": 1637
+      },
+      {
+        "src": "/works/meso-gudea-2000.webp",
+        "width": 2000,
+        "height": 2558
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 2090 BCE",
+      "medium": "Diorite",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/329072",
+      "license": "CC0",
+      "color": "#989898",
+      "ratio": 0.782,
+      "sizes": [
+        {
+          "src": "/works/meso-gudea-640.webp",
+          "width": 640,
+          "height": 818
+        },
+        {
+          "src": "/works/meso-gudea-1280.webp",
+          "width": 1280,
+          "height": 1637
+        },
+        {
+          "src": "/works/meso-gudea-2000.webp",
+          "width": 2000,
+          "height": 2558
+        }
+      ]
+    }
+  },
+  "meso-cabeza": {
+    "slug": "meso-cabeza",
+    "title": {
+      "es": "Cabeza de un gobernante",
+      "en": "Head of a ruler"
+    },
+    "artist": {
+      "es": "Edad del Bronce antiguo",
+      "en": "Early Bronze Age"
+    },
+    "date": {
+      "es": "c. 2300–2000 a. C.",
+      "en": "c. 2300–2000 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/329077",
+    "license": "CC0",
+    "color": "#888888",
+    "ratio": 0.8337,
+    "focus": "50% 40%",
+    "sizes": [
+      {
+        "src": "/works/meso-cabeza-640.webp",
+        "width": 640,
+        "height": 768
+      },
+      {
+        "src": "/works/meso-cabeza-1280.webp",
+        "width": 1280,
+        "height": 1535
+      },
+      {
+        "src": "/works/meso-cabeza-2000.webp",
+        "width": 2000,
+        "height": 2399
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 2300–2000 BCE",
+      "medium": "Copper alloy",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/329077",
+      "license": "CC0",
+      "color": "#888888",
+      "ratio": 0.8337,
+      "sizes": [
+        {
+          "src": "/works/meso-cabeza-640.webp",
+          "width": 640,
+          "height": 768
+        },
+        {
+          "src": "/works/meso-cabeza-1280.webp",
+          "width": 1280,
+          "height": 1535
+        },
+        {
+          "src": "/works/meso-cabeza-2000.webp",
+          "width": 2000,
+          "height": 2399
+        }
+      ]
+    }
+  },
+  "meso-tablilla": {
+    "slug": "meso-tablilla",
+    "title": {
+      "es": "Tablilla protocuneiforme: reparto de cebada, con la impresión de un sello",
+      "en": "Proto-cuneiform tablet: barley distribution, with a seal impression"
+    },
+    "artist": {
+      "es": "Sumer, período de Jemdet Nasr",
+      "en": "Sumer, Jemdet Nasr period"
+    },
+    "date": {
+      "es": "c. 3100–2900 a. C.",
+      "en": "c. 3100–2900 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/329081",
+    "license": "CC0",
+    "color": "#d8e8e8",
+    "ratio": 0.75,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/meso-tablilla-640.webp",
+        "width": 640,
+        "height": 853
+      },
+      {
+        "src": "/works/meso-tablilla-1280.webp",
+        "width": 1280,
+        "height": 1707
+      },
+      {
+        "src": "/works/meso-tablilla-2000.webp",
+        "width": 2000,
+        "height": 2667
+      },
+      {
+        "src": "/works/meso-tablilla-2800.webp",
+        "width": 2800,
+        "height": 3733
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 3100–2900 BCE",
+      "medium": "Clay",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/329081",
+      "license": "CC0",
+      "color": "#d8e8e8",
+      "ratio": 0.75,
+      "sizes": [
+        {
+          "src": "/works/meso-tablilla-640.webp",
+          "width": 640,
+          "height": 853
+        },
+        {
+          "src": "/works/meso-tablilla-1280.webp",
+          "width": 1280,
+          "height": 1707
+        },
+        {
+          "src": "/works/meso-tablilla-2000.webp",
+          "width": 2000,
+          "height": 2667
+        },
+        {
+          "src": "/works/meso-tablilla-2800.webp",
+          "width": 2800,
+          "height": 3733
+        }
+      ]
+    }
+  },
+  "meso-sello-lapis": {
+    "slug": "meso-sello-lapis",
+    "title": {
+      "es": "Sello cilíndrico de lapislázuli y su impresión moderna",
+      "en": "Lapis lazuli cylinder seal and modern impression"
+    },
+    "artist": {
+      "es": "Sumer, período Dinástico Arcaico",
+      "en": "Sumer, Early Dynastic period"
+    },
+    "date": {
+      "es": "c. 2600–2500 a. C.",
+      "en": "c. 2600–2500 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/326968",
+    "license": "CC0",
+    "color": "#e8e8e8",
+    "ratio": 1.4001,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/meso-sello-lapis-640.webp",
+        "width": 640,
+        "height": 457
+      },
+      {
+        "src": "/works/meso-sello-lapis-1280.webp",
+        "width": 1280,
+        "height": 914
+      },
+      {
+        "src": "/works/meso-sello-lapis-2000.webp",
+        "width": 2000,
+        "height": 1429
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 2600–2500 BCE",
+      "medium": "Lapis lazuli",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/326968",
+      "license": "CC0",
+      "color": "#e8e8e8",
+      "ratio": 1.4001,
+      "sizes": [
+        {
+          "src": "/works/meso-sello-lapis-640.webp",
+          "width": 640,
+          "height": 457
+        },
+        {
+          "src": "/works/meso-sello-lapis-1280.webp",
+          "width": 1280,
+          "height": 914
+        },
+        {
+          "src": "/works/meso-sello-lapis-2000.webp",
+          "width": 2000,
+          "height": 1429
+        }
+      ]
+    }
+  },
+  "meso-leon": {
+    "slug": "meso-leon",
+    "title": {
+      "es": "León de la Vía Procesional de Babilonia",
+      "en": "Lion from the Processional Way of Babylon"
+    },
+    "artist": {
+      "es": "Babilonia, imperio neobabilónico",
+      "en": "Babylon, Neo-Babylonian Empire"
+    },
+    "date": {
+      "es": "c. 604–562 a. C.",
+      "en": "c. 604–562 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/322585",
+    "license": "CC0",
+    "color": "#085858",
+    "ratio": 2.3069,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/meso-leon-640.webp",
+        "width": 640,
+        "height": 278
+      },
+      {
+        "src": "/works/meso-leon-1280.webp",
+        "width": 1280,
+        "height": 555
+      },
+      {
+        "src": "/works/meso-leon-2000.webp",
+        "width": 2000,
+        "height": 867
+      },
+      {
+        "src": "/works/meso-leon-2800.webp",
+        "width": 2800,
+        "height": 1214
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 604–562 BCE",
+      "medium": "Ceramic, glaze",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/322585",
+      "license": "CC0",
+      "color": "#085858",
+      "ratio": 2.3069,
+      "sizes": [
+        {
+          "src": "/works/meso-leon-640.webp",
+          "width": 640,
+          "height": 278
+        },
+        {
+          "src": "/works/meso-leon-1280.webp",
+          "width": 1280,
+          "height": 555
+        },
+        {
+          "src": "/works/meso-leon-2000.webp",
+          "width": 2000,
+          "height": 867
+        },
+        {
+          "src": "/works/meso-leon-2800.webp",
+          "width": 2800,
+          "height": 1214
+        }
+      ]
+    }
+  },
+  "olmeca-rostro": {
+    "slug": "olmeca-rostro",
+    "title": {
+      "es": "Rostro de jadeíta",
+      "en": "Jadeite Face"
+    },
+    "artist": {
+      "es": "Cultura olmeca, México",
+      "en": "Olmec culture, Mexico"
+    },
+    "date": {
+      "es": "c. 900–400 a. C.",
+      "en": "c. 900–400 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/310279",
+    "license": "CC0",
+    "color": "#787878",
+    "ratio": 0.9758,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/olmeca-rostro-640.webp",
+        "width": 640,
+        "height": 656
+      },
+      {
+        "src": "/works/olmeca-rostro-1280.webp",
+        "width": 1280,
+        "height": 1312
+      },
+      {
+        "src": "/works/olmeca-rostro-2000.webp",
+        "width": 2000,
+        "height": 2050
+      },
+      {
+        "src": "/works/olmeca-rostro-2800.webp",
+        "width": 2800,
+        "height": 2870
+      }
+    ],
+    "raw": {
+      "artist": "Olmec artist(s)",
+      "date": "900–400 BCE",
+      "medium": "Jadeite",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/310279",
+      "license": "CC0",
+      "color": "#787878",
+      "ratio": 0.9758,
+      "sizes": [
+        {
+          "src": "/works/olmeca-rostro-640.webp",
+          "width": 640,
+          "height": 656
+        },
+        {
+          "src": "/works/olmeca-rostro-1280.webp",
+          "width": 1280,
+          "height": 1312
+        },
+        {
+          "src": "/works/olmeca-rostro-2000.webp",
+          "width": 2000,
+          "height": 2050
+        },
+        {
+          "src": "/works/olmeca-rostro-2800.webp",
+          "width": 2800,
+          "height": 2870
+        }
+      ]
+    }
+  },
+  "olmeca-sentado": {
+    "slug": "olmeca-sentado",
+    "title": {
+      "es": "Figura sentada en un banco",
+      "en": "Figure Seated on a Bench"
+    },
+    "artist": {
+      "es": "Cultura olmeca, México",
+      "en": "Olmec culture, Mexico"
+    },
+    "date": {
+      "es": "c. 1000–400 a. C.",
+      "en": "c. 1000–400 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/313138",
+    "license": "CC0",
+    "color": "#a8a8a8",
+    "ratio": 0.7996,
+    "focus": "50% 35%",
+    "sizes": [
+      {
+        "src": "/works/olmeca-sentado-640.webp",
+        "width": 640,
+        "height": 800
+      },
+      {
+        "src": "/works/olmeca-sentado-1280.webp",
+        "width": 1280,
+        "height": 1601
+      },
+      {
+        "src": "/works/olmeca-sentado-1488.webp",
+        "width": 1488,
+        "height": 1861
+      }
+    ],
+    "raw": {
+      "artist": "Olmec artist(s)",
+      "date": "1000–400 BCE",
+      "medium": "Serpentine",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/313138",
+      "license": "CC0",
+      "color": "#a8a8a8",
+      "ratio": 0.7996,
+      "sizes": [
+        {
+          "src": "/works/olmeca-sentado-640.webp",
+          "width": 640,
+          "height": 800
+        },
+        {
+          "src": "/works/olmeca-sentado-1280.webp",
+          "width": 1280,
+          "height": 1601
+        },
+        {
+          "src": "/works/olmeca-sentado-1488.webp",
+          "width": 1488,
+          "height": 1861
+        }
+      ]
+    }
+  },
+  "olmeca-mascara": {
+    "slug": "olmeca-mascara",
+    "title": {
+      "es": "Máscara",
+      "en": "Mask"
+    },
+    "artist": {
+      "es": "Cultura olmeca, México",
+      "en": "Olmec culture, Mexico"
+    },
+    "date": {
+      "es": "c. 1000–400 a. C.",
+      "en": "c. 1000–400 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/310486",
+    "license": "CC0",
+    "color": "#c8c8b8",
+    "ratio": 1.1194,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/olmeca-mascara-640.webp",
+        "width": 640,
+        "height": 571
+      },
+      {
+        "src": "/works/olmeca-mascara-1280.webp",
+        "width": 1280,
+        "height": 1144
+      },
+      {
+        "src": "/works/olmeca-mascara-2000.webp",
+        "width": 2000,
+        "height": 1787
+      }
+    ],
+    "raw": {
+      "artist": "Olmec artist(s)",
+      "date": "1000–400 BCE",
+      "medium": "Serpentinite, albitite",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/310486",
+      "license": "CC0",
+      "color": "#c8c8b8",
+      "ratio": 1.1194,
+      "sizes": [
+        {
+          "src": "/works/olmeca-mascara-640.webp",
+          "width": 640,
+          "height": 571
+        },
+        {
+          "src": "/works/olmeca-mascara-1280.webp",
+          "width": 1280,
+          "height": 1144
+        },
+        {
+          "src": "/works/olmeca-mascara-2000.webp",
+          "width": 2000,
+          "height": 1787
+        }
+      ]
+    }
+  },
+  "olmeca-aguila": {
+    "slug": "olmeca-aguila",
+    "title": {
+      "es": "Figura en transformación de águila",
+      "en": "Eagle Transformation Figure"
+    },
+    "artist": {
+      "es": "Cultura olmeca, México",
+      "en": "Olmec culture, Mexico"
+    },
+    "date": {
+      "es": "c. 1000–400 a. C.",
+      "en": "c. 1000–400 BC"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/317697",
+    "license": "CC0",
+    "color": "#585858",
+    "ratio": 0.584,
+    "focus": "50% 40%",
+    "sizes": [
+      {
+        "src": "/works/olmeca-aguila-640.webp",
+        "width": 640,
+        "height": 1096
+      },
+      {
+        "src": "/works/olmeca-aguila-1280.webp",
+        "width": 1280,
+        "height": 2192
+      },
+      {
+        "src": "/works/olmeca-aguila-2000.webp",
+        "width": 2000,
+        "height": 3425
+      }
+    ],
+    "raw": {
+      "artist": "Olmec artist(s)",
+      "date": "1000–400 BCE",
+      "medium": "Albitite",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/317697",
+      "license": "CC0",
+      "color": "#585858",
+      "ratio": 0.584,
+      "sizes": [
+        {
+          "src": "/works/olmeca-aguila-640.webp",
+          "width": 640,
+          "height": 1096
+        },
+        {
+          "src": "/works/olmeca-aguila-1280.webp",
+          "width": 1280,
+          "height": 2192
+        },
+        {
+          "src": "/works/olmeca-aguila-2000.webp",
+          "width": 2000,
+          "height": 3425
+        }
+      ]
+    }
+  },
+  "maya-relieve-chakalte": {
+    "slug": "maya-relieve-chakalte",
+    "title": {
+      "es": "Relieve con gobernante entronizado",
+      "en": "Relief with Enthroned Ruler"
+    },
+    "artist": {
+      "es": "Chakalte’ (escultor maya, Guatemala)",
+      "en": "Chakalte’ (Maya sculptor, Guatemala)"
+    },
+    "date": {
+      "es": "770",
+      "en": "770"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/313240",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 0.9898,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/maya-relieve-chakalte-640.webp",
+        "width": 640,
+        "height": 646
+      },
+      {
+        "src": "/works/maya-relieve-chakalte-1280.webp",
+        "width": 1280,
+        "height": 1293
+      },
+      {
+        "src": "/works/maya-relieve-chakalte-2000.webp",
+        "width": 2000,
+        "height": 2021
+      },
+      {
+        "src": "/works/maya-relieve-chakalte-2800.webp",
+        "width": 2800,
+        "height": 2829
+      }
+    ],
+    "raw": {
+      "artist": "Chakalte'",
+      "date": "770 CE",
+      "medium": "Limestone, paint",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/313240",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 0.9898,
+      "sizes": [
+        {
+          "src": "/works/maya-relieve-chakalte-640.webp",
+          "width": 640,
+          "height": 646
+        },
+        {
+          "src": "/works/maya-relieve-chakalte-1280.webp",
+          "width": 1280,
+          "height": 1293
+        },
+        {
+          "src": "/works/maya-relieve-chakalte-2000.webp",
+          "width": 2000,
+          "height": 2021
+        },
+        {
+          "src": "/works/maya-relieve-chakalte-2800.webp",
+          "width": 2800,
+          "height": 2829
+        }
+      ]
+    }
+  },
+  "maya-espejo": {
+    "slug": "maya-espejo",
+    "title": {
+      "es": "Portador de espejo",
+      "en": "Mirror-Bearer"
+    },
+    "artist": {
+      "es": "Escultor maya (madera de bocote)",
+      "en": "Maya sculptor (cordia wood)"
+    },
+    "date": {
+      "es": "410–650",
+      "en": "410–650"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/313256",
+    "license": "CC0",
+    "color": "#585858",
+    "ratio": 0.7275,
+    "focus": "50% 35%",
+    "sizes": [
+      {
+        "src": "/works/maya-espejo-640.webp",
+        "width": 640,
+        "height": 880
+      },
+      {
+        "src": "/works/maya-espejo-1280.webp",
+        "width": 1280,
+        "height": 1759
+      },
+      {
+        "src": "/works/maya-espejo-2000.webp",
+        "width": 2000,
+        "height": 2749
+      }
+    ],
+    "raw": {
+      "artist": "Maya artist",
+      "date": "410–650 CE",
+      "medium": "Cordia wood (bocote), red hematite",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/313256",
+      "license": "CC0",
+      "color": "#585858",
+      "ratio": 0.7275,
+      "sizes": [
+        {
+          "src": "/works/maya-espejo-640.webp",
+          "width": 640,
+          "height": 880
+        },
+        {
+          "src": "/works/maya-espejo-1280.webp",
+          "width": 1280,
+          "height": 1759
+        },
+        {
+          "src": "/works/maya-espejo-2000.webp",
+          "width": 2000,
+          "height": 2749
+        }
+      ]
+    }
+  },
+  "maya-vaso-kawiil": {
+    "slug": "maya-vaso-kawiil",
+    "title": {
+      "es": "Vaso con K’awiil e Itzamna intercambiando ofrendas",
+      "en": "Vessel Depicting K’awiil and Itzamna Exchanging Gifts"
+    },
+    "artist": {
+      "es": "Ceramista maya, Guatemala",
+      "en": "Maya ceramist, Guatemala"
+    },
+    "date": {
+      "es": "700–800",
+      "en": "700–800"
+    },
+    "museum": "Art Institute of Chicago",
+    "url": "https://www.artic.edu/artworks/25312",
+    "license": "CC0",
+    "color": "#181818",
+    "ratio": 0.8537,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/maya-vaso-kawiil-640.webp",
+        "width": 640,
+        "height": 750
+      },
+      {
+        "src": "/works/maya-vaso-kawiil-1280.webp",
+        "width": 1280,
+        "height": 1499
+      },
+      {
+        "src": "/works/maya-vaso-kawiil-1686.webp",
+        "width": 1686,
+        "height": 1975
+      }
+    ],
+    "raw": {
+      "artist": "Maya",
+      "date": "700–800 CE",
+      "medium": "Ceramic and pigment",
+      "museum": "Art Institute of Chicago",
+      "url": "https://www.artic.edu/artworks/25312",
+      "license": "CC0",
+      "color": "#181818",
+      "ratio": 0.8537,
+      "sizes": [
+        {
+          "src": "/works/maya-vaso-kawiil-640.webp",
+          "width": 640,
+          "height": 750
+        },
+        {
+          "src": "/works/maya-vaso-kawiil-1280.webp",
+          "width": 1280,
+          "height": 1499
+        },
+        {
+          "src": "/works/maya-vaso-kawiil-1686.webp",
+          "width": 1686,
+          "height": 1975
+        }
+      ]
+    }
+  },
+  "maya-vaso-despliegue": {
+    "slug": "maya-vaso-despliegue",
+    "title": {
+      "es": "Vaso cilíndrico con escena mitológica (despliegue fotográfico)",
+      "en": "Cylindrical Vessel with Mythological Scene (rollout photograph)"
+    },
+    "artist": {
+      "es": "Pintor maya, estilo códice",
+      "en": "Maya painter, codex style"
+    },
+    "date": {
+      "es": "600–800",
+      "en": "600–800"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/662967",
+    "license": "CC0",
+    "color": "#d8a878",
+    "ratio": 2.3389,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/maya-vaso-despliegue-640.webp",
+        "width": 640,
+        "height": 274
+      },
+      {
+        "src": "/works/maya-vaso-despliegue-1280.webp",
+        "width": 1280,
+        "height": 547
+      },
+      {
+        "src": "/works/maya-vaso-despliegue-2000.webp",
+        "width": 2000,
+        "height": 855
+      },
+      {
+        "src": "/works/maya-vaso-despliegue-2800.webp",
+        "width": 2800,
+        "height": 1197
+      }
+    ],
+    "raw": {
+      "artist": "Maya artist",
+      "date": "600–800 CE",
+      "medium": "Ceramic",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/662967",
+      "license": "CC0",
+      "color": "#d8a878",
+      "ratio": 2.3389,
+      "sizes": [
+        {
+          "src": "/works/maya-vaso-despliegue-640.webp",
+          "width": 640,
+          "height": 274
+        },
+        {
+          "src": "/works/maya-vaso-despliegue-1280.webp",
+          "width": 1280,
+          "height": 547
+        },
+        {
+          "src": "/works/maya-vaso-despliegue-2000.webp",
+          "width": 2000,
+          "height": 855
+        },
+        {
+          "src": "/works/maya-vaso-despliegue-2800.webp",
+          "width": 2800,
+          "height": 1197
+        }
+      ]
+    }
+  },
+  "maya-plato-chahk": {
+    "slug": "maya-plato-chahk",
+    "title": {
+      "es": "Plato con el dios Chahk",
+      "en": "Plate with the God Chahk"
+    },
+    "artist": {
+      "es": "Pintor maya",
+      "en": "Maya painter"
+    },
+    "date": {
+      "es": "600–800",
+      "en": "600–800"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/718242",
+    "license": "CC0",
+    "color": "#e8e8e8",
+    "ratio": 1.0207,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/maya-plato-chahk-640.webp",
+        "width": 640,
+        "height": 627
+      },
+      {
+        "src": "/works/maya-plato-chahk-1280.webp",
+        "width": 1280,
+        "height": 1254
+      },
+      {
+        "src": "/works/maya-plato-chahk-2000.webp",
+        "width": 2000,
+        "height": 1960
+      },
+      {
+        "src": "/works/maya-plato-chahk-2800.webp",
+        "width": 2800,
+        "height": 2743
+      }
+    ],
+    "raw": {
+      "artist": "Maya artist",
+      "date": "600-800 CE",
+      "medium": "Ceramic, slip",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/718242",
+      "license": "CC0",
+      "color": "#e8e8e8",
+      "ratio": 1.0207,
+      "sizes": [
+        {
+          "src": "/works/maya-plato-chahk-640.webp",
+          "width": 640,
+          "height": 627
+        },
+        {
+          "src": "/works/maya-plato-chahk-1280.webp",
+          "width": 1280,
+          "height": 1254
+        },
+        {
+          "src": "/works/maya-plato-chahk-2000.webp",
+          "width": 2000,
+          "height": 1960
+        },
+        {
+          "src": "/works/maya-plato-chahk-2800.webp",
+          "width": 2800,
+          "height": 2743
+        }
+      ]
+    }
+  },
+  "islam-mihrab": {
+    "slug": "islam-mihrab",
+    "title": {
+      "es": "Mihrab de la madraza Imami de Isfahán",
+      "en": "Mihrab (Prayer Niche) from Isfahan"
+    },
+    "artist": {
+      "es": "Maestros ceramistas de Isfahán, Irán",
+      "en": "Master tilemakers of Isfahan, Iran"
+    },
+    "date": {
+      "es": "1354–1355",
+      "en": "1354–1355"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/449537",
+    "license": "CC0",
+    "color": "#283858",
+    "ratio": 0.6747,
+    "focus": "50% 42%",
+    "sizes": [
+      {
+        "src": "/works/islam-mihrab-640.webp",
+        "width": 640,
+        "height": 949
+      },
+      {
+        "src": "/works/islam-mihrab-1280.webp",
+        "width": 1280,
+        "height": 1897
+      },
+      {
+        "src": "/works/islam-mihrab-2000.webp",
+        "width": 2000,
+        "height": 2964
+      },
+      {
+        "src": "/works/islam-mihrab-2699.webp",
+        "width": 2699,
+        "height": 4000
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "dated 755 AH/1354–55 CE",
+      "medium": "Mosaic of polychrome-glazed cut tiles on stonepaste body; set into mortar",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/449537",
+      "license": "CC0",
+      "color": "#283858",
+      "ratio": 0.6747,
+      "sizes": [
+        {
+          "src": "/works/islam-mihrab-640.webp",
+          "width": 640,
+          "height": 949
+        },
+        {
+          "src": "/works/islam-mihrab-1280.webp",
+          "width": 1280,
+          "height": 1897
+        },
+        {
+          "src": "/works/islam-mihrab-2000.webp",
+          "width": 2000,
+          "height": 2964
+        },
+        {
+          "src": "/works/islam-mihrab-2699.webp",
+          "width": 2699,
+          "height": 4000
+        }
+      ]
+    }
+  },
+  "islam-coran-oro": {
+    "slug": "islam-coran-oro",
+    "title": {
+      "es": "Folio de un Corán en tinta y oro",
+      "en": "Folio from a Qur’an Manuscript in Ink and Gold"
+    },
+    "artist": {
+      "es": "Calígrafo de Irán oriental o Afganistán",
+      "en": "Calligrapher of Eastern Iran or Afghanistan"
+    },
+    "date": {
+      "es": "c. 1180",
+      "en": "c. 1180"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/448283",
+    "license": "CC0",
+    "color": "#b88868",
+    "ratio": 0.7088,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/islam-coran-oro-640.webp",
+        "width": 640,
+        "height": 903
+      },
+      {
+        "src": "/works/islam-coran-oro-1280.webp",
+        "width": 1280,
+        "height": 1806
+      },
+      {
+        "src": "/works/islam-coran-oro-2000.webp",
+        "width": 2000,
+        "height": 2822
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "ca. 1180",
+      "medium": "Ink, opaque watercolor, and gold on paper",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/448283",
+      "license": "CC0",
+      "color": "#b88868",
+      "ratio": 0.7088,
+      "sizes": [
+        {
+          "src": "/works/islam-coran-oro-640.webp",
+          "width": 640,
+          "height": 903
+        },
+        {
+          "src": "/works/islam-coran-oro-1280.webp",
+          "width": 1280,
+          "height": 1806
+        },
+        {
+          "src": "/works/islam-coran-oro-2000.webp",
+          "width": 2000,
+          "height": 2822
+        }
+      ]
+    }
+  },
+  "islam-coran-siglo14": {
+    "slug": "islam-coran-siglo14",
+    "title": {
+      "es": "Folio de un Corán con medallón dorado",
+      "en": "Folio from a Qur’an Manuscript with Gold Medallion"
+    },
+    "artist": {
+      "es": "Calígrafo de Irán o la India",
+      "en": "Calligrapher of Iran or India"
+    },
+    "date": {
+      "es": "s. XIV",
+      "en": "14th century"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/452943",
+    "license": "CC0",
+    "color": "#e8c8a8",
+    "ratio": 0.7078,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/islam-coran-siglo14-640.webp",
+        "width": 640,
+        "height": 904
+      },
+      {
+        "src": "/works/islam-coran-siglo14-1280.webp",
+        "width": 1280,
+        "height": 1809
+      },
+      {
+        "src": "/works/islam-coran-siglo14-2000.webp",
+        "width": 2000,
+        "height": 2826
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "14th century",
+      "medium": "Ink, opaque watercolor, and gold on paper",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/452943",
+      "license": "CC0",
+      "color": "#e8c8a8",
+      "ratio": 0.7078,
+      "sizes": [
+        {
+          "src": "/works/islam-coran-siglo14-640.webp",
+          "width": 640,
+          "height": 904
+        },
+        {
+          "src": "/works/islam-coran-siglo14-1280.webp",
+          "width": 1280,
+          "height": 1809
+        },
+        {
+          "src": "/works/islam-coran-siglo14-2000.webp",
+          "width": 2000,
+          "height": 2826
+        }
+      ]
+    }
+  },
+  "islam-panel-mameluco": {
+    "slug": "islam-panel-mameluco",
+    "title": {
+      "es": "Panel mural con entrelazado geométrico",
+      "en": "Wall Panel with Geometric Interlace"
+    },
+    "artist": {
+      "es": "Taller mameluco, El Cairo",
+      "en": "Mamluk workshop, Cairo"
+    },
+    "date": {
+      "es": "s. XV",
+      "en": "15th century"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/452203",
+    "license": "CC0",
+    "color": "#c8c8c8",
+    "ratio": 0.5328,
+    "focus": "50% 45%",
+    "sizes": [
+      {
+        "src": "/works/islam-panel-mameluco-640.webp",
+        "width": 640,
+        "height": 1201
+      },
+      {
+        "src": "/works/islam-panel-mameluco-1280.webp",
+        "width": 1280,
+        "height": 2402
+      },
+      {
+        "src": "/works/islam-panel-mameluco-2000.webp",
+        "width": 2000,
+        "height": 3754
+      },
+      {
+        "src": "/works/islam-panel-mameluco-2062.webp",
+        "width": 2062,
+        "height": 3870
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "15th century",
+      "medium": "Polychrome marble; mosaic",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/452203",
+      "license": "CC0",
+      "color": "#c8c8c8",
+      "ratio": 0.5328,
+      "sizes": [
+        {
+          "src": "/works/islam-panel-mameluco-640.webp",
+          "width": 640,
+          "height": 1201
+        },
+        {
+          "src": "/works/islam-panel-mameluco-1280.webp",
+          "width": 1280,
+          "height": 2402
+        },
+        {
+          "src": "/works/islam-panel-mameluco-2000.webp",
+          "width": 2000,
+          "height": 3754
+        },
+        {
+          "src": "/works/islam-panel-mameluco-2062.webp",
+          "width": 2062,
+          "height": 3870
+        }
+      ]
+    }
+  },
+  "islam-azulejo-estrella": {
+    "slug": "islam-azulejo-estrella",
+    "title": {
+      "es": "Azulejo estrellado de reflejo metálico",
+      "en": "Star-Shaped Lusterware Tile"
+    },
+    "artist": {
+      "es": "Taller de Kashan, Irán",
+      "en": "Kashan workshop, Iran"
+    },
+    "date": {
+      "es": "s. XIII",
+      "en": "13th century"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/445276",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 1.0058,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/islam-azulejo-estrella-640.webp",
+        "width": 640,
+        "height": 636
+      },
+      {
+        "src": "/works/islam-azulejo-estrella-1280.webp",
+        "width": 1280,
+        "height": 1273
+      },
+      {
+        "src": "/works/islam-azulejo-estrella-1380.webp",
+        "width": 1380,
+        "height": 1372
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "13th century",
+      "medium": "Stonepaste; inglaze painted in blue and turquoise and luster-painted on opaque white glaze",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/445276",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 1.0058,
+      "sizes": [
+        {
+          "src": "/works/islam-azulejo-estrella-640.webp",
+          "width": 640,
+          "height": 636
+        },
+        {
+          "src": "/works/islam-azulejo-estrella-1280.webp",
+          "width": 1280,
+          "height": 1273
+        },
+        {
+          "src": "/works/islam-azulejo-estrella-1380.webp",
+          "width": 1380,
+          "height": 1372
+        }
+      ]
+    }
+  },
+  "islam-iznik-plato": {
+    "slug": "islam-iznik-plato",
+    "title": {
+      "es": "Plato de cerámica de Iznik",
+      "en": "Iznik Ceramic Dish"
+    },
+    "artist": {
+      "es": "Ceramista otomano, Iznik (Turquía)",
+      "en": "Ottoman ceramist, Iznik (Turkey)"
+    },
+    "date": {
+      "es": "s. XVI",
+      "en": "16th century"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/934485",
+    "license": "CC0",
+    "color": "#484848",
+    "ratio": 1.3333,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/islam-iznik-plato-640.webp",
+        "width": 640,
+        "height": 480
+      },
+      {
+        "src": "/works/islam-iznik-plato-1280.webp",
+        "width": 1280,
+        "height": 960
+      },
+      {
+        "src": "/works/islam-iznik-plato-2000.webp",
+        "width": 2000,
+        "height": 1500
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "16th century",
+      "medium": "Stonepaste; painted and glazed",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/934485",
+      "license": "CC0",
+      "color": "#484848",
+      "ratio": 1.3333,
+      "sizes": [
+        {
+          "src": "/works/islam-iznik-plato-640.webp",
+          "width": 640,
+          "height": 480
+        },
+        {
+          "src": "/works/islam-iznik-plato-1280.webp",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "src": "/works/islam-iznik-plato-2000.webp",
+          "width": 2000,
+          "height": 1500
+        }
+      ]
+    }
+  },
+  "islam-iznik-azul": {
+    "slug": "islam-iznik-azul",
+    "title": {
+      "es": "Plato de Iznik en cobalto y turquesa",
+      "en": "Iznik Dish in Cobalt and Turquoise"
+    },
+    "artist": {
+      "es": "Ceramista otomano, Iznik (Turquía)",
+      "en": "Ottoman ceramist, Iznik (Turkey)"
+    },
+    "date": {
+      "es": "mediados del s. XVI",
+      "en": "mid-16th century"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/446648",
+    "license": "CC0",
+    "color": "#a8a8a8",
+    "ratio": 0.7488,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/islam-iznik-azul-640.webp",
+        "width": 640,
+        "height": 855
+      },
+      {
+        "src": "/works/islam-iznik-azul-1280.webp",
+        "width": 1280,
+        "height": 1710
+      },
+      {
+        "src": "/works/islam-iznik-azul-2000.webp",
+        "width": 2000,
+        "height": 2671
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "mid-16th century",
+      "medium": "Stonepaste; painted in turquoise and two hues of blue under transparent glaze",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/446648",
+      "license": "CC0",
+      "color": "#a8a8a8",
+      "ratio": 0.7488,
+      "sizes": [
+        {
+          "src": "/works/islam-iznik-azul-640.webp",
+          "width": 640,
+          "height": 855
+        },
+        {
+          "src": "/works/islam-iznik-azul-1280.webp",
+          "width": 1280,
+          "height": 1710
+        },
+        {
+          "src": "/works/islam-iznik-azul-2000.webp",
+          "width": 2000,
+          "height": 2671
+        }
+      ]
+    }
+  },
+  "islam-iznik-flores": {
+    "slug": "islam-iznik-flores",
+    "title": {
+      "es": "Panel de azulejos florales de Iznik",
+      "en": "Iznik Floral Tile Panel"
+    },
+    "artist": {
+      "es": "Taller otomano, Turquía",
+      "en": "Ottoman workshop, Turkey"
+    },
+    "date": {
+      "es": "principios del s. XVII",
+      "en": "early 17th century"
+    },
+    "museum": "The Met",
+    "url": "https://www.metmuseum.org/art/collection/search/447017",
+    "license": "CC0",
+    "color": "#080808",
+    "ratio": 1.2502,
+    "focus": "50% 50%",
+    "sizes": [
+      {
+        "src": "/works/islam-iznik-flores-640.webp",
+        "width": 640,
+        "height": 512
+      },
+      {
+        "src": "/works/islam-iznik-flores-1280.webp",
+        "width": 1280,
+        "height": 1024
+      },
+      {
+        "src": "/works/islam-iznik-flores-2000.webp",
+        "width": 2000,
+        "height": 1600
+      },
+      {
+        "src": "/works/islam-iznik-flores-2800.webp",
+        "width": 2800,
+        "height": 2240
+      }
+    ],
+    "raw": {
+      "artist": null,
+      "date": "early 17th century",
+      "medium": "Stonepaste; polychrome painted under transparent glaze",
+      "museum": "The Met",
+      "url": "https://www.metmuseum.org/art/collection/search/447017",
+      "license": "CC0",
+      "color": "#080808",
+      "ratio": 1.2502,
+      "sizes": [
+        {
+          "src": "/works/islam-iznik-flores-640.webp",
+          "width": 640,
+          "height": 512
+        },
+        {
+          "src": "/works/islam-iznik-flores-1280.webp",
+          "width": 1280,
+          "height": 1024
+        },
+        {
+          "src": "/works/islam-iznik-flores-2000.webp",
+          "width": 2000,
+          "height": 1600
+        },
+        {
+          "src": "/works/islam-iznik-flores-2800.webp",
+          "width": 2800,
+          "height": 2240
+        }
+      ]
+    }
   }
 }

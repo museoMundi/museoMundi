@@ -1,0 +1,145 @@
+/* ═════════════════ Sala Olmeca y maya ═════════════════ */
+html:has(.cap[data-theme="olmecamaya"]) { background: #e3ded2; }
+
+/* Entrada: el rostro de jadeíta emerge suavemente de la caliza. */
+@container (min-width: 1024px) {
+  .om-hero .cap-hero__text { grid-column: 1 / span 6; }
+  .om-hero__art.cap-hero__art { grid-column: 8 / span 4; }
+}
+.om-hero__art .mm-media { animation: om-emerge 1600ms var(--ease-curtain) 180ms both; }
+.om-hero__art .mm-media > img { animation: none; }
+@keyframes om-emerge {
+  from { clip-path: inset(100% 0 0 0); scale: 1.04; }
+  to { clip-path: inset(0 0 0 0); scale: 1; }
+}
+
+/* I · Piedra verde: las tres esculturas olmecas suben una tras otra al leer. */
+.om-jade { padding-block: var(--space-10); }
+.om-jade__grid { display: grid; gap: var(--space-8) var(--grid-gutter); align-items: center; }
+.om-jade__text { display: grid; gap: var(--space-4); }
+.om-jade__text p { margin: 0; }
+.om-jade__row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-5); align-items: end; }
+.om-piece {
+  --f: clamp(0, calc((var(--p, 1) - 0.08 - var(--i) * 0.16) / 0.26), 1);
+  opacity: calc(0.14 + var(--f) * 0.86);
+  translate: 0 calc((1 - var(--f)) * 46px);
+}
+.om-piece--0 { margin-bottom: var(--space-7); }
+.om-piece--2 { margin-bottom: var(--space-5); }
+@container (min-width: 1024px) {
+  .om-jade__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .om-jade__text { grid-column: 1 / span 5; }
+  .om-jade__row { grid-column: 7 / -1; }
+}
+
+/* III · La corte pintada y tallada: el vaso flota suave con el scroll. */
+.om-court { padding-block: var(--space-10); }
+.om-court__vessel { justify-self: center; width: min(100%, 440px); translate: 0 calc((0.5 - var(--p, 0.5)) * 70px); }
+.om-court__vessel .mm-media { box-shadow: 0 36px 80px -28px #181c1888; }
+.om-court__wood { width: min(62%, 230px); margin-top: var(--space-6); }
+
+/* ───────── Laboratorio: el vaso desplegado ───────── */
+.vu-stage {
+  aspect-ratio: auto;
+  display: grid;
+  grid-template-columns: minmax(190px, 230px) minmax(0, 1fr);
+  gap: var(--space-6);
+  align-items: center;
+  padding: var(--space-6) var(--space-5);
+  background: #222520;
+  color: #e9e4d9;
+  touch-action: pan-y;
+}
+.vu-vase-col, .vu-rollout-col { display: grid; gap: var(--space-3); align-content: center; }
+
+/* El cilindro 3D interactivo */
+.vu-vase {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  cursor: grab;
+  touch-action: none;
+  border-radius: 4px;
+  background: radial-gradient(75% 70% at 50% 42%, #32362e, #1a1d19 80%);
+}
+.vu-vase:active { cursor: grabbing; }
+.vu-vase:focus-visible { outline: 2px solid #9bd1ba; outline-offset: 4px; }
+.vu-canvas { display: block; width: 100%; height: 100%; }
+.vu-fallback { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 4px; }
+
+/* El despliegue fotográfico plano */
+.vu-strip {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 3px;
+  cursor: ew-resize;
+  touch-action: none;
+  background: var(--media);
+  box-shadow: 0 12px 28px -12px #000000aa, inset 0 0 0 1px #ffffff1c;
+}
+.vu-strip__img { display: block; width: 100%; height: 100%; object-fit: cover; user-select: none; }
+.vu-strip__veil { position: absolute; inset: 0; background: #1417139c; pointer-events: none; }
+.vu-strip__win {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  overflow: hidden;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1.5px #d4b078cc, 0 0 18px #00000066;
+}
+.vu-strip__win-img {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  max-width: none;
+  user-select: none;
+}
+.vu-strip__axis {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  margin-left: -1px;
+  background: #e5644a;
+  box-shadow: 0 0 8px #00000099;
+  pointer-events: none;
+}
+
+/* Escala de grados bajo el despliegue */
+.vu-scale {
+  position: relative;
+  height: 14px;
+  font: 400 11px/1 var(--font-mono);
+  color: #b7b1a3;
+  letter-spacing: 0.04em;
+}
+.vu-scale__tick { position: absolute; top: 0; translate: -50% 0; white-space: nowrap; }
+.vu-scale__tick--start { translate: 0 0; }
+.vu-scale__end { color: #d8d1c2; }
+
+.vu-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 0;
+  font: italic 400 14px/1.2 var(--font-display);
+  color: #d8d2c4;
+}
+.vu-deg { font: 400 12px/1 var(--font-mono); color: #9bd1ba; font-style: normal; }
+
+/* Pantallas pequeñas y movimiento reducido: sin anclar */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .om-court__vessel { translate: none; }
+}
+@container (max-width: 767px) {
+  .om-jade__row { gap: var(--space-3); }
+  .om-piece--0, .om-piece--2 { margin-bottom: 0; }
+  .vu-stage { grid-template-columns: 1fr; padding: var(--space-5) var(--space-4); gap: var(--space-5); }
+  .vu-vase { max-width: 220px; margin-inline: auto; }
+}
+/* Solo movimiento reducido: sin animaciones, todo en su estado final */
+@media (prefers-reduced-motion: reduce) {
+  .om-hero__art .mm-media { animation: none; }
+  .om-piece { --f: 1; }
+}

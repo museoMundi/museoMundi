@@ -20,9 +20,9 @@ La misión, tal como la formuló el fundador: el arte es lo que nos define como 
 - Estudiantes y docentes, que pueden usar las salas en clase.
 - Lectura en móvil y en escritorio. Una sala se lee en 4–5 minutos.
 
-## Estado actual (30 de noviembre de 2026)
+## Estado actual (1 de diciembre de 2026)
 
-**10 salas abiertas** de 26 movimientos catalogados, organizadas en dos rutas completas:
+**29 salas abiertas**: los 26 movimientos del catálogo original, **Mesopotamia**, **Olmeca y maya** y **Arte islámico**, las primeras salas fuera de Europa (todavía sin ruta; irán en nuevas rutas). Las dos primeras rutas completas:
 
 | Ruta | Salas, en orden | Laboratorios |
 | --- | --- | --- |

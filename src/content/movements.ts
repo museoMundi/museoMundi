@@ -6,7 +6,7 @@ import type { Locale } from "@/i18n/config";
  * Para abrir un movimiento nuevo: cambia su status, dale un theme (tokens en styles/tokens.css) y su contenido.
  */
 
-export type Epoch = "rupestre" | "egipto" | "grecia" | "roma" | "bizantino" | "romanico" | "gotico" | "renacimiento" | "manierismo" | "barroco" | "ukiyoe" | "rococo" | "neoclasicismo" | "romanticismo" | "realismo" | "impresionismo" | "simbolismo" | "postimpresionismo" | "artnouveau" | "fauvismo" | "expresionismo" | "cubismo" | "futurismo" | "dada" | "surrealismo" | "bauhaus";
+export type Epoch = "rupestre" | "mesopotamia" | "egipto" | "olmecamaya" | "grecia" | "roma" | "bizantino" | "islamico" | "romanico" | "gotico" | "renacimiento" | "manierismo" | "barroco" | "ukiyoe" | "rococo" | "neoclasicismo" | "romanticismo" | "realismo" | "impresionismo" | "simbolismo" | "postimpresionismo" | "artnouveau" | "fauvismo" | "expresionismo" | "cubismo" | "futurismo" | "dada" | "surrealismo" | "bauhaus";
 export type EraId = "prehistoria" | "antiguedad" | "medieval" | "moderna" | "xix" | "xx";
 type L = Record<Locale, string>;
 
@@ -44,11 +44,21 @@ export const movements: Movement[] = [
     dates: { es: "hace +40 000 años", en: "40,000+ years ago" },
     line: { es: "La primera firma: una mano.", en: "The first signature: a hand." },
     lab: { es: "la antorcha", en: "the torch" } }),
+  m({ id: "mesopotamia", era: "antiguedad", start: -3500, status: "open", theme: "mesopotamia", work: "meso-lamassu",
+    slug: { es: "mesopotamia", en: "mesopotamia" }, name: { es: "Mesopotamia", en: "Mesopotamia" },
+    dates: { es: "c. 3500 – 539 a. C.", en: "c. 3500 – 539 BC" },
+    line: { es: "Aquí empezó la escritura, y la imagen aprendió a repetirse.", en: "Writing began here, and images learned to repeat." },
+    lab: { es: "el sello cilíndrico", en: "the cylinder seal" } }),
   m({ id: "egipto", era: "antiguedad", start: -3100, status: "open", theme: "egipto", work: "hatshepsut",
     slug: { es: "antiguo-egipto", en: "ancient-egypt" }, name: { es: "Antiguo Egipto", en: "Ancient Egypt" },
     dates: { es: "c. 3100 – 30 a. C.", en: "c. 3100 – 30 BC" },
     line: { es: "Arte para la eternidad: reglas que duran tres mil años.", en: "Art for eternity: rules that last three thousand years." } ,
     lab: { es: "el canon", en: "the canon" } }),
+  m({ id: "olmecamaya", era: "antiguedad", start: -1500, status: "open", theme: "olmecamaya", work: "olmeca-rostro",
+    slug: { es: "olmeca-y-maya", en: "olmec-and-maya" }, name: { es: "Olmeca y maya", en: "Olmec & Maya" },
+    dates: { es: "c. 1500 a. C. – 900", en: "c. 1500 BC – 900" },
+    line: { es: "Piedra verde, glifos y vasos que se leen girándolos en las manos.", en: "Greenstone, glyphs and vessels meant to be read by turning them in your hands." },
+    lab: { es: "el vaso desplegado", en: "the unrolled vase" } }),
   m({ id: "grecia", era: "antiguedad", start: -800, status: "open", theme: "grecia", work: "kouros",
     slug: { es: "grecia-clasica", en: "classical-greece" }, name: { es: "Grecia clásica", en: "Classical Greece" },
     dates: { es: "c. 800 – 31 a. C.", en: "c. 800 – 31 BC" },
@@ -64,6 +74,11 @@ export const movements: Movement[] = [
     dates: { es: "330 – 1453", en: "330 – 1453" },
     line: { es: "Fondo de oro: en el cielo no hay sombras.", en: "Gold backgrounds: there are no shadows in heaven." },
     lab: { es: "el fondo de oro", en: "the gold ground" } }),
+  m({ id: "islamico", era: "medieval", start: 650, status: "open", theme: "islamico", work: "islam-mihrab",
+    slug: { es: "arte-islamico", en: "islamic-art" }, name: { es: "Arte islámico", en: "Islamic art" },
+    dates: { es: "s. VII – XVII", en: "7th – 17th c." },
+    line: { es: "Caligrafía, geometría y jardines eternos: el orden del universo hecho belleza.", en: "Calligraphy, geometry and eternal gardens: the order of the universe made visible." },
+    lab: { es: "la geometría", en: "geometry" } }),
   m({ id: "romanico", era: "medieval", start: 1000, status: "open", theme: "romanico", work: "taull-pantocrator",
     slug: { es: "romanico", en: "romanesque" }, name: { es: "Románico", en: "Romanesque" },
     dates: { es: "c. 1000 – 1200", en: "c. 1000 – 1200" },

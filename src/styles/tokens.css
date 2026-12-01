@@ -61,6 +61,27 @@
   --paper: #f3e6d0;
   --shadow-object: 0 1px 2px #00000080, 0 18px 40px -18px #000000cc;
 }
+/* Mesopotamia: alabastro de yeso de los relieves asirios, tinta de betún y el turquesa de los ladrillos vidriados de Babilonia. */
+[data-theme="mesopotamia"] {
+  --bg: #ddd5c5;
+  --surface: #d0c6b2;
+  --surface-raised: #ebe5d8;
+  --ink: #1c1915;
+  --ink-muted: #4c443a;
+  --border: #bdb19b;
+  --border-strong: #84775f;
+  --accent: #1d6470;
+  --accent-edge: #174f59;
+  --on-accent: #f3efe6;
+  --accent-ink: #185662;
+  --highlight: #c49a2c;
+  --highlight-2: #2f8a96;
+  --stone: #8d8069;
+  --media: #cdc4b2;
+  --focus: #185662;
+  --scrim: #1c1915cc;
+  --paper: #f1ece2;
+}
 [data-theme="egipto"] {
   --bg: #efe4cc;
   --surface: #e4d5b6;
@@ -80,6 +101,27 @@
   --focus: #1f4e8c;
   --scrim: #1c1a16cc;
   --paper: #f7efdc;
+}
+/* Olmeca y maya: piedra caliza de las tierras bajas, jadeíta verde y cinabrio de los relieves y códices. */
+[data-theme="olmecamaya"] {
+  --bg: #e3ded2;
+  --surface: #d6cfc0;
+  --surface-raised: #eeeadf;
+  --ink: #181c18;
+  --ink-muted: #454d45;
+  --border: #c1b9a7;
+  --border-strong: #7b7565;
+  --accent: #1d5c45;
+  --accent-edge: #154533;
+  --on-accent: #f1f5f1;
+  --accent-ink: #174c39;
+  --highlight: #a63d2b;
+  --highlight-2: #2c7a5d;
+  --stone: #878070;
+  --media: #cfc8b8;
+  --focus: #174c39;
+  --scrim: #181c18cc;
+  --paper: #f2efe6;
 }
 [data-theme="grecia"] {
   --bg: #f3f1eb;
@@ -141,6 +183,28 @@
   --scrim: #110c17d9;
   --paper: #f7efe0;
   --shadow-object: 0 1px 2px #00000080, 0 18px 40px -18px #000000cc;
+}
+/* Arte islámico: azul cobalto de Isfahán, turquesa de azulejo vidriado y oro de Corán iluminado. */
+[data-theme="islamico"] {
+  --bg: #0f1b2e;
+  --surface: #16253d;
+  --surface-raised: #1d304e;
+  --ink: #f1eadb;
+  --ink-muted: #b8c2cf;
+  --border: #273c5c;
+  --border-strong: #51709c;
+  --accent: #2ba3a8;
+  --accent-edge: #1f8589;
+  --on-accent: #0b1624;
+  --accent-ink: #6cd4d8;
+  --highlight: #d8ae48;
+  --highlight-2: #c95840;
+  --stone: #7d8da6;
+  --media: #142238;
+  --focus: #6cd4d8;
+  --scrim: #0b1422e0;
+  --paper: #192942;
+  --shadow-object: 0 1px 2px #00000088, 0 20px 44px -18px #000000cc;
 }
 [data-theme="romanico"] {
   --bg: #efe9dc;
@@ -613,6 +677,7 @@
   --font-impresionismo: var(--ff-bodoni), "Bodoni Moda", Didot, Georgia, serif;
   --font-postimpresionismo: var(--ff-fraunces), "Fraunces", Georgia, serif;
   --font-bauhaus: var(--ff-jost), "Jost", Futura, "Century Gothic", sans-serif;
+  --font-mesopotamia: var(--ff-marcellus), "Marcellus", "Trajan Pro", Georgia, serif;
 }
 
 /* Modo oscuro automático en las páginas sin tema de época (portada, listas, nosotros). */

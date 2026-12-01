@@ -17,6 +17,8 @@ export type Artist = {
 const A = (es: string, en: string): L => ({ es, en });
 
 export const artists: Artist[] = [
+  { id: "chakalte", name: "Chakalte’", life: A("activo 770", "active 770"), movement: "olmecamaya", works: ["maya-relieve-chakalte"],
+    line: A("Escultor maya que firmó su nombre en jeroglíficos sobre un relieve real de piedra caliza.", "Maya sculptor who signed his name in hieroglyphs on a royal limestone relief.") },
   { id: "pedret", name: "Maestro de Pedret", life: A("activo c. 1100", "active c. 1100"), movement: "romanico", works: ["pedret"],
     line: A("Pintó ábsides románicos en los Pirineos con franjas narrativas y colores de tierra.", "Painted Romanesque apses in the Pyrenees with narrative bands and earth pigments.") },
   { id: "taull", name: "Maestro de Taüll", life: A("activo c. 1123", "active c. 1123"), movement: "romanico", works: ["taull-pantocrator"],

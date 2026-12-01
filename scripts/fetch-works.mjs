@@ -34,9 +34,10 @@ async function resolveWork(w) {
   if (w.source === "met") {
     const o = await (await get(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${w.id}`)).json();
     if (!o.isPublicDomain) throw new Error(`${w.slug}: no es de dominio público según The Met`);
-    if (!o.primaryImage) throw new Error(`${w.slug}: The Met no ofrece imagen`);
+    const imageUrl = w.imageIndex != null ? o.additionalImages?.[w.imageIndex] : o.primaryImage;
+    if (!imageUrl) throw new Error(`${w.slug}: The Met no ofrece imagen`);
     return {
-      imageUrl: o.primaryImage,
+      imageUrl,
       artist: o.artistDisplayName || null,
       date: o.objectDate,
       medium: o.medium,

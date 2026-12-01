@@ -9,6 +9,7 @@ export const hasLocale = (value: string): value is Locale =>
 export const routes = {
   movements: { es: "movimientos", en: "movements" },
   artists: { es: "artistas", en: "artists" },
+  works: { es: "obras", en: "works" },
   journey: { es: "recorrido", en: "journey" },
   about: { es: "nosotros", en: "about" },
 } as const satisfies Record<string, Record<Locale, string>>;

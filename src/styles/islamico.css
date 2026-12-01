@@ -1,0 +1,188 @@
+/* ═════════════════ Sala de Arte islámico ═════════════════ */
+html:has(.cap[data-theme="islamico"]) { background: #0f1b2e; color-scheme: dark; }
+
+/* Entrada: el mihrab de Isfahán se descubre como un nicho arquitectónico. */
+@container (min-width: 1024px) {
+  .is-hero .cap-hero__text { grid-column: 1 / span 6; }
+  .is-hero__art.cap-hero__art { grid-column: 8 / span 4; }
+}
+.is-hero__art .mm-media { animation: is-arch 1700ms var(--ease-curtain) 180ms both; }
+.is-hero__art .mm-media > img { animation: none; }
+@keyframes is-arch {
+  from { clip-path: inset(100% 0 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+
+/* I · Caligrafía y Corán: los dos folios se iluminan y suben al ritmo de la lectura. */
+.is-quran { padding-block: var(--space-10); }
+.is-quran__grid { display: grid; gap: var(--space-8) var(--grid-gutter); align-items: center; }
+.is-quran__text { display: grid; gap: var(--space-4); }
+.is-quran__text p { margin: 0; }
+.is-quran__row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-5); align-items: end; }
+.is-folio {
+  --f: clamp(0, calc((var(--p, 1) - 0.1 - var(--i) * 0.18) / 0.28), 1);
+  opacity: calc(0.15 + var(--f) * 0.85);
+  translate: 0 calc((1 - var(--f)) * 44px);
+}
+.is-folio--0 { margin-bottom: var(--space-6); }
+@container (min-width: 1024px) {
+  .is-quran__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .is-quran__text { grid-column: 1 / span 5; }
+  .is-quran__row { grid-column: 7 / -1; }
+}
+
+/* II · Zoom anclado sobre el mihrab: tarjeta con fondo sólido oscuro para lectura nítida sobre el mosaico. */
+.cap[data-theme="islamico"] .cap-zoom__card {
+  background: #0f1b2eec;
+  border: 1px solid #2c466b;
+  box-shadow: 0 24px 60px -20px #000000cc;
+}
+
+/* III · Geometría de mármol y cerámica de Iznik. */
+.is-craft { padding-block: var(--space-10); }
+.is-craft__grid { display: grid; gap: var(--space-8) var(--grid-gutter); align-items: start; }
+.is-craft__text { display: grid; gap: var(--space-4); }
+.is-craft__text p { margin: 0; }
+.is-craft__dishes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); margin-top: var(--space-5); }
+.is-craft__side { display: grid; gap: var(--space-5); justify-items: center; translate: 0 calc((0.5 - var(--p, 0.5)) * 64px); }
+.is-craft__marble { width: min(100%, 340px); }
+.is-craft__tile { width: min(72%, 220px); }
+@container (min-width: 1024px) {
+  .is-craft__grid { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .is-craft__side { grid-column: 1 / span 5; }
+  .is-craft__text { grid-column: 7 / -1; }
+}
+
+/* ───────── Laboratorio: la geometría con compás y regla ───────── */
+.gm-stage {
+  aspect-ratio: auto;
+  display: grid;
+  grid-template-rows: auto auto;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  background: radial-gradient(85% 90% at 50% 45%, #162944, #0c1728 85%);
+}
+.gm-canvas-wrap {
+  position: relative;
+  width: 100%;
+  max-height: 410px;
+  aspect-ratio: 16 / 10;
+  border-radius: 3px;
+  overflow: hidden;
+  background: #0d192b;
+  box-shadow: inset 0 0 0 1px #2e486e88, 0 16px 36px -18px #000000cc;
+}
+.gm-canvas-wrap:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+.gm-svg { display: block; width: 100%; height: 100%; }
+
+/* Trazos de compás y regla */
+.gm-guide {
+  fill: none;
+  stroke: #7fa7cf;
+  stroke-width: 1.1;
+  stroke-dasharray: 4 4;
+  transition: opacity 420ms ease-out;
+}
+.gm-guide--circle { stroke: #6cd4d8; stroke-opacity: 0.55; stroke-dasharray: none; stroke-width: 1.25; }
+.gm-poly {
+  fill: none;
+  stroke: #d8ae48;
+  stroke-width: 1.5;
+  stroke-opacity: 0.78;
+  transition: opacity 420ms ease-out;
+}
+.gm-star-line {
+  fill: none;
+  stroke: #f4ead4;
+  stroke-width: 2.2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  transition: opacity 420ms ease-out;
+}
+.gm-tile-star { fill: #1c5a7a; stroke: #d8ae48; stroke-width: 1.5; stroke-linejoin: round; }
+.gm-tile-core { fill: #2ba3a8; fill-opacity: 0.42; stroke: #f1eadb; stroke-width: 1.2; }
+.gm-tile-petal { fill: #132844; stroke: #6cd4d8; stroke-width: 1; stroke-opacity: 0.65; }
+.gm-tile-bg { fill: #0f2038; stroke: #2c4c72; stroke-width: 0.8; }
+.gm-center-dot { fill: #d8ae48; }
+
+/* Nota pedagógica del paso actual */
+.gm-note {
+  margin: 0;
+  font: italic 400 15px/1.4 var(--font-display);
+  color: #e4decb;
+  text-align: center;
+  min-height: 2.8em;
+}
+
+/* Barra de pasos interactiva */
+.gm-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+.gm-step-btn {
+  appearance: none;
+  border: 1px solid #35517a;
+  background: #13233b;
+  color: #c7d1de;
+  padding: 6px 11px;
+  border-radius: 999px;
+  font: 500 12px/1.1 var(--font-sans);
+  cursor: pointer;
+  transition: background 200ms ease, color 200ms ease, border-color 200ms ease;
+}
+.gm-step-btn:hover { border-color: #6cd4d8; color: #f1eadb; }
+.gm-step-btn[aria-checked="true"] {
+  background: #2ba3a8;
+  border-color: #2ba3a8;
+  color: #0b1624;
+}
+.gm-step-btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+
+.gm-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-4);
+}
+.gm-sym-group { display: inline-flex; align-items: center; gap: 6px; }
+.gm-sym-label { font: 500 12px/1 var(--font-sans); color: var(--ink-muted); margin-right: 4px; }
+.gm-pill {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: transparent;
+  color: var(--ink);
+  padding: 5px 10px;
+  border-radius: 999px;
+  font: 500 12px/1 var(--font-mono);
+  cursor: pointer;
+}
+.gm-pill[aria-checked="true"] { background: var(--highlight); border-color: var(--highlight); color: #0f1b2e; }
+.gm-pill:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.gm-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font: 400 13px/1.2 var(--font-sans);
+  color: var(--ink-muted);
+  cursor: pointer;
+}
+.gm-toggle input { accent-color: var(--accent); width: 15px; height: 15px; }
+
+/* Pantallas pequeñas y movimiento reducido: sin anclar */
+@media (max-width: 1023px), (prefers-reduced-motion: reduce) {
+  .is-craft__side { translate: none; }
+}
+@container (max-width: 767px) {
+  .is-quran__row { gap: var(--space-3); }
+  .is-folio--0 { margin-bottom: 0; }
+  .gm-stage { padding: var(--space-4) var(--space-3); }
+  .gm-canvas-wrap { aspect-ratio: 4 / 3; }
+}
+/* Solo movimiento reducido: sin animaciones, todo en su estado final */
+@media (prefers-reduced-motion: reduce) {
+  .is-hero__art .mm-media { animation: none; }
+  .is-folio { --f: 1; }
+  .gm-guide, .gm-poly, .gm-star-line { transition: none; }
+}

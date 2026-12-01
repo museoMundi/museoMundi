@@ -213,7 +213,7 @@ export function SurrealismCapsule({ lang }: { lang: Locale }) {
         </div>
       </section>
 
-      {/* ── VII · Cierre del museo: 26 de 26 salas abiertas ── */}
+      {/* ── VII · Cierre del museo: todas las salas abiertas ── */}
       <section className="cap-next" aria-labelledby="cap-next">
         <div className="mm-wrap cap-next__grid">
           <div>

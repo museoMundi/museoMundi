@@ -74,6 +74,14 @@ export const jost = localFont({
   preload: false,
 });
 
-export const fontVariables = [newsreader, hanken, plexMono, cormorant, fell, bodoni, fraunces, jost]
+// Mesopotamia: capitales de serifa abocinada, como letras grabadas en piedra (Marcellus, OFL).
+export const marcellus = localFont({
+  src: [{ path: "./fonts/Marcellus-Regular.woff2", weight: "400", style: "normal" }],
+  variable: "--ff-marcellus",
+  display: "swap",
+  preload: false,
+});
+
+export const fontVariables = [newsreader, hanken, plexMono, cormorant, fell, bodoni, fraunces, jost, marcellus]
   .map((f) => f.variable)
   .join(" ");

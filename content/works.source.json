@@ -552,8 +552,7 @@
       "es": "1650",
       "en": "1650"
     },
-    "focus": "50% 30%",
-    "large": true
+    "focus": "50% 30%"
   },
   {
     "slug": "vermeer-jarra",
@@ -2930,5 +2929,486 @@
       "en": "1922"
     },
     "focus": "50% 45%"
+  },
+  {
+    "slug": "meso-lamassu",
+    "source": "met",
+    "id": 322609,
+    "title": {
+      "es": "Lamassu: león alado con cabeza humana",
+      "en": "Human-headed winged lion (lamassu)"
+    },
+    "artist": {
+      "es": "Asiria, imperio neoasirio",
+      "en": "Assyria, Neo-Assyrian Empire"
+    },
+    "date": {
+      "es": "c. 883–859 a. C.",
+      "en": "c. 883–859 BC"
+    },
+    "focus": "40% 30%",
+    "large": true
+  },
+  {
+    "slug": "meso-relieve",
+    "source": "met",
+    "id": 322611,
+    "title": {
+      "es": "Relieve del palacio de Asurnasirpal II en Nimrud",
+      "en": "Relief from the palace of Ashurnasirpal II at Nimrud"
+    },
+    "artist": {
+      "es": "Asiria, imperio neoasirio",
+      "en": "Assyria, Neo-Assyrian Empire"
+    },
+    "date": {
+      "es": "c. 883–859 a. C.",
+      "en": "c. 883–859 BC"
+    },
+    "focus": "50% 45%",
+    "large": true
+  },
+  {
+    "slug": "meso-genio",
+    "source": "met",
+    "id": 322621,
+    "title": {
+      "es": "Relieve con un genio alado",
+      "en": "Relief panel with a winged genie"
+    },
+    "artist": {
+      "es": "Asiria, imperio neoasirio",
+      "en": "Assyria, Neo-Assyrian Empire"
+    },
+    "date": {
+      "es": "c. 883–859 a. C.",
+      "en": "c. 883–859 BC"
+    },
+    "focus": "50% 40%"
+  },
+  {
+    "slug": "meso-orante",
+    "source": "met",
+    "id": 323735,
+    "title": {
+      "es": "Orante de pie",
+      "en": "Standing male worshiper"
+    },
+    "artist": {
+      "es": "Sumer, período Dinástico Arcaico",
+      "en": "Sumer, Early Dynastic period"
+    },
+    "date": {
+      "es": "c. 2900–2600 a. C.",
+      "en": "c. 2900–2600 BC"
+    },
+    "focus": "50% 25%"
+  },
+  {
+    "slug": "meso-gudea",
+    "source": "met",
+    "id": 329072,
+    "title": {
+      "es": "Estatua de Gudea",
+      "en": "Statue of Gudea"
+    },
+    "artist": {
+      "es": "Sumer, período neosumerio",
+      "en": "Sumer, Neo-Sumerian period"
+    },
+    "date": {
+      "es": "c. 2090 a. C.",
+      "en": "c. 2090 BC"
+    },
+    "focus": "50% 30%"
+  },
+  {
+    "slug": "meso-cabeza",
+    "source": "met",
+    "id": 329077,
+    "title": {
+      "es": "Cabeza de un gobernante",
+      "en": "Head of a ruler"
+    },
+    "artist": {
+      "es": "Edad del Bronce antiguo",
+      "en": "Early Bronze Age"
+    },
+    "date": {
+      "es": "c. 2300–2000 a. C.",
+      "en": "c. 2300–2000 BC"
+    },
+    "focus": "50% 40%"
+  },
+  {
+    "slug": "meso-tablilla",
+    "source": "met",
+    "id": 329081,
+    "title": {
+      "es": "Tablilla protocuneiforme: reparto de cebada, con la impresión de un sello",
+      "en": "Proto-cuneiform tablet: barley distribution, with a seal impression"
+    },
+    "artist": {
+      "es": "Sumer, período de Jemdet Nasr",
+      "en": "Sumer, Jemdet Nasr period"
+    },
+    "date": {
+      "es": "c. 3100–2900 a. C.",
+      "en": "c. 3100–2900 BC"
+    },
+    "focus": "50% 50%",
+    "large": true
+  },
+  {
+    "slug": "meso-sello-lapis",
+    "source": "met",
+    "id": 326968,
+    "title": {
+      "es": "Sello cilíndrico de lapislázuli y su impresión moderna",
+      "en": "Lapis lazuli cylinder seal and modern impression"
+    },
+    "artist": {
+      "es": "Sumer, período Dinástico Arcaico",
+      "en": "Sumer, Early Dynastic period"
+    },
+    "date": {
+      "es": "c. 2600–2500 a. C.",
+      "en": "c. 2600–2500 BC"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "meso-leon",
+    "source": "met",
+    "id": 322585,
+    "title": {
+      "es": "León de la Vía Procesional de Babilonia",
+      "en": "Lion from the Processional Way of Babylon"
+    },
+    "artist": {
+      "es": "Babilonia, imperio neobabilónico",
+      "en": "Babylon, Neo-Babylonian Empire"
+    },
+    "date": {
+      "es": "c. 604–562 a. C.",
+      "en": "c. 604–562 BC"
+    },
+    "focus": "50% 50%",
+    "large": true
+  },
+  {
+    "slug": "olmeca-rostro",
+    "source": "met",
+    "id": 310279,
+    "title": {
+      "es": "Rostro de jadeíta",
+      "en": "Jadeite Face"
+    },
+    "artist": {
+      "es": "Cultura olmeca, México",
+      "en": "Olmec culture, Mexico"
+    },
+    "date": {
+      "es": "c. 900–400 a. C.",
+      "en": "c. 900–400 BC"
+    },
+    "focus": "50% 45%",
+    "large": true
+  },
+  {
+    "slug": "olmeca-sentado",
+    "source": "met",
+    "id": 313138,
+    "title": {
+      "es": "Figura sentada en un banco",
+      "en": "Figure Seated on a Bench"
+    },
+    "artist": {
+      "es": "Cultura olmeca, México",
+      "en": "Olmec culture, Mexico"
+    },
+    "date": {
+      "es": "c. 1000–400 a. C.",
+      "en": "c. 1000–400 BC"
+    },
+    "focus": "50% 35%"
+  },
+  {
+    "slug": "olmeca-mascara",
+    "source": "met",
+    "id": 310486,
+    "title": {
+      "es": "Máscara",
+      "en": "Mask"
+    },
+    "artist": {
+      "es": "Cultura olmeca, México",
+      "en": "Olmec culture, Mexico"
+    },
+    "date": {
+      "es": "c. 1000–400 a. C.",
+      "en": "c. 1000–400 BC"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "olmeca-aguila",
+    "source": "met",
+    "id": 317697,
+    "title": {
+      "es": "Figura en transformación de águila",
+      "en": "Eagle Transformation Figure"
+    },
+    "artist": {
+      "es": "Cultura olmeca, México",
+      "en": "Olmec culture, Mexico"
+    },
+    "date": {
+      "es": "c. 1000–400 a. C.",
+      "en": "c. 1000–400 BC"
+    },
+    "focus": "50% 40%"
+  },
+  {
+    "slug": "maya-relieve-chakalte",
+    "source": "met",
+    "id": 313240,
+    "title": {
+      "es": "Relieve con gobernante entronizado",
+      "en": "Relief with Enthroned Ruler"
+    },
+    "artist": {
+      "es": "Chakalte’ (escultor maya, Guatemala)",
+      "en": "Chakalte’ (Maya sculptor, Guatemala)"
+    },
+    "date": {
+      "es": "770",
+      "en": "770"
+    },
+    "focus": "50% 45%",
+    "large": true
+  },
+  {
+    "slug": "maya-espejo",
+    "source": "met",
+    "id": 313256,
+    "title": {
+      "es": "Portador de espejo",
+      "en": "Mirror-Bearer"
+    },
+    "artist": {
+      "es": "Escultor maya (madera de bocote)",
+      "en": "Maya sculptor (cordia wood)"
+    },
+    "date": {
+      "es": "410–650",
+      "en": "410–650"
+    },
+    "focus": "50% 35%"
+  },
+  {
+    "slug": "maya-vaso-kawiil",
+    "source": "aic",
+    "id": 25312,
+    "title": {
+      "es": "Vaso con K’awiil e Itzamna intercambiando ofrendas",
+      "en": "Vessel Depicting K’awiil and Itzamna Exchanging Gifts"
+    },
+    "artist": {
+      "es": "Ceramista maya, Guatemala",
+      "en": "Maya ceramist, Guatemala"
+    },
+    "date": {
+      "es": "700–800",
+      "en": "700–800"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "maya-vaso-despliegue",
+    "source": "met",
+    "id": 662967,
+    "imageIndex": 7,
+    "title": {
+      "es": "Vaso cilíndrico con escena mitológica (despliegue fotográfico)",
+      "en": "Cylindrical Vessel with Mythological Scene (rollout photograph)"
+    },
+    "artist": {
+      "es": "Pintor maya, estilo códice",
+      "en": "Maya painter, codex style"
+    },
+    "date": {
+      "es": "600–800",
+      "en": "600–800"
+    },
+    "focus": "50% 50%",
+    "large": true,
+    "trim": [0.084, 0.15, 0.074, 0.068]
+  },
+  {
+    "slug": "maya-plato-chahk",
+    "source": "met",
+    "id": 718242,
+    "title": {
+      "es": "Plato con el dios Chahk",
+      "en": "Plate with the God Chahk"
+    },
+    "artist": {
+      "es": "Pintor maya",
+      "en": "Maya painter"
+    },
+    "date": {
+      "es": "600–800",
+      "en": "600–800"
+    },
+    "focus": "50% 50%",
+    "large": true
+  },
+  {
+    "slug": "islam-mihrab",
+    "source": "met",
+    "id": 449537,
+    "title": {
+      "es": "Mihrab de la madraza Imami de Isfahán",
+      "en": "Mihrab (Prayer Niche) from Isfahan"
+    },
+    "artist": {
+      "es": "Maestros ceramistas de Isfahán, Irán",
+      "en": "Master tilemakers of Isfahan, Iran"
+    },
+    "date": {
+      "es": "1354–1355",
+      "en": "1354–1355"
+    },
+    "focus": "50% 42%",
+    "large": true
+  },
+  {
+    "slug": "islam-coran-oro",
+    "source": "met",
+    "id": 448283,
+    "title": {
+      "es": "Folio de un Corán en tinta y oro",
+      "en": "Folio from a Qur’an Manuscript in Ink and Gold"
+    },
+    "artist": {
+      "es": "Calígrafo de Irán oriental o Afganistán",
+      "en": "Calligrapher of Eastern Iran or Afghanistan"
+    },
+    "date": {
+      "es": "c. 1180",
+      "en": "c. 1180"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "islam-coran-siglo14",
+    "source": "met",
+    "id": 452943,
+    "title": {
+      "es": "Folio de un Corán con medallón dorado",
+      "en": "Folio from a Qur’an Manuscript with Gold Medallion"
+    },
+    "artist": {
+      "es": "Calígrafo de Irán o la India",
+      "en": "Calligrapher of Iran or India"
+    },
+    "date": {
+      "es": "s. XIV",
+      "en": "14th century"
+    },
+    "focus": "50% 45%"
+  },
+  {
+    "slug": "islam-panel-mameluco",
+    "source": "met",
+    "id": 452203,
+    "title": {
+      "es": "Panel mural con entrelazado geométrico",
+      "en": "Wall Panel with Geometric Interlace"
+    },
+    "artist": {
+      "es": "Taller mameluco, El Cairo",
+      "en": "Mamluk workshop, Cairo"
+    },
+    "date": {
+      "es": "s. XV",
+      "en": "15th century"
+    },
+    "focus": "50% 45%",
+    "large": true
+  },
+  {
+    "slug": "islam-azulejo-estrella",
+    "source": "met",
+    "id": 445276,
+    "title": {
+      "es": "Azulejo estrellado de reflejo metálico",
+      "en": "Star-Shaped Lusterware Tile"
+    },
+    "artist": {
+      "es": "Taller de Kashan, Irán",
+      "en": "Kashan workshop, Iran"
+    },
+    "date": {
+      "es": "s. XIII",
+      "en": "13th century"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "islam-iznik-plato",
+    "source": "met",
+    "id": 934485,
+    "title": {
+      "es": "Plato de cerámica de Iznik",
+      "en": "Iznik Ceramic Dish"
+    },
+    "artist": {
+      "es": "Ceramista otomano, Iznik (Turquía)",
+      "en": "Ottoman ceramist, Iznik (Turkey)"
+    },
+    "date": {
+      "es": "s. XVI",
+      "en": "16th century"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "islam-iznik-azul",
+    "source": "met",
+    "id": 446648,
+    "title": {
+      "es": "Plato de Iznik en cobalto y turquesa",
+      "en": "Iznik Dish in Cobalt and Turquoise"
+    },
+    "artist": {
+      "es": "Ceramista otomano, Iznik (Turquía)",
+      "en": "Ottoman ceramist, Iznik (Turkey)"
+    },
+    "date": {
+      "es": "mediados del s. XVI",
+      "en": "mid-16th century"
+    },
+    "focus": "50% 50%"
+  },
+  {
+    "slug": "islam-iznik-flores",
+    "source": "met",
+    "id": 447017,
+    "title": {
+      "es": "Panel de azulejos florales de Iznik",
+      "en": "Iznik Floral Tile Panel"
+    },
+    "artist": {
+      "es": "Taller otomano, Turquía",
+      "en": "Ottoman workshop, Turkey"
+    },
+    "date": {
+      "es": "principios del s. XVII",
+      "en": "early 17th century"
+    },
+    "focus": "50% 50%",
+    "large": true
   }
 ]

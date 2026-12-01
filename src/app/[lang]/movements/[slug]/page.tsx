@@ -15,6 +15,8 @@ import { renacimiento } from "@/content/capsules/renacimiento";
 import { bauhaus } from "@/content/capsules/bauhaus";
 import { rupestre } from "@/content/capsules/rupestre";
 import { egipto } from "@/content/capsules/egipto";
+import { olmecamaya } from "@/content/capsules/olmecamaya";
+import { mesopotamia } from "@/content/capsules/mesopotamia";
 import { grecia } from "@/content/capsules/grecia";
 import { roma } from "@/content/capsules/roma";
 import { gotico } from "@/content/capsules/gotico";
@@ -24,6 +26,7 @@ import { romanticismo } from "@/content/capsules/romanticismo";
 import { realismo } from "@/content/capsules/realismo";
 import { simbolismo } from "@/content/capsules/simbolismo";
 import { bizantino } from "@/content/capsules/bizantino";
+import { islamico } from "@/content/capsules/islamico";
 import { romanico } from "@/content/capsules/romanico";
 import { manierismo } from "@/content/capsules/manierismo";
 import { ukiyoe } from "@/content/capsules/ukiyoe";
@@ -45,6 +48,7 @@ import "@/styles/artnouveau.css";
 import "@/styles/ukiyoe.css";
 import "@/styles/manierismo.css";
 import "@/styles/romanico.css";
+import "@/styles/islamico.css";
 import "@/styles/bizantino.css";
 import "@/styles/simbolismo.css";
 import "@/styles/realismo.css";
@@ -55,6 +59,8 @@ import "@/styles/gotico.css";
 import "@/styles/roma.css";
 import "@/styles/grecia.css";
 import "@/styles/egipto.css";
+import "@/styles/olmecamaya.css";
+import "@/styles/mesopotamia.css";
 import "@/styles/rupestre.css";
 import "@/styles/bauhaus.css";
 import "@/styles/renacimiento.css";
@@ -68,10 +74,13 @@ import "@/styles/impresionismo.css";
  */
 const capsules: Record<string, { load: () => Promise<ComponentType<{ lang: Locale }>>; line: Record<Locale, string>; footer: FooterMark }> = {
   rupestre: { load: () => import("@/components/capsule/CaveCapsule").then((m) => m.CaveCapsule), line: rupestre.hero.line, footer: { work: "chauvet-caballos", focus: "50% 40%" } },
+  mesopotamia: { load: () => import("@/components/capsule/MesopotamiaCapsule").then((m) => m.MesopotamiaCapsule), line: mesopotamia.hero.line, footer: { work: "meso-leon", focus: "50% 50%" } },
   egipto: { load: () => import("@/components/capsule/EgyptCapsule").then((m) => m.EgyptCapsule), line: egipto.hero.line, footer: { work: "nakht-banquete", focus: "50% 40%" } },
+  olmecamaya: { load: () => import("@/components/capsule/OlmecMayaCapsule").then((m) => m.OlmecMayaCapsule), line: olmecamaya.hero.line, footer: { work: "maya-plato-chahk", focus: "50% 50%" } },
   grecia: { load: () => import("@/components/capsule/GreeceCapsule").then((m) => m.GreeceCapsule), line: grecia.hero.line, footer: { work: "eros-dormido", focus: "55% 55%" } },
   roma: { load: () => import("@/components/capsule/RomeCapsule").then((m) => m.RomeCapsule), line: roma.hero.line, footer: { work: "mosaico-romano", focus: "50% 50%" } },
   bizantino: { load: () => import("@/components/capsule/ByzantineCapsule").then((m) => m.ByzantineCapsule), line: bizantino.hero.line, footer: { work: "bizantino-pavo", focus: "50% 50%" } },
+  islamico: { load: () => import("@/components/capsule/IslamicCapsule").then((m) => m.IslamicCapsule), line: islamico.hero.line, footer: { work: "islam-iznik-flores", focus: "50% 50%" } },
   romanico: { load: () => import("@/components/capsule/RomanesqueCapsule").then((m) => m.RomanesqueCapsule), line: romanico.hero.line, footer: { work: "bayeux-banquete", focus: "50% 50%" } },
   gotico: { load: () => import("@/components/capsule/GothicCapsule").then((m) => m.GothicCapsule), line: gotico.hero.line, footer: { work: "giotto-adoracion", focus: "50% 45%" } },
   renacimiento: { load: () => import("@/components/capsule/RenaissanceCapsule").then((m) => m.RenaissanceCapsule), line: renacimiento.hero.line, footer: { work: "ciudad-ideal", focus: "50% 62%" } },

@@ -22,7 +22,14 @@ export function SiteHeader({ lang, t, overImage = false, alternates }: Props) {
   // Sobre la imagen del hero la cabecera es transparente; al bajar, se vuelve papel.
   useEffect(() => {
     if (!overImage) return;
-    const update = () => setSolid(window.scrollY > window.innerHeight * 0.82);
+    // Una entrada anclada y alta ([data-header-over], la cueva de la portada) marca su propio final:
+    // la cabecera se vuelve papel cuando ya se salió a la luz, no a la primera pantalla.
+    const update = () => {
+      const hero = document.querySelector<HTMLElement>("[data-header-over]");
+      const vh = window.innerHeight;
+      const limit = hero && hero.offsetHeight > vh * 1.5 ? hero.offsetTop + (hero.offsetHeight - vh) * 0.9 : vh * 0.82;
+      setSolid(window.scrollY > limit);
+    };
     update();
     window.addEventListener("scroll", update, { passive: true });
     return () => window.removeEventListener("scroll", update);
@@ -39,6 +46,7 @@ export function SiteHeader({ lang, t, overImage = false, alternates }: Props) {
   const links = [
     { key: "movements", label: t.movements },
     { key: "artists", label: t.artists },
+    { key: "works", label: t.works },
     { key: "journey", label: t.journey },
     { key: "about", label: t.about },
   ] as const;

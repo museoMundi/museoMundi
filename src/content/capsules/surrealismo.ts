@@ -173,14 +173,14 @@ export const surrealismo = {
 
   next: {
     title: {
-      es: "Las <em>26 salas</em> están abiertas.",
-      en: "All <em>26 rooms</em> are open.",
+      es: "Las <em>27 salas</em> están abiertas.",
+      en: "All <em>27 rooms</em> are open.",
     } as Bi,
     text: {
       es: "Has llegado al final de la quinta y última ruta del museo. Vuelve al mapa completo para recorrer cualquiera de las cinco rutas o perderte libremente por la historia del arte.",
       en: "You have reached the end of the fifth and final route of the museum. Return to the full map to revisit any of the five routes or wander freely through art history.",
     } as Bi,
-    stopLabel: { es: "Ruta 5 · Completa (6 de 6) · 26/26 salas", en: "Route 5 · Complete (6 of 6) · 26/26 rooms" } as Bi,
+    stopLabel: { es: "Ruta 5 · Completa (6 de 6) · 27/27 salas", en: "Route 5 · Complete (6 of 6) · 27/27 rooms" } as Bi,
     cta: { es: "Volver al recorrido completo", en: "Back to the full journey" } as Bi,
   },
 

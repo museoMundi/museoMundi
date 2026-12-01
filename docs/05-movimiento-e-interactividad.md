@@ -130,9 +130,12 @@ Si tocas este archivo, prueba: bajar con la rueda, hacer clic en una sala mientr
 | Sala | Componente | Técnica | Idea que hace visible |
 | --- | --- | --- | --- |
 | Rupestre | `CandleLab` sobre el bisonte de Altamira | WebGL2 (`relight.ts`, con llama) | La luz baja y temblorosa da volumen a la pintura sobre la roca. |
+| Mesopotamia | `CylinderSealLab` | CSS (recortes de una foto del Met) | Un sello cilíndrico que rueda sobre la arcilla repite su escena vuelta tras vuelta: la primera imagen reproducible. |
 | Egipto | `CanonLab` | SVG sobre la imagen recortada | Cada parte del cuerpo en su vista más clara; cuadrícula de 18 cuadros medida sobre Menna. |
+| Olmeca y maya | `VaseUnrollLab` | Canvas 2D (cilindro proyectado + despliegue del Met) | Un vaso cilíndrico maya se lee girándolo; el despliegue arqueológico extiende la escena continua. |
 | Grecia | `ContrappostoLab` | SVG generado con trigonometría | Al pasar el peso a una pierna, cadera y hombros se inclinan en sentidos opuestos. |
 | Roma | `MosaicLab` | Canvas 2D | Un retrato pintado convertido en teselas; el tamaño cambia el detalle y el trabajo. |
+| Arte islámico | `GeometryStarLab` | SVG (geometría euclídea) | Construir un patrón de estrella de 8, 10 o 12 puntas solo con compás y regla y repetirlo en mosaico. |
 | Gótico | `GlassLab` | CSS (`--t` y `--e`) | La luz del rosetón cae en el suelo y se mueve con la hora. |
 | Renacimiento | `PerspectiveLab` | SVG | Una habitación construida desde el punto de fuga (método de Alberti). |
 | Barroco | `CandleLab` sobre el bodegón de Heda | WebGL2 | El claroscuro: la luz de una vela que mueves. |

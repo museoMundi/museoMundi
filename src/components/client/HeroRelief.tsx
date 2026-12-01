@@ -5,15 +5,15 @@ import { createRelight } from "@/lib/relight";
 
 /**
  * Luz rasante sobre la Cueva de las Manos (WebGL2).
- * La llama de HeroTorch (--tx, --ty, --tr en el <header>) se convierte en una luz baja que ilumina el relieve de la roca.
- * Si no hay WebGL2 no hace nada y queda la antorcha en CSS. Al estar listo añade .has-gl al <header>.
+ * La llama de HeroTorch (--tx, --ty, --tr en el escenario [data-torch]) se convierte en una luz baja que ilumina el relieve de la roca.
+ * Si no hay WebGL2 no hace nada y queda la antorcha en CSS. Al estar listo añade .has-gl al escenario.
  */
 export function HeroRelief({ src, focus }: { src: string; focus: string }) {
   const ref = useRef<HTMLCanvasElement>(null);
 
   useEffect(() => {
     const canvas = ref.current;
-    const hero = canvas?.closest<HTMLElement>(".lp-hero");
+    const hero = canvas?.closest<HTMLElement>("[data-torch]");
     if (!canvas || !hero) return;
     const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
     let raf = 0;
@@ -64,7 +64,7 @@ export function HeroRelief({ src, focus }: { src: string; focus: string }) {
       cancelAnimationFrame(raf);
       if (visible && ready && !reduced) raf = requestAnimationFrame(loop);
     });
-    io.observe(hero);
+    io.observe(hero.parentElement ?? hero);
 
     return () => {
       cancelAnimationFrame(raf);
@@ -75,5 +75,5 @@ export function HeroRelief({ src, focus }: { src: string; focus: string }) {
     };
   }, [src, focus]);
 
-  return <canvas ref={ref} className="lp-hero__gl" aria-hidden="true" />;
+  return <canvas ref={ref} className="lp-cave__gl" aria-hidden="true" />;
 }

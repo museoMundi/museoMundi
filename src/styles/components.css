@@ -21,10 +21,22 @@
   --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='480'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012 0.02' numOctaves='5' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.85  0 0 0 0 0.6  0 0 0 0 0.4  0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .12; --texture-blend: screen;
   --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='9' fill='%23d39a3c' fill-opacity='.22'/%3E%3Ccircle cx='12' cy='12' r='3' fill='%23f0e2cc'/%3E%3C/svg%3E") 12 12, auto;
 }
+/* Mesopotamia: letras grabadas, la piedra con sus vetas y una cuña de escriba como cursor. */
+[data-theme="mesopotamia"] {
+  --font-epoch: var(--font-mesopotamia); --epoch-weight: 400; --epoch-style: normal; --epoch-tracking: 0.01em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.55 0.08' numOctaves='3' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3  0 0 0 0 0.26  0 0 0 0 0.2  0 0 0 0.45 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .35; --texture-blend: multiply;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M3 4 L13 4 L9 9 L9 21 L7 21 L7 9 Z' fill='%231d6470' stroke='%23f1ece2' stroke-width='1.2'/%3E%3C/svg%3E") 8 6, auto;
+}
 [data-theme="egipto"] {
   --font-epoch: var(--font-display); --epoch-weight: 600; --epoch-style: normal; --epoch-tracking: -0.01em;
   --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9 0.012' numOctaves='2' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35  0 0 0 0 0.27  0 0 0 0 0.15  0 0 0 0.5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .22; --texture-blend: multiply;
   --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M12 4 L20 18 L4 18 Z' fill='%23c79a2e' stroke='%231c1a16' stroke-width='1.5'/%3E%3C/svg%3E") 12 12, auto;
+}
+/* Olmeca y maya: piedra caliza porosa y una cuenta de jadeíta como cursor. */
+[data-theme="olmecamaya"] {
+  --font-epoch: var(--font-postimpresionismo); --epoch-weight: 500; --epoch-style: normal; --epoch-tracking: -0.015em;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.45' numOctaves='3' seed='19' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.24  0 0 0 0 0.28  0 0 0 0 0.22  0 0 0 0.36 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .3; --texture-blend: multiply;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Crect x='5' y='5' width='14' height='14' rx='4' fill='%231d5c45' stroke='%23f2efe6' stroke-width='1.5'/%3E%3Ccircle cx='12' cy='12' r='2.4' fill='%23f2efe6'/%3E%3C/svg%3E") 12 12, auto;
 }
 [data-theme="grecia"] {
   --font-epoch: var(--font-renacimiento); --epoch-weight: 600; --epoch-style: normal; --epoch-tracking: 0;
@@ -40,6 +52,12 @@
   --font-epoch: var(--font-barroco); --epoch-weight: 400; --epoch-style: normal; --epoch-tracking: -0.01em;
   --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Crect x='1' y='1' width='4' height='4' fill='%23e5be62' fill-opacity='.12'/%3E%3Crect x='7' y='7' width='4' height='4' fill='%23e5be62' fill-opacity='.09'/%3E%3C/svg%3E"); --texture-opacity: .65; --texture-blend: screen;
   --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Crect x='6' y='6' width='12' height='12' fill='%23c89b3c' stroke='%23f4ebd8' stroke-width='1.4' transform='rotate(45 12 12)'/%3E%3C/svg%3E") 12 12, auto;
+}
+/* Arte islámico: serifa caligráfica, textura sutil de esmalte y estrella de ocho puntas (rub el hizb) como cursor. */
+[data-theme="islamico"] {
+  --font-epoch: var(--font-renacimiento); --epoch-weight: 500; --epoch-style: normal; --epoch-tracking: 0;
+  --texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.55' numOctaves='3' seed='27' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.72  0 0 0 0 0.84  0 0 0 0 0.94  0 0 0 0.14 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); --texture-opacity: .35; --texture-blend: screen;
+  --cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Crect x='6' y='6' width='12' height='12' fill='%232ba3a8' fill-opacity='.35' stroke='%23d8ae48' stroke-width='1.2'/%3E%3Crect x='6' y='6' width='12' height='12' transform='rotate(45 12 12)' fill='%232ba3a8' fill-opacity='.35' stroke='%23d8ae48' stroke-width='1.2'/%3E%3C/svg%3E") 12 12, auto;
 }
 [data-theme="romanico"] {
   --font-epoch: var(--font-barroco); --epoch-weight: 400; --epoch-style: normal; --epoch-tracking: -0.01em;

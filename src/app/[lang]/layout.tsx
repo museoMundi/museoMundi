@@ -48,7 +48,12 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
     <html lang={lang} className={fontVariables} suppressHydrationWarning>
       <head>
         {/* Con JS, las entradas con scroll empiezan ocultas; sin JS, todo se ve. */}
-        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        {/* .js: hay JavaScript. .mm-seen: la pantalla de carga de la portada ya se vio en esta sesión (no se repite). */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "document.documentElement.classList.add('js');try{if(sessionStorage.getItem('mm:loaded')==='1')document.documentElement.classList.add('mm-seen')}catch(e){}",
+          }}
+        />
       </head>
       {/* Extensiones como Grammarly añaden atributos al <body> antes de React: no es un error nuestro. */}
       <body suppressHydrationWarning>
